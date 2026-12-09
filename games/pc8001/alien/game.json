@@ -1,0 +1,27 @@
+{
+  "id": "alien",
+  "system": "pc8001",
+  "title": "ALIEN",
+  "title_jp": null,
+  "author": "斉藤匡邦 (M. Saito)",
+  "year": 1984,
+  "source": {
+    "publication": "Program Pochette '84 Vol. 1",
+    "printed_pages": "28-30",
+    "note": "Code occupies printed pages 29-30 (PDF pages 32-33)."
+  },
+  "verification": {
+    "status": "archive-match",
+    "summary": "Accepted against the archived ALIEN.t88: 113 lines, 108/113 token-identical. The remaining five are comment lines whose printed box art differs; game code is unchanged. DLE Check! reported no errors.",
+    "play_tested": false
+  },
+  "controls": "Numpad 1/3 move left/right, 2/5 move down/up. '.' shows the radar, SPACE breaks a wall, RETURN checks the oxygen count.",
+  "variants": {
+    "original": {
+      "file": "Alien.t88",
+      "sha256": "d4bfb198c61d22bf943fd05cfe3ff1c01e641076d6cbe5052b83a64a6d4757ed",
+      "size": 2704,
+      "description": "Reviewed reconstruction of the printed listing. The five comment lines keep ASCII box art; the executable lines match the archive tape."
+    }
+  }
+}

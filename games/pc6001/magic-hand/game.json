@@ -1,0 +1,27 @@
+{
+  "id": "magic-hand",
+  "system": "pc6001",
+  "title": "Magic Hand",
+  "title_jp": "マジックハンド",
+  "author": "もりあきら (A. Mori)",
+  "year": null,
+  "source": {
+    "publication": "PC-6001 Games (book scan)",
+    "printed_pages": "29",
+    "note": "Publisher details are not confirmed yet; the scan was supplied by the transcriber."
+  },
+  "verification": {
+    "status": "no-reference",
+    "summary": "No archive tape exists. 10/10 lines matched an independent per-line re-read; the studio native export carries the DLE-compatible auto-run footer and the operator's try-out copy is the same file.",
+    "play_tested": true
+  },
+  "controls": "Cursor keys or joystick to move. SPACE or the joystick button (STRIG(0)) to extend the hand.",
+  "variants": {
+    "original": {
+      "file": "Magic-Hand.p6t",
+      "sha256": "08090b8d76729ddd76564531ca4c8e21ab24037b6b07ddf33aeffc2b115912fd",
+      "size": 415,
+      "description": "Faithful reconstruction of the printed listing, with the DLE-compatible auto-run footer."
+    }
+  }
+}

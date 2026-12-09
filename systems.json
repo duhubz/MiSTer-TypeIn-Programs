@@ -1,0 +1,21 @@
+{
+  "db_id": "duhubz_typein_programs",
+  "base_files_url": "https://raw.githubusercontent.com/duhubz/MiSTer-TypeIn-Programs/main/",
+  "collection_folder": "_Type-Ins",
+  "editions": {
+    "original": "Original",
+    "mister": "MiSTer-Edition"
+  },
+  "systems": {
+    "pc6001": {
+      "name": "NEC PC-6001",
+      "mister_folder": "PC6001",
+      "extensions": [".p6t", ".p6", ".cas"]
+    },
+    "pc8001": {
+      "name": "NEC PC-8001",
+      "mister_folder": "PC8001",
+      "extensions": [".t88", ".cas", ".cmt"]
+    }
+  }
+}

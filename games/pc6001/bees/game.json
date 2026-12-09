@@ -1,0 +1,33 @@
+{
+  "id": "bees",
+  "system": "pc6001",
+  "title": "Bees!",
+  "title_jp": null,
+  "author": "横田 啓 (Yokota Kei)",
+  "year": null,
+  "source": {
+    "publication": "PC-6001 Games (book scan)",
+    "printed_pages": "28",
+    "note": "Publisher details are not confirmed yet; the scan was supplied by the transcriber."
+  },
+  "verification": {
+    "status": "no-reference",
+    "summary": "No archive tape exists. 9/9 lines matched an independent per-line re-read; the native export is byte-identical to the operator's working DLE build apart from the tape name.",
+    "play_tested": true
+  },
+  "controls": "Cursor keys or joystick to move. Avoid the bees; the game ends on a sting.",
+  "variants": {
+    "original": {
+      "file": "Bees.p6t",
+      "sha256": "e3f3a2f3ed38003de4dee0ab804d1e50183e08c910f306b4b471b6e3c294ef74",
+      "size": 503,
+      "description": "Faithful reconstruction of the printed listing, with the DLE-compatible auto-run footer."
+    },
+    "mister": {
+      "file": "Bees.p6t",
+      "sha256": "284801c04a5d032dc40e38c94c0a798e8391fbf761945bf579724e46813b4fb9",
+      "size": 1185,
+      "description": "MiSTer Edition: two-page English intro and credits, plus a game-over screen that waits for SPACE and restarts without RUN."
+    }
+  }
+}

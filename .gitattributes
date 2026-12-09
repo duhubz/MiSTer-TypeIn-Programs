@@ -1,0 +1,12 @@
+* text=auto eol=lf
+
+# Native tape images are binaries.
+*.p6t binary
+*.p6 binary
+*.t88 binary
+*.cas binary
+*.cmt binary
+
+# Keep the readable listings byte-for-byte: they are the exact build input and
+# may carry CRLF line endings.
+games/**/source/*.txt -text
