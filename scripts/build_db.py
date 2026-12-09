@@ -173,6 +173,7 @@ def validate_catalog(repo_root: Path) -> dict[str, Any]:
             {
                 "manifest": manifest,
                 "system": system_id,
+                "game_dir": game_dir,
                 "resolved": resolved,
             }
         )
@@ -210,6 +211,12 @@ def build_database(
             if relative in files:
                 raise CatalogError(f"duplicate database path: {relative}")
 
+            # The database key is the SD-card path, but the download URL must
+            # point at the file where it actually lives in this repository.
+            repo_relative = (
+                game["game_dir"] / edition / resolved["file"]
+            ).relative_to(repo_root).as_posix()
+
             for parent in reversed(Path(relative).parents):
                 key = str(parent).replace("\\", "/")
                 if key in (".", ""):
@@ -219,7 +226,7 @@ def build_database(
             files[relative] = {
                 "hash": resolved["md5"],
                 "size": resolved["size"],
-                "url": base + relative,
+                "url": base + repo_relative,
                 "path": "pext",
                 "tags": [system_id, edition, "type-in"],
             }

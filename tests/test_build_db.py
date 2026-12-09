@@ -75,7 +75,7 @@ class BuildDbTest(unittest.TestCase):
         self.assertEqual(db["files"][original]["size"], 3)
         self.assertEqual(
             db["files"][original]["url"],
-            "https://example.invalid/repo/main/" + original,
+            "https://example.invalid/repo/main/games/pc6001/demo/original/Demo.p6t",
         )
         self.assertEqual(db["files"][original]["tags"], ["pc6001", "original", "type-in"])
         self.assertEqual(db["files"][original]["path"], "pext")
@@ -88,6 +88,14 @@ class BuildDbTest(unittest.TestCase):
             "games/PC6001/_Type-Ins/MiSTer-Edition",
         }
         self.assertEqual(set(db["folders"]), expected_folders)
+
+        # Every download URL must map to a real file in the repository, not to
+        # the SD-card path used as the database key.
+        base = SYSTEMS["base_files_url"]
+        for entry in db["files"].values():
+            self.assertTrue(entry["url"].startswith(base))
+            repo_path = entry["url"][len(base):]
+            self.assertTrue((self.root / repo_path).is_file(), repo_path)
 
     def test_size_mismatch_is_rejected(self) -> None:
         self.write_manifest(
