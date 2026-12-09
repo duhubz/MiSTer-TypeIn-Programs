@@ -23,6 +23,10 @@ Mount the `.p6t` as a tape in the PC-6001 core. With **Tape auto-start** left
 On (the default), the core loads and runs the game. If auto-start is Off, type
 `CLOAD` and then `RUN`. On the MiSTer Edition, press SPACE to pass the intro.
 
+The MiSTer Edition uses a DLE-compatible container with an auto-run footer. Its
+tokenized program is identical to the documented English variant; only the
+container name and padding differ.
+
 ## Verification
 
 No archive tape exists. The 104-line listing passed an independent per-line
