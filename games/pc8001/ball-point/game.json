@@ -13,7 +13,8 @@
   "verification": {
     "status": "archive-match",
     "summary": "Accepted against the archived BALL-POINT.t88: 74 lines, zero token-byte differences and zero link-address differences. Only the T88 program-name block differs (container metadata). DLE Check! reported no errors.",
-    "play_tested": false
+    "play_tested": false,
+    "runtime": "Both images pass the headless CSCP PC-8001 probe, including the game-over and intro-free replay path: 11/11 assertions (2026-12-10)."
   },
   "controls": "Numpad 2/4/6/8 move the paddle down/left/right/up. Bounce the ball into the P targets before the 1:30 timer runs out.",
   "variants": {
@@ -22,6 +23,12 @@
       "sha256": "32bd1940f3e8256645b76dbcda4de70c0d265e57933385e4dc8d33edcbf8135f",
       "size": 2836,
       "description": "Reviewed reconstruction of the printed listing, token-identical to the archive tape."
+    },
+    "mister": {
+      "file": "Ball-Point.t88",
+      "sha256": "410a5327f8e68269da28bfb0f4f4847db8e0a19c822c7067fa3f5f06ad54ac60",
+      "size": 3170,
+      "description": "MiSTer Edition: English intro and credits, an English title/legend screen, and spelling fixes on the score and hi-score lines."
     }
   }
 }

@@ -7,25 +7,32 @@ Catch the falling bomb with the magic hand.
 - **Controls:** cursor keys or joystick to move; SPACE or the joystick button
   (`STRIG(0)`) to extend the hand.
 
-## Variant
+## Variants
 
 | Variant | File | What it is |
 |---|---|---|
 | Original | `original/Magic-Hand.p6t` | Faithful reconstruction of the printed listing. |
+| MiSTer Edition | `mister/Magic-Hand.p6t` | Adds a two-page English intro/credits screen. |
 
-There is no MiSTer Edition yet: the game is already short and self-explanatory.
-One may be added later.
+The game is already short and self-explanatory, so the MiSTer Edition only adds
+the intro. The hand, bomb, scoring, and the original fire-to-replay loop are
+unchanged.
 
 ## Running it on MiSTer
 
 Mount the `.p6t` as a tape in the PC-6001 core. With **Tape auto-start** left
 On (the default), the core loads and runs the game. If auto-start is Off, type
-`CLOAD` and then `RUN`.
+`CLOAD` and then `RUN`. On the MiSTer Edition, press SPACE to pass each intro
+page.
 
 ## Verification
 
-No archive tape exists. The 10-line listing matched an independent per-line
-re-read, and the studio export carries the DLE-compatible auto-run footer.
+- **Original:** no archive tape exists. The 10-line listing matched an
+  independent per-line re-read, and the studio export carries the DLE-compatible
+  auto-run footer.
+- **MiSTer Edition:** rebuilt with the deterministic native encoder from
+  `source/mister.txt`; only line 1 and the new intro lines differ. The P6T
+  footer parses as version 2 with `CLOAD`/`RUN` auto-start.
 
 ## Credits
 

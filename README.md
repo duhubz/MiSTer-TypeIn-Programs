@@ -40,9 +40,9 @@ folder, and it does not install anything unless you add the `db_url` above.
 | PC-6001 | [Bees!](games/pc6001/bees/) | 横田 啓 | ✅ | ✅ |
 | PC-6001 | [Magic Hand](games/pc6001/magic-hand/) | もりあきら | ✅ | — |
 | PC-6001 | [Galaxy Wars](games/pc6001/galaxy-wars/) | STAR-REM | ✅ | ✅ |
-| PC-8001 | [ALIEN](games/pc8001/alien/) | 斉藤匡邦 | ✅ | — |
-| PC-8001 | [BALL POINT](games/pc8001/ball-point/) | 河野義宣 | ✅ | — |
-| PC-8001 | [TESUTO](games/pc8001/tesuto/) | 加藤友晴 | ✅ | — |
+| PC-8001 | [ALIEN](games/pc8001/alien/) | 斉藤匡邦 | ✅ | ✅ |
+| PC-8001 | [BALL POINT](games/pc8001/ball-point/) | 河野義宣 | ✅ | ✅ |
+| PC-8001 | [TESUTO](games/pc8001/tesuto/) | 加藤友晴 | ✅ | ✅ |
 
 Each game folder has a `README.md` with controls, loading notes, and exactly
 what the MiSTer Edition changes. The plain-text listing used to build each
@@ -70,7 +70,8 @@ every difference is recorded in the game's `game.json` and `README.md`.
   Off, type `CLOAD` then `RUN`.
 - **PC-8001:** mount the `.t88` as a tape. Follow the core's tape overlay:
   type `CLOAD` and Return, then `RUN` once the program has loaded. The PC-8001
-  core does not auto-type for T88 tapes.
+  core does not auto-type for T88 tapes. On a MiSTer Edition, press SPACE to
+  pass the English intro pages.
 
 ## Verification
 

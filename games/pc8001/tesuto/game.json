@@ -13,7 +13,8 @@
   "verification": {
     "status": "archive-match",
     "summary": "Accepted against the archived TESUTO.t88: 54 lines, zero token-byte differences and zero link-address differences. Only the T88 program-name block differs (container metadata). DLE Check! reported no errors.",
-    "play_tested": false
+    "play_tested": false,
+    "runtime": "Both images pass the headless CSCP PC-8001 probe, including the game-over and intro-free replay path: 12/12 assertions (2026-12-10)."
   },
   "controls": "Numpad 2/4/6/8 drive the car down/left/right/up. Collect the P flags on the invisible course; leaving the road adds a miss and costs points.",
   "variants": {
@@ -22,6 +23,12 @@
       "sha256": "6f1ec0ee334dd610badb24c3e2c0f27428ff21a2141e2d7548b3ccca445330ab",
       "size": 1673,
       "description": "Reviewed reconstruction of the printed listing, token-identical to the archive tape."
+    },
+    "mister": {
+      "file": "Tesuto.t88",
+      "sha256": "585298843a9d88b19d718f2c8ee664c51d4dcefe41504b7a9ebfed9feed72143",
+      "size": 2042,
+      "description": "MiSTer Edition: English intro and credits, English HUD and result messages, and a RETURN-free replay loop."
     }
   }
 }

@@ -12,7 +12,7 @@
   },
   "verification": {
     "status": "no-reference",
-    "summary": "No archive tape exists. 10/10 lines matched an independent per-line re-read; the studio native export carries the DLE-compatible auto-run footer and the operator's try-out copy is the same file.",
+    "summary": "No archive tape exists. 10/10 lines matched an independent per-line re-read; the studio native export carries the DLE-compatible auto-run footer and the operator's try-out copy is in the Original slot.",
     "play_tested": true
   },
   "controls": "Cursor keys or joystick to move. SPACE or the joystick button (STRIG(0)) to extend the hand.",
@@ -22,6 +22,12 @@
       "sha256": "08090b8d76729ddd76564531ca4c8e21ab24037b6b07ddf33aeffc2b115912fd",
       "size": 415,
       "description": "Faithful reconstruction of the printed listing, with the DLE-compatible auto-run footer."
+    },
+    "mister": {
+      "file": "Magic-Hand.p6t",
+      "sha256": "9caa7c27463de0e70a774bed56cb2a4ead04b9bb367d5c8fa3919ab3c39dc9c7",
+      "size": 866,
+      "description": "MiSTer Edition: two-page English intro and credits. The game itself and its replay loop are unchanged."
     }
   }
 }
