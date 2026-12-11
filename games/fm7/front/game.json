@@ -25,8 +25,8 @@
     },
     "mister": {
       "file": "Front.t77",
-      "sha256": "85dd99358102ad28b16ecf02070b086fbaf8754dfb9f06f5c9e297586c082124",
-      "size": 127366,
+      "sha256": "c47bec457ccab6f947b97e904781ff78636dbd3f491e943cb3209321253233b1",
+      "size": 127278,
       "description": "MiSTer Edition: two-page English intro and instructions, WASD, FM-7 cursor arrows (CHR$(28)-CHR$(31)), and numpad/D-pad 2/4/6/8 support alongside 1/2/3/5, plus SPACE/Y/N replay with input drain."
     }
   }

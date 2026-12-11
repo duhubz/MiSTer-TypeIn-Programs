@@ -25,8 +25,8 @@
     },
     "mister": {
       "file": "Air-Battle.t77",
-      "sha256": "7741bc81f1745e3134cf40d57b95eb7d6deb5385cd863ef24cec035b5c3d8d9e",
-      "size": 146906,
+      "sha256": "83dde6712f2b89ab2641ddbb50abc9a626b21fdb056fc1b380b9f9bfa4e255d2",
+      "size": 146378,
       "description": "MiSTer Edition: two-page English intro and instructions, translated STAGE HUD label, WASD, FM-7 cursor arrows (CHR$(28)-CHR$(31)), and numpad/D-pad 2/4/6/8 support alongside 1/2/3/5, plus a visible Game Over prompt accepting SPACE, S/s, and D/d."
     }
   }
