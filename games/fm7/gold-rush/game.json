@@ -1,0 +1,33 @@
+{
+  "id": "gold-rush",
+  "system": "fm7",
+  "title": "GOLD RUSH",
+  "title_jp": null,
+  "author": "浅川 徹 (Toru Asakawa)",
+  "year": null,
+  "source": {
+    "publication": "Program Pochette",
+    "printed_pages": "29-31",
+    "note": "Exact issue year/volume is not printed on pages 29-31 (footer notes next issue February 5). Code occupies printed pages 30-31."
+  },
+  "verification": {
+    "status": "no-reference",
+    "summary": "No archive tape exists. 109/109 lines verified via independent blind two-pass transcription, 4x crop inspection of lookalike characters, and operator play-test in XM7 V2 (Original). MiSTer Edition built with the deterministic native FM-7 .t77 encoder and verified via round-trip T77 parsing and token diff.",
+    "play_tested": true
+  },
+  "controls": "Numpad 8/2/4/6 (MiSTer Edition also accepts WASD and cursor arrow keys) to move up/down/left/right. SPACE activates the flashlight to stun the chasing bat once you pick up the light. With Joypad keys: On in the FM-7 core OSD, D-pad moves and B acts as SPACE.",
+  "variants": {
+    "original": {
+      "file": "Gold-Rush.t77",
+      "sha256": "f6303cba44d3c87ab7064bff7ff14e8cb692c09965779b42c3077b38b67e7ac1",
+      "size": 344970,
+      "description": "Faithful reconstruction of the printed F-BASIC V3.0 listing, built directly into a .t77 cassette image."
+    },
+    "mister": {
+      "file": "Gold-Rush.t77",
+      "sha256": "b5b732b9a04a813a753c496e5eaacf2a40580ddab3f65cd1d4c4ec04da1f2626",
+      "size": 387310,
+      "description": "MiSTer Edition: two-page English intro and instructions, translated title-screen enemy labels and LIVES HUD label, WASD and cursor arrow controls added alongside numpad 8/2/4/6, and SPACE-to-replay on Game Over."
+    }
+  }
+}

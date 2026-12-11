@@ -4,8 +4,8 @@ Playable, verified reconstructions of Japanese magazine type-in games for MiSTer
 FPGA computer cores — with **untouched originals** and **MiSTer Editions** that
 add English intros, credits, and quality-of-life fixes.
 
-The collection currently targets the NEC PC-6001 and PC-8001 cores. More
-systems can be added by extending `systems.json`.
+The collection currently targets the NEC PC-6001, NEC PC-8001, and Fujitsu FM-7
+cores. More systems can be added by extending `systems.json`.
 
 ## Install on MiSTer
 
@@ -23,6 +23,8 @@ Then run **Update All** (or the MiSTer Downloader). Files are installed as:
 /media/fat/games/PC6001/_Type-Ins/MiSTer-Edition/
 /media/fat/games/PC8001/_Type-Ins/Original/
 /media/fat/games/PC8001/_Type-Ins/MiSTer-Edition/
+/media/fat/games/FM-7/_Type-Ins/Original/
+/media/fat/games/FM-7/_Type-Ins/MiSTer-Edition/
 ```
 
 The `_Type-Ins` folder sorts near the top of each core's tape picker. Files are
@@ -43,6 +45,7 @@ folder, and it does not install anything unless you add the `db_url` above.
 | PC-8001 | [ALIEN](games/pc8001/alien/) | 斉藤匡邦 | ✅ | ✅ |
 | PC-8001 | [BALL POINT](games/pc8001/ball-point/) | 河野義宣 | ✅ | ✅ |
 | PC-8001 | [TESUTO](games/pc8001/tesuto/) | 加藤友晴 | ✅ | ✅ |
+| FM-7 | [GOLD RUSH](games/fm7/gold-rush/) | 浅川 徹 | ✅ | ✅ |
 
 Each game folder has a `README.md` with controls, loading notes, and exactly
 what the MiSTer Edition changes. The plain-text listing used to build each
@@ -71,6 +74,14 @@ every difference is recorded in the game's `game.json` and `README.md`.
 - **PC-8001:** mount the `.t88` as a tape. Follow the core's tape overlay:
   type `CLOAD` and Return, then `RUN` once the program has loaded. The PC-8001
   core does not auto-type for T88 tapes. On a MiSTer Edition, press SPACE to
+  pass the English intro pages.
+- **FM-7:** mount the `.t77` via **Load Tape** in the FM-7 core OSD, then type
+  `RUN""` (quotes are **Shift+2** on the FM-7 JIS keyboard) — or type `LOAD`
+  and Return followed by `RUN` without needing quotes. Tape loading runs at
+  **3x** by default with a bottom-left **Tape overlay** (**Tape Rewind** is
+  also in the OSD if reloading). Setting **Joypad keys: On** in the OSD maps
+  pad 1 to the FM-7 keypad (`1`–`9`), **B** → `SPACE`, **R** → `Y`, and **L**
+  → `N`. On a MiSTer Edition, press SPACE (or **B** with Joypad keys On) to
   pass the English intro pages.
 
 ## Verification

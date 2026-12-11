@@ -16,6 +16,11 @@
       "name": "NEC PC-8001",
       "mister_folder": "PC8001",
       "extensions": [".t88", ".cas", ".cmt"]
+    },
+    "fm7": {
+      "name": "Fujitsu FM-7",
+      "mister_folder": "FM-7",
+      "extensions": [".t77", ".d77", ".d88"]
     }
   }
 }
