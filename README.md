@@ -46,6 +46,7 @@ folder, and it does not install anything unless you add the `db_url` above.
 | PC-8001 | [BALL POINT](games/pc8001/ball-point/) | 河野義宣 | ✅ | ✅ |
 | PC-8001 | [TESUTO](games/pc8001/tesuto/) | 加藤友晴 | ✅ | ✅ |
 | FM-7 | [GOLD RUSH](games/fm7/gold-rush/) | 浅川 徹 | ✅ | ✅ |
+| FM-7 | [JS-70](games/fm7/js-70/) | ..G | ✅ | ✅ |
 
 Each game folder has a `README.md` with controls, loading notes, and exactly
 what the MiSTer Edition changes. The plain-text listing used to build each

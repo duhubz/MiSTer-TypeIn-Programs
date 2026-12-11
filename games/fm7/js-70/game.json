@@ -1,0 +1,33 @@
+{
+  "id": "js-70",
+  "system": "fm7",
+  "title": "JS-70",
+  "title_jp": null,
+  "author": "..G",
+  "year": null,
+  "source": {
+    "publication": "Program Pochette",
+    "printed_pages": "32-33",
+    "note": "Exact issue year/volume is not printed on pages 32-33. Code occupies printed page 33 (excluding the editorial Check Point modification box)."
+  },
+  "verification": {
+    "status": "no-reference",
+    "summary": "No archive tape exists. 99/99 lines verified via independent blind two-pass transcription, 4x crop inspection of lookalike characters and banner spacing, and operator play-test in XM7 (Original). MiSTer Edition built with the deterministic native FM-7 .t77 encoder and verified via round-trip T77 parsing and token diff (97/99 unmodified original lines are token-identical).",
+    "play_tested": true
+  },
+  "controls": "Numpad 8/2/4/6 (MiSTer Edition also accepts WASD and cursor arrow keys) move up/down/left/right. SPACE fires the beam (and advances the intro or replays on Game Over in MiSTer Edition); RETURN replays on Game Over. With Joypad keys: On in the FM-7 core OSD, D-pad maps to keypad 8/2/4/6, B acts as SPACE, and A acts as RETURN.",
+  "variants": {
+    "original": {
+      "file": "JS-70.t77",
+      "sha256": "f708b8fa49c67628737f33a7cc72e210d129fa650902432687820b9f3794791c",
+      "size": 271070,
+      "description": "Faithful reconstruction of the printed F-BASIC V3.0 listing, built directly into a .t77 cassette image."
+    },
+    "mister": {
+      "file": "JS-70.t77",
+      "sha256": "ef22cdae677ddb8ba5532c867a410cb04e6a7c108791924750350b2a4c80efdb",
+      "size": 323226,
+      "description": "MiSTer Edition: two-page English intro and instructions, WASD and FM-7 cursor arrow controls added alongside numpad 8/2/4/6, and SPACE-to-replay on Game Over."
+    }
+  }
+}
