@@ -26,8 +26,8 @@
     },
     "mister": {
       "file": "Alien.t88",
-      "sha256": "9c5183daf82e5ca9f77822cd519a5c3cc1a2e6e38a91b6920afcbfa97eb98238",
-      "size": 3199,
+      "sha256": "cfc9e3ca2624dbf2a46a22b1284289e29e5c36196c9925465429772cec6aeaa1",
+      "size": 3203,
       "description": "MiSTer Edition: English intro and credits, English HUD labels, a game-over screen with replay, and numpad 4/6/8 added alongside the printed 1/3/5 controls."
     }
   }
