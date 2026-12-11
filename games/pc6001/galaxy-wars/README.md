@@ -4,6 +4,10 @@ A rocket game for the NEC PC-6001: thrust upward, dodge meteors, and clear the
 UFOs. The listing includes a construction mode where you draw your own meteor
 characters.
 
+| Title | Gameplay |
+|---|---|
+| ![Galaxy Wars title screen](screenshots/title.png) | ![Galaxy Wars gameplay](screenshots/gameplay.png) |
+
 - **Author:** STAR-REM (STAR ONE SOFT), 1984
 - **Platform:** PC-6001 / PC-6001mkII / PC-6601, N60-BASIC, 16 KB
 - **Controls:** LEFT/RIGHT cursor keys move the rocket; SPACE thrusts upward.

@@ -2,6 +2,8 @@
 
 A one-screen arcade orbit game for the NEC PC-6001 (`ポケットに入るようなロケット旅行`). Your spacecraft travels in a continuous circular orbit while leaving a solid trail; steer the orbit's center toward the square base without crashing into the arena walls or your own path.
 
+![Rocket Journey gameplay](screenshots/gameplay.png)
+
 - **Author:** KAJA
 - **Platform:** PC-6001 / PC-6001mkII / PC-6601, N60-BASIC, 16 KB (`PAGE 2`)
 - **Controls:**

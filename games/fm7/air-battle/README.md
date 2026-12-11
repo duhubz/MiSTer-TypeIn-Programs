@@ -6,6 +6,8 @@ right over open air to auto-dive onto it (`+100 × stage` points); clear all
 missiles in a stage for a `+200 × stage` bonus. Every `00:01:30` an extra
 missile spawns.
 
+![AIR BATTLE gameplay](screenshots/gameplay.png)
+
 - **Author:** 飯尾真也 (Shinya Iio)
 - **Platform:** Fujitsu FM-7, F-BASIC V3.0
 - **Controls:**

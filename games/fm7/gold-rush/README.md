@@ -5,6 +5,10 @@ reach the round target of `R × 2500` points) across changing mazes while dodgin
 the wandering scorpion and the chasing bat. Grab the light when it appears and
 press SPACE to stun the bat with your flashlight.
 
+| Title | Gameplay |
+|---|---|
+| ![GOLD RUSH title screen](screenshots/title.png) | ![GOLD RUSH gameplay](screenshots/gameplay.png) |
+
 - **Author:** 浅川 徹 (Toru Asakawa)
 - **Platform:** Fujitsu FM-7, F-BASIC V3.0
 - **Controls:** numpad **8/2/4/6** (MiSTer Edition also accepts **WASD** and

@@ -2,6 +2,8 @@
 
 Catch the falling bomb with the magic hand.
 
+![Magic Hand gameplay](screenshots/gameplay.png)
+
 - **Author:** もりあきら (A. Mori)
 - **Platform:** PC-6001 / PC-6001mkII / PC-6601, N60-BASIC, 16 KB
 - **Controls:** cursor keys or joystick to move; SPACE or the joystick button

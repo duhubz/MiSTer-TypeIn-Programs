@@ -4,6 +4,8 @@ A tense invisible-maze game for the NEC PC-8001: collect every oxygen tank
 while an alien hunts you. Use the radar to keep your bearings and break a wall
 when you are trapped.
 
+![ALIEN gameplay](screenshots/gameplay.png)
+
 - **Author:** 斉藤匡邦 (M. Saito), 1984
 - **Platform:** PC-8001, N-BASIC, 16 KB
 - **Controls:** numpad **4/6/2/8** (or the printed **1/3/2/5**) move

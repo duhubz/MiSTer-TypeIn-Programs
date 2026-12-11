@@ -3,6 +3,10 @@
 A block-breaker variant for the NEC PC-8001: move the paddle, bounce the ball,
 and clear the `P` targets before the 1:30 timer expires.
 
+| Title | Gameplay |
+|---|---|
+| ![BALL POINT title screen](screenshots/title.png) | ![BALL POINT gameplay](screenshots/gameplay.png) |
+
 - **Author:** 河野義宣 (Kouno Yoshinobu), HITODAMA SOFT (JA5YDB), 1983
 - **Platform:** PC-8001, N-BASIC, 16 KB
 - **Controls:** numpad 2/4/6/8 move the paddle down/left/right/up.

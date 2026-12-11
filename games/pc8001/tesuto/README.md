@@ -4,6 +4,8 @@ A driving-school maze game for the NEC PC-8001: steer the car around an
 invisible course and collect the `P` flags. Leaving the road costs points and
 adds a miss.
 
+![TESUTO gameplay](screenshots/gameplay.png)
+
 - **Author:** 加藤友晴 (Kato Tomoharu), 1984
 - **Platform:** PC-8001, N-BASIC, 16 KB
 - **Controls:** numpad 2/4/6/8 drive down/left/right/up.

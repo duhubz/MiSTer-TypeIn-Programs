@@ -3,6 +3,8 @@
 A short reaction game for the NEC PC-6001: dodge the bees as they scroll
 diagonally across the screen.
 
+![Bees! gameplay](screenshots/gameplay.png)
+
 - **Author:** 横田 啓 (Yokota Kei)
 - **Platform:** PC-6001 / PC-6001mkII / PC-6601, N60-BASIC, 16 KB
 - **Controls:** cursor keys or joystick to move.

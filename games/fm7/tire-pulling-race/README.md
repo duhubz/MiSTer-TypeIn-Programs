@@ -6,6 +6,10 @@ Champ—along a sandy coastal track with passing yachts and waves. Alternate two
 keys rapidly after the starting pistol (`READY!` / `ﾖｰｲ`) to out-pull your
 opponent to the finish line.
 
+| Title | Gameplay |
+|---|---|
+| ![Tire-Pulling Race title screen](screenshots/title.png) | ![Tire-Pulling Race gameplay](screenshots/gameplay.png) |
+
 - **Author:** 天下のPC1250 (Tenka no PC1250)
 - **Platform:** Fujitsu FM-7, F-BASIC V3.0
 - **Controls:**

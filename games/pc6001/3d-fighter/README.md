@@ -3,6 +3,8 @@
 A wireframe-style arcade shooter for the NEC PC-6001, published in
 *Program Pochette '84 Vol. 1* (printed pages 24-25).
 
+![3-D Fighter gameplay](screenshots/gameplay.png)
+
 - **Author:** K.M. (1984)
 - **Platform:** PC-6001 / PC-6001mkII / PC-6601, N60-BASIC, 16 KB
 - **Controls:** cursor keys or joystick to move; SPACE or the joystick button

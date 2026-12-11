@@ -6,6 +6,8 @@ your cannon with `SPACE` (`-50` points per shot) to clear mines and destroy
 enemies (`+100` points), turning defeated foes into indestructible blocks (`▓`).
 Crashing or dropping below `0` points costs a ship (`5` lives total).
 
+![Front gameplay](screenshots/gameplay.png)
+
 - **Author:** 久保田直行 (Naoyuki Kubota)
 - **Platform:** Fujitsu FM-7, F-BASIC V3.0
 - **Controls:**

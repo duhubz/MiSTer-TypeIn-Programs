@@ -5,6 +5,10 @@ scrolling mountain-arc horizons and destroy 5 enemy UFOs per round. Faster round
 clears earn a larger time bonus (`500 - TIME`), every beam shot costs 10 points,
 and reaching over 2,000 points awards one extra ship.
 
+| Title | Gameplay |
+|---|---|
+| ![JS-70 title screen](screenshots/title.png) | ![JS-70 gameplay](screenshots/gameplay.png) |
+
 - **Author:** `..G`
 - **Platform:** Fujitsu FM-7, F-BASIC V3.0
 - **Controls:** numpad **8/2/4/6** (MiSTer Edition also accepts **WASD** and
