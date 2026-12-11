@@ -1,0 +1,33 @@
+{
+  "id": "rocket-journey",
+  "system": "pc6001",
+  "title": "Rocket Journey",
+  "title_jp": "ポケットに入るようなロケット旅行",
+  "author": "KAJA",
+  "year": null,
+  "source": {
+    "publication": "Pochette (ポシェット)",
+    "printed_pages": "28",
+    "note": "Single-page scan (page 28 of Pochette); issue number and publication date are not printed on the page."
+  },
+  "verification": {
+    "status": "no-reference",
+    "summary": "No archive tape exists. 10/10 lines agreed between independent blind two-pass transcription, verified on 4x crops, and operator play-tested.",
+    "play_tested": true
+  },
+  "controls": "Cursor keys (Original) or cursor keys, WASD, and joystick (MiSTer Edition) shift the center of your circular orbit toward the square base. Avoid walls and your own trail. Press lowercase s (Original) or SPACE/s/button (MiSTer Edition) to replay.",
+  "variants": {
+    "original": {
+      "file": "Rocket Journey.p6t",
+      "sha256": "f6b9dadf9db019a2b74623d8ffa105926c1fe45382557e3239163ca5ea1187fb",
+      "size": 509,
+      "description": "Faithful reconstruction of the printed 10-line one-screen listing, including unused I=3 and the EOL-unterminated trailing quote on line 7, with P6T PAGE 2 auto-start footer."
+    },
+    "mister": {
+      "file": "Rocket Journey.p6t",
+      "sha256": "ca672a0dd3236c490185db8dd84ca7a52c40f153a137bb5e1dc3d812695f0dde",
+      "size": 1674,
+      "description": "MiSTer Edition: two-page English intro and credits, WASD/joystick/8-way steering QoL, English game-over screen with PSG silence, and SPACE/button replay loop without re-typing RUN."
+    }
+  }
+}
