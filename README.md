@@ -40,7 +40,7 @@ folder, and it does not install anything unless you add the `db_url` above.
 |---|---|---|---|---|
 | PC-6001 | [3-D Fighter](games/pc6001/3d-fighter/) | K.M. | ✅ | ✅ |
 | PC-6001 | [Bees!](games/pc6001/bees/) | 横田 啓 | ✅ | ✅ |
-| PC-6001 | [Magic Hand](games/pc6001/magic-hand/) | もりあきら | ✅ | — |
+| PC-6001 | [Magic Hand](games/pc6001/magic-hand/) | もりあきら | ✅ | ✅ |
 | PC-6001 | [Galaxy Wars](games/pc6001/galaxy-wars/) | STAR-REM | ✅ | ✅ |
 | PC-6001 | [Rocket Journey](games/pc6001/rocket-journey/) | KAJA | ✅ | ✅ |
 | PC-8001 | [ALIEN](games/pc8001/alien/) | 斉藤匡邦 | ✅ | ✅ |
