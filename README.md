@@ -61,7 +61,10 @@ image is in its `source/` folder.
 ## Original vs MiSTer Edition
 
 **Original** is the faithful reconstruction: the printed listing as published,
-with no gameplay changes. Bug-for-bug fidelity is intentional.
+with no gameplay changes. Bug-for-bug fidelity is intentional. When a
+published magazine listing contains genuine bugs, an optional
+`<Game> (Bugfixed)` image is included alongside the untouched listing inside
+the same `Original/` folder (no extra folder).
 
 **MiSTer Edition** is a clearly documented derivative. Typical changes are:
 

@@ -28,8 +28,8 @@ from urllib.parse import quote
 
 REPO_ROOT = Path(__file__).resolve().parent.parent
 
-# Filenames may include single interior spaces; download URLs are percent-encoded.
-SAFE_FILENAME = re.compile(r"^[A-Za-z0-9](?:[A-Za-z0-9._-]| (?=[A-Za-z0-9_-]))*$")
+# Filenames may include single interior spaces and ASCII parentheses; download URLs are percent-encoded.
+SAFE_FILENAME = re.compile(r"^[A-Za-z0-9](?:[A-Za-z0-9._()-]| (?=[A-Za-z0-9_(-]))*$")
 
 
 class CatalogError(ValueError):
@@ -46,11 +46,32 @@ def _read_json(path: Path) -> dict[str, Any]:
     return data
 
 
+def _resolve_edition(editions: dict[str, Any], edition: str) -> tuple[str, str]:
+    spec = editions[edition]
+    if isinstance(spec, str) and spec:
+        return edition, spec
+    if isinstance(spec, dict):
+        mister_folder = spec.get("mister_folder")
+        repo_folder = spec.get("repo_folder", edition)
+        if (
+            isinstance(mister_folder, str)
+            and mister_folder
+            and isinstance(repo_folder, str)
+            and repo_folder
+        ):
+            return repo_folder, mister_folder
+    raise CatalogError(f"systems.json: invalid edition config for {edition!r}")
+
+
 def load_systems(repo_root: Path) -> dict[str, Any]:
     config = _read_json(repo_root / "systems.json")
     for key in ("db_id", "base_files_url", "collection_folder", "editions", "systems"):
         if key not in config:
             raise CatalogError(f"systems.json: missing {key!r}")
+    if not isinstance(config["editions"], dict) or not config["editions"]:
+        raise CatalogError("systems.json: 'editions' must be a non-empty object")
+    for edition in config["editions"]:
+        _resolve_edition(config["editions"], edition)
     if not config["base_files_url"].endswith("/"):
         raise CatalogError("systems.json: base_files_url must end with '/'")
     for system_id, system in config["systems"].items():
@@ -97,7 +118,8 @@ def _validate_variant(
             f"for {system_id}"
         )
 
-    path = game_dir / edition / filename
+    repo_folder, _ = _resolve_edition(config["editions"], edition)
+    path = game_dir / repo_folder / filename
     if not path.is_file():
         raise CatalogError(f"{label}: missing file {path}")
 
@@ -200,12 +222,13 @@ def build_database(
         system_id = game["system"]
         mister_folder = config["systems"][system_id]["mister_folder"]
         for edition, resolved in game["resolved"].items():
+            repo_folder, edition_mister_folder = _resolve_edition(editions, edition)
             relative = "/".join(
                 [
                     "games",
                     mister_folder,
                     config["collection_folder"],
-                    editions[edition],
+                    edition_mister_folder,
                     resolved["file"],
                 ]
             )
@@ -215,7 +238,7 @@ def build_database(
             # The database key is the SD-card path, but the download URL must
             # point at the file where it actually lives in this repository.
             repo_relative = (
-                game["game_dir"] / edition / resolved["file"]
+                game["game_dir"] / repo_folder / resolved["file"]
             ).relative_to(repo_root).as_posix()
 
             for parent in reversed(Path(relative).parents):

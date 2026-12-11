@@ -12,7 +12,7 @@
   },
   "verification": {
     "status": "archive-match",
-    "summary": "327/327 lines verified via strictly blind two-pass scan transcription, 2x crop and 44px monospace ruler inspection, and line-by-line token comparison against Hubz's Gaming Alexandria .t77 (272/327 byte-identical; 4 printed magazine bugs fixed in Hubz's copy, plus 3 code/UI typos, 16 katakana typos, and cosmetic spacing/dash differences reported). MiSTer Edition built with the deterministic native FM-7 .t77 encoder from source/mister.txt and verified via round-trip T77 parsing (checksum OK, 349 lines, 13,949 program bytes), static flow/basic checks (0 findings), token diff (250/250 unmodified original lines are token-identical), and headless CSCP smoke tests across intro screens, Command Menu, and Solar System map.",
+    "summary": "327/327 lines verified via strictly blind two-pass scan transcription, 2x crop and 44px monospace ruler inspection, and line-by-line token comparison against Hubz's Gaming Alexandria .t77 (272/327 byte-identical; 4 printed magazine bugs fixed in Hubz's copy, plus 3 code/UI typos, 16 katakana typos, and cosmetic spacing/dash differences reported). Bugfixed Original built with the native FM-7 .t77 encoder from source/bugfixed.txt and verified via round-trip T77 parsing (checksum OK, 327 lines, 317/327 byte-identical to Original with only the 10 bugfix lines changed), static flow/basic checks (0 findings), and headless CSCP smoke check (LOAD -> RUN to setup prompt). MiSTer Edition built with the deterministic native FM-7 .t77 encoder from source/mister.txt and verified via round-trip T77 parsing (checksum OK, 349 lines, 13,919 program bytes), static flow/basic checks (0 findings), token diff (249/249 unmodified original lines are token-identical), and headless CSCP smoke tests across intro screens, Command Menu, and Solar System map.",
     "play_tested": false
   },
   "controls": "Keyboard-driven strategy simulation (1-4 players). Enter Y/N and family names at startup; enter 0 for the Command Menu, 1-10 for maps/tables/orders/actions, and 11 to end your turn each day.",
@@ -23,10 +23,16 @@
       "size": 680266,
       "description": "Faithful reconstruction of the printed F-BASIC V3.0 listing, built directly into a .t77 cassette image."
     },
+    "bugfixed": {
+      "file": "Planet Miners (Bugfixed).t77",
+      "sha256": "bdcd7f665d5f0ea0bc3814f5aa9192d6cc75ec8a45ea0fa2e2e6245ae995d241",
+      "size": 680046,
+      "description": "Original Japanese F-BASIC V3.0 listing with all Japanese text preserved and fixes applied for 8 printed magazine bugs."
+    },
     "mister": {
       "file": "Planet Miners.t77",
-      "sha256": "5a27b9e01eb90ffcea056efc687b0638e51552dea394aa6119e31da5bddcfc7f",
-      "size": 713230,
+      "sha256": "a6307a37c5abd5c9424caa7e4f7fffe5d5512a4c32cb21d914d9aa899ebf0ff0",
+      "size": 711690,
       "description": "MiSTer Edition: two-page English intro and instructions, full English translation of all Japanese menus, prompts, and reports, plus fixes for 8 printed magazine bugs."
     }
   }

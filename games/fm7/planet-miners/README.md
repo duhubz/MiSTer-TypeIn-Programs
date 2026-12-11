@@ -25,6 +25,7 @@ after ~40 days.
 | Variant | File | What it is |
 |---|---|---|
 | Original | `original/Planet Miners.t77` | Faithful reconstruction of the printed F-BASIC V3.0 listing. |
+| Original (Bugfixed) | `original/Planet Miners (Bugfixed).t77` | Japanese original listing with fixes for 8 printed magazine bugs (installed in `Original/`). |
 | MiSTer Edition | `mister/Planet Miners.t77` | Two-page English intro, full English translation of all menus/prompts/reports, and fixes for 8 printed magazine bugs. |
 
 ### What the MiSTer Edition changes
@@ -34,11 +35,12 @@ after ~40 days.
 - **Full English translation** of all Japanese half-width katakana strings,
   including default family names (`270`: `IKENO`, `TAKEICHI`, `MACHIDA`,
   `NARUMI`), setup prompts (`290`–`310`), Command Menu (`460`–`570`), prompts
-  and table headers (`620`, `650`, `710`, `770`–`780`, `1030`, `1230`),
+  and table headers (`620`, `650`, `710`, `760`–`780`, `1030`, `1230`),
   protest/sabotage/claim-jump messages (`1370`–`2170`), turn arrivals and
   concession grants (`2870`, `3030`–`3070`, `3160`–`3170`), and End of Game
   report (`3200`–`3210`).
-- **Fixes for authentic printed magazine bugs** (kept untouched in `Original`):
+- **Fixes for authentic printed magazine bugs** (kept untouched in `Original`;
+  fixed in both `Original (Bugfixed)` and `MiSTer Edition`):
   - `30`: corrected `"SOLER SYSTEM"` typo to `"SOLAR SYSTEM"`.
   - `330`: fixed `P%(K-1)=0` to `P(K-1)=0` so political penalties reset on
     replay.
@@ -69,11 +71,15 @@ overlay** (**Tape Rewind** is in the OSD if you want to reload).
   byte-identical; 4 printed magazine bugs were fixed in Hubz's copy, plus
   minor katakana/spacing differences), plus headless CSCP smoke check (`LOAD` →
   `RUN` to setup prompt).
+- **Original (Bugfixed):** built with the native FM-7 `.t77` encoder from
+  `source/bugfixed.txt` (`327` lines, `317/327` byte-identical to `Original`
+  with only the `10` bugfix lines changed), static `flow`/`basic_checks` (0
+  findings), and headless CSCP smoke check (`LOAD` → `RUN` to setup prompt).
 - **MiSTer Edition:** rebuilt with the deterministic native FM-7 `.t77`
   encoder from `source/mister.txt` and verified via round-trip `.t77` parsing
-  (checksum OK, `349` lines, max `96` payload bytes, `13,949` total program
+  (checksum OK, `349` lines, max `96` payload bytes, `13,919` total program
   bytes), static `flow`/`basic_checks` (0 warnings), token-by-token diff
-  against Original (all `250` unmodified lines are token-identical), and
+  against Original (all `249` unmodified lines are token-identical), and
   headless CSCP smoke checks across both intro screens, the Command Menu, and
   the Solar System map.
 

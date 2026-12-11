@@ -4,6 +4,10 @@
   "collection_folder": "_Type-Ins",
   "editions": {
     "original": "Original",
+    "bugfixed": {
+      "mister_folder": "Original",
+      "repo_folder": "original"
+    },
     "mister": "MiSTer Edition"
   },
   "systems": {

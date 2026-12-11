@@ -36,7 +36,11 @@ The magazine itself printed a typo, or the game has a genuine bug (for example
 a replay that crashes).
 
 - Keep `Original` as published. Fidelity is the point.
-- Apply the fix only to the **MiSTer Edition**.
+- Apply the fix to the **MiSTer Edition**.
+- When preserving a playable Japanese original makes sense, also include a
+  `bugfixed` variant (`original/<Game> (Bugfixed).<ext>` built from
+  `source/bugfixed.txt`), which lives alongside the untouched original inside
+  `Original/` on the SD card without creating a third folder.
 - Record the change in `game.json` and the game `README.md`.
 - If an official magazine errata exists, cite it in the game `README.md`.
 
@@ -61,9 +65,9 @@ pipeline and re-run the game's verification before merging.
    - `source/` — the readable listing used to build the image;
    - `original/` — the verified tape image;
    - optionally `mister/` — a documented MiSTer Edition.
-2. Use a **safe filename**: ASCII letters, digits, `.`, `_`, `-`, and single
-   interior spaces only. Download URLs are percent-encoded automatically by
-   `scripts/build_db.py`.
+2. Use a **safe filename**: ASCII letters, digits, `.`, `_`, `-`, `(` `)`, and
+   single interior spaces only. Download URLs are percent-encoded
+   automatically by `scripts/build_db.py`.
 3. Fill in `sha256` and `size` for every variant. `scripts/build_db.py
    --check` fails if they do not match.
 4. Document provenance and verification in `game.json`:
