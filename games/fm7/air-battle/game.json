@@ -1,0 +1,33 @@
+{
+  "id": "air-battle",
+  "system": "fm7",
+  "title": "AIR BATTLE",
+  "title_jp": null,
+  "author": "飯尾真也 (Shinya Iio)",
+  "year": null,
+  "source": {
+    "publication": "Program Pochette",
+    "printed_pages": "38",
+    "note": "Exact issue year/volume is not printed on page 38. Code occupies printed page 38 (excluding the editorial Check Point modification box on the right)."
+  },
+  "verification": {
+    "status": "no-reference",
+    "summary": "No archive tape exists. 17/17 lines verified via blind two-pass transcription, 4x crop inspection + pixel-pitch spacing check, Studio v2 line review, and operator play-test in XM7 (Original). MiSTer Edition built with the deterministic native FM-7 .t77 encoder and verified via round-trip T77 parsing (checksum OK, 43 lines), static flow/basic checks (0 findings), and token diff (14/14 unmodified original lines are token-identical).",
+    "play_tested": true
+  },
+  "controls": "Original: 1 (left), 2 (down), 3 (right), 5 (up); uppercase S replays normally and uppercase D replays with scrambled palette colors on Game Over. MiSTer Edition: accepts 1/2/3/5, numpad 2/4/6/8, WASD, and FM-7 cursor arrows (CHR$(28)-CHR$(31)); SPACE or S/s replays normally and D/d replays with scrambled colors. With Joypad keys: On in the FM-7_MiSTer core OSD, D-pad moves and B acts as SPACE to advance the intro and replay.",
+  "variants": {
+    "original": {
+      "file": "Air-Battle.t77",
+      "sha256": "348e69c44caf80bfcf7c1c5c17dcc5009af573a8be24b0d62f72cab9dc38ad41",
+      "size": 93474,
+      "description": "Faithful reconstruction of the printed F-BASIC V3.0 listing, built directly into a .t77 cassette image."
+    },
+    "mister": {
+      "file": "Air-Battle.t77",
+      "sha256": "7741bc81f1745e3134cf40d57b95eb7d6deb5385cd863ef24cec035b5c3d8d9e",
+      "size": 146906,
+      "description": "MiSTer Edition: two-page English intro and instructions, translated STAGE HUD label, WASD, FM-7 cursor arrows (CHR$(28)-CHR$(31)), and numpad/D-pad 2/4/6/8 support alongside 1/2/3/5, plus a visible Game Over prompt accepting SPACE, S/s, and D/d."
+    }
+  }
+}

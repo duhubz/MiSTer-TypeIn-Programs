@@ -48,6 +48,8 @@ folder, and it does not install anything unless you add the `db_url` above.
 | FM-7 | [GOLD RUSH](games/fm7/gold-rush/) | 浅川 徹 | ✅ | ✅ |
 | FM-7 | [JS-70](games/fm7/js-70/) | ..G | ✅ | ✅ |
 | FM-7 | [Tire-Pulling Race](games/fm7/tire-pulling-race/) | 天下のPC1250 | ✅ | ✅ |
+| FM-7 | [AIR BATTLE](games/fm7/air-battle/) | 飯尾真也 | ✅ | ✅ |
+| FM-7 | [Front](games/fm7/front/) | 久保田直行 | ✅ | ✅ |
 
 Each game folder has a `README.md` with controls, loading notes, and exactly
 what the MiSTer Edition changes. The plain-text listing used to build each

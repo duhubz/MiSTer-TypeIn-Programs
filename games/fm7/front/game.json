@@ -1,0 +1,33 @@
+{
+  "id": "front",
+  "system": "fm7",
+  "title": "Front",
+  "title_jp": null,
+  "author": "久保田直行 (Naoyuki Kubota)",
+  "year": null,
+  "source": {
+    "publication": "Program Pochette",
+    "printed_pages": "37",
+    "note": "Exact issue year/volume is not printed on page 37. Code occupies printed page 37 (excluding the editorial Check Point modification box on the right)."
+  },
+  "verification": {
+    "status": "no-reference",
+    "summary": "No archive tape exists. 22/22 lines verified via blind two-pass transcription, 4x crop inspection, Studio v2 line review, and operator play-test in XM7 (Original). MiSTer Edition built with the deterministic native FM-7 .t77 encoder and verified via round-trip T77 parsing (checksum OK, 48 lines), static flow/basic checks (0 findings), and token diff (21/21 unmodified original lines are token-identical).",
+    "play_tested": true
+  },
+  "controls": "Original: 1 (left), 2 (down), 3 (right), 5 (up), SPACE to fire cannon, uppercase Y to replay on Game Over. MiSTer Edition: accepts 1/2/3/5, numpad 2/4/6/8, WASD, and FM-7 cursor arrows (CHR$(28)-CHR$(31)); SPACE fires cannon; SPACE or Y/y replays (N/n quits) on Game Over. With Joypad keys: On in the FM-7_MiSTer core OSD, D-pad moves and B acts as SPACE to fire, advance the intro, and replay.",
+  "variants": {
+    "original": {
+      "file": "Front.t77",
+      "sha256": "8f56b3b158fb3084ce03268224faeec3f63bb832b93fda2e70075845138f9006",
+      "size": 75518,
+      "description": "Faithful reconstruction of the printed F-BASIC V3.0 listing, built directly into a .t77 cassette image."
+    },
+    "mister": {
+      "file": "Front.t77",
+      "sha256": "85dd99358102ad28b16ecf02070b086fbaf8754dfb9f06f5c9e297586c082124",
+      "size": 127366,
+      "description": "MiSTer Edition: two-page English intro and instructions, WASD, FM-7 cursor arrows (CHR$(28)-CHR$(31)), and numpad/D-pad 2/4/6/8 support alongside 1/2/3/5, plus SPACE/Y/N replay with input drain."
+    }
+  }
+}
