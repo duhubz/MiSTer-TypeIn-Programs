@@ -1,0 +1,33 @@
+{
+  "id": "popping-crusher",
+  "system": "fm7",
+  "title": "Popping Crusher",
+  "title_jp": "ポッピング・クラッシャー",
+  "author": "中越 靖行 (Yasuyuki Nakagoshi)",
+  "year": 1984,
+  "source": {
+    "publication": "Program Pochette '84 Volume 1",
+    "printed_pages": "52-54",
+    "note": "Title/intro on page 52; listing on pages 53-54 (lines 100-440 on p.53, 450-760 on p.54, excluding the editorial Check Point line 735 color tip)."
+  },
+  "verification": {
+    "status": "archive-match",
+    "summary": "67/67 lines verified via strictly blind two-pass scan transcription, 2x/crop inspection, and 3-way token comparison against Hubz's Gaming Alexandria .t77 (59/67 token-identical; differences are only cosmetic indent spaces on lines 530-590 and comment typo ｻﾌﾞﾊｰﾁﾝ vs ｻﾌﾞﾙｰﾁﾝ on line 680) and typeinarchive's .t77 (63/67 token-identical; differences are comment typo '=----- mtssile ----' on line 320, dropped indent on line 350, and graphic ○/╳ vs printed ASCII \"o\"/\"X\" on lines 550-560). MiSTer Edition built with the deterministic native FM-7 .t77 encoder and verified via round-trip T77 parsing (checksum OK, 91 lines), static flow/basic checks (0 findings), token diff (65/65 unmodified original lines are token-identical), and headless CSCP smoke tests on both Original and MiSTer Edition.",
+    "play_tested": false
+  },
+  "controls": "Original: 1 (left beam), 3 (right beam), any other key (missile), lowercase y + Enter to replay on Game Over. MiSTer Edition: 1/4/A/Left arrow (left beam), 3/6/D/Right arrow (right beam), SPACE or any other key (missile); SPACE or Y/y replays (N/n quits) on Game Over. With Joypad keys: On in the FM-7_MiSTer core OSD, D-pad Left/Right fires beams, B (SPACE) fires missiles and advances the intro/replay, R=Y, L=N.",
+  "variants": {
+    "original": {
+      "file": "Popping Crusher.t77",
+      "sha256": "a8974986c02a7dc455c1e00ee8d330cab355da2ac6798e00f6e83fb3a97bd51f",
+      "size": 83350,
+      "description": "Faithful reconstruction of the printed F-BASIC V3.0 listing, built directly into a .t77 cassette image."
+    },
+    "mister": {
+      "file": "Popping Crusher.t77",
+      "sha256": "a6d42b85ca82712594ae07aee855ce303d58d395afb22651ca54bc7fd5f1b851",
+      "size": 131238,
+      "description": "MiSTer Edition: two-page English intro and instructions, left/right beam support on 4/6, A/D, and FM-7 cursor arrows alongside 1/3, plus SPACE/Y/N replay with input drain."
+    }
+  }
+}

@@ -51,6 +51,7 @@ folder, and it does not install anything unless you add the `db_url` above.
 | FM-7 | [Tire-Pulling Race](games/fm7/tire-pulling-race/) | 天下のPC1250 | ✅ | ✅ |
 | FM-7 | [AIR BATTLE](games/fm7/air-battle/) | 飯尾真也 | ✅ | ✅ |
 | FM-7 | [Front](games/fm7/front/) | 久保田直行 | ✅ | ✅ |
+| FM-7 | [Popping Crusher](games/fm7/popping-crusher/) | 中越 靖行 | ✅ | ✅ |
 
 Each game folder has a `README.md` with controls, loading notes, and exactly
 what the MiSTer Edition changes. The plain-text listing used to build each
