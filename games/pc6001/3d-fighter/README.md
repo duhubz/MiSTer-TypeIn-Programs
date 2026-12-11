@@ -12,8 +12,8 @@ A wireframe-style arcade shooter for the NEC PC-6001, published in
 
 | Variant | File | What it is |
 |---|---|---|
-| Original | `original/3-D-Fighter.p6t` | Faithful reconstruction of the printed listing. |
-| MiSTer Edition | `mister/3-D-Fighter.p6t` | Adds a two-page English intro/credits screen and a replay fix. The original Japanese title routine is kept in the listing but is no longer called. |
+| Original | `original/3-D Fighter.p6t` | Faithful reconstruction of the printed listing. |
+| MiSTer Edition | `mister/3-D Fighter.p6t` | Adds a two-page English intro/credits screen and a replay fix. The original Japanese title routine is kept in the listing but is no longer called. |
 
 ## Running it on MiSTer
 

@@ -8,6 +8,7 @@ import sys
 import tempfile
 import unittest
 from pathlib import Path
+from urllib.parse import unquote
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "scripts"))
 
@@ -18,7 +19,7 @@ SYSTEMS = {
     "db_id": "test_typein",
     "base_files_url": "https://example.invalid/repo/main/",
     "collection_folder": "_Type-Ins",
-    "editions": {"original": "Original", "mister": "MiSTer-Edition"},
+    "editions": {"original": "Original", "mister": "MiSTer Edition"},
     "systems": {
         "pc6001": {
             "name": "NEC PC-6001",
@@ -37,8 +38,8 @@ class BuildDbTest(unittest.TestCase):
         self.game_dir = self.root / "games" / "pc6001" / "demo"
         for edition in ("original", "mister"):
             (self.game_dir / edition).mkdir(parents=True)
-        (self.game_dir / "original" / "Demo.p6t").write_bytes(b"abc")
-        (self.game_dir / "mister" / "Demo.p6t").write_bytes(b"abcd")
+        (self.game_dir / "original" / "Demo One.p6t").write_bytes(b"abc")
+        (self.game_dir / "mister" / "Demo One.p6t").write_bytes(b"abcd")
         self.write_manifest()
 
     def tearDown(self) -> None:
@@ -48,10 +49,10 @@ class BuildDbTest(unittest.TestCase):
         manifest = {
             "id": "demo",
             "system": "pc6001",
-            "title": "Demo",
+            "title": "Demo One",
             "variants": {
-                "original": {"file": "Demo.p6t", "size": 3},
-                "mister": {"file": "Demo.p6t", "size": 4},
+                "original": {"file": "Demo One.p6t", "size": 3},
+                "mister": {"file": "Demo One.p6t", "size": 4},
             },
         }
         manifest.update(overrides)
@@ -66,8 +67,8 @@ class BuildDbTest(unittest.TestCase):
         self.assertEqual(db["db_id"], "test_typein")
         self.assertEqual(db["timestamp"], 1234)
 
-        original = "games/PC6001/_Type-Ins/Original/Demo.p6t"
-        mister = "games/PC6001/_Type-Ins/MiSTer-Edition/Demo.p6t"
+        original = "games/PC6001/_Type-Ins/Original/Demo One.p6t"
+        mister = "games/PC6001/_Type-Ins/MiSTer Edition/Demo One.p6t"
         self.assertEqual(
             sorted(db["files"]), sorted([original, mister])
         )
@@ -75,7 +76,7 @@ class BuildDbTest(unittest.TestCase):
         self.assertEqual(db["files"][original]["size"], 3)
         self.assertEqual(
             db["files"][original]["url"],
-            "https://example.invalid/repo/main/games/pc6001/demo/original/Demo.p6t",
+            "https://example.invalid/repo/main/games/pc6001/demo/original/Demo%20One.p6t",
         )
         self.assertEqual(db["files"][original]["tags"], ["pc6001", "original", "type-in"])
         self.assertEqual(db["files"][original]["path"], "pext")
@@ -85,7 +86,7 @@ class BuildDbTest(unittest.TestCase):
             "games/PC6001",
             "games/PC6001/_Type-Ins",
             "games/PC6001/_Type-Ins/Original",
-            "games/PC6001/_Type-Ins/MiSTer-Edition",
+            "games/PC6001/_Type-Ins/MiSTer Edition",
         }
         self.assertEqual(set(db["folders"]), expected_folders)
 
@@ -94,32 +95,42 @@ class BuildDbTest(unittest.TestCase):
         base = SYSTEMS["base_files_url"]
         for entry in db["files"].values():
             self.assertTrue(entry["url"].startswith(base))
-            repo_path = entry["url"][len(base):]
+            self.assertNotIn(" ", entry["url"])
+            repo_path = unquote(entry["url"][len(base):])
             self.assertTrue((self.root / repo_path).is_file(), repo_path)
 
     def test_size_mismatch_is_rejected(self) -> None:
         self.write_manifest(
-            variants={"original": {"file": "Demo.p6t", "size": 99}}
+            variants={"original": {"file": "Demo One.p6t", "size": 99}}
         )
         with self.assertRaises(build_db.CatalogError):
             build_db.build_database(self.root)
 
     def test_sha256_mismatch_is_rejected(self) -> None:
         self.write_manifest(
-            variants={"original": {"file": "Demo.p6t", "sha256": "0" * 64}}
+            variants={"original": {"file": "Demo One.p6t", "sha256": "0" * 64}}
         )
         with self.assertRaises(build_db.CatalogError):
             build_db.build_database(self.root)
 
     def test_extension_must_match_system(self) -> None:
-        self.write_manifest(variants={"original": {"file": "Demo.t88"}})
+        self.write_manifest(variants={"original": {"file": "Demo One.t88"}})
         with self.assertRaises(build_db.CatalogError):
             build_db.build_database(self.root)
 
-    def test_filename_with_space_is_rejected(self) -> None:
-        self.write_manifest(variants={"original": {"file": "Demo One.p6t"}})
-        with self.assertRaises(build_db.CatalogError):
-            build_db.build_database(self.root)
+    def test_invalid_filenames_are_rejected(self) -> None:
+        for bad in (
+            " Demo.p6t",
+            "Demo.p6t ",
+            "Demo  One.p6t",
+            "Demo .p6t",
+            "sub/Demo.p6t",
+            "Demo\\One.p6t",
+        ):
+            with self.subTest(bad=bad):
+                self.write_manifest(variants={"original": {"file": bad}})
+                with self.assertRaises(build_db.CatalogError):
+                    build_db.build_database(self.root)
 
     def test_id_must_match_directory(self) -> None:
         self.write_manifest(id="something-else")

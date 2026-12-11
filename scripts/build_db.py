@@ -24,11 +24,12 @@ import time
 import zipfile
 from pathlib import Path
 from typing import Any
+from urllib.parse import quote
 
 REPO_ROOT = Path(__file__).resolve().parent.parent
 
-# Filenames go into URLs, so keep them boring: ASCII, no spaces, no separators.
-SAFE_FILENAME = re.compile(r"^[A-Za-z0-9][A-Za-z0-9._-]*$")
+# Filenames may include single interior spaces; download URLs are percent-encoded.
+SAFE_FILENAME = re.compile(r"^[A-Za-z0-9](?:[A-Za-z0-9._-]| (?=[A-Za-z0-9_-]))*$")
 
 
 class CatalogError(ValueError):
@@ -84,8 +85,8 @@ def _validate_variant(
         raise CatalogError(f"{label}: variant is missing 'file'")
     if not SAFE_FILENAME.match(filename):
         raise CatalogError(
-            f"{label}: filename {filename!r} must be ASCII with no spaces "
-            "or path separators"
+            f"{label}: filename {filename!r} must be ASCII with no leading/trailing/"
+            "double spaces or path separators"
         )
 
     suffix = Path(filename).suffix.lower()
@@ -226,7 +227,7 @@ def build_database(
             files[relative] = {
                 "hash": resolved["md5"],
                 "size": resolved["size"],
-                "url": base + repo_relative,
+                "url": base + quote(repo_relative, safe="/"),
                 "path": "pext",
                 "tags": [system_id, edition, "type-in"],
             }

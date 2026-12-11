@@ -17,8 +17,8 @@ press SPACE to stun the bat with your flashlight.
 
 | Variant | File | What it is |
 |---|---|---|
-| Original | `original/Gold-Rush.t77` | Faithful reconstruction of the printed F-BASIC V3.0 listing. |
-| MiSTer Edition | `mister/Gold-Rush.t77` | English intro/instructions, translated enemy/HUD labels, WASD and arrow keys alongside numpad 8/2/4/6, and SPACE-to-replay on Game Over. |
+| Original | `original/Gold Rush.t77` | Faithful reconstruction of the printed F-BASIC V3.0 listing. |
+| MiSTer Edition | `mister/Gold Rush.t77` | English intro/instructions, translated enemy/HUD labels, WASD and arrow keys alongside numpad 8/2/4/6, and SPACE-to-replay on Game Over. |
 
 ### What the MiSTer Edition changes
 
@@ -35,7 +35,7 @@ press SPACE to stun the bat with your flashlight.
 
 ## Running it on MiSTer
 
-Load `Gold-Rush.t77` via **Load Tape** in the FM-7 core OSD. At the F-BASIC
+Load `Gold Rush.t77` via **Load Tape** in the FM-7 core OSD. At the F-BASIC
 `Ready` prompt, type `RUN""` and press Enter (quotes are **Shift+2** on the
 FM-7 JIS keyboard) — or type `LOAD`, wait for `Ready`, and then type `RUN`.
 Tape loading runs at **3x** by default with a bottom-left **Tape overlay**

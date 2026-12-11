@@ -18,13 +18,13 @@
   "controls": "Original: alternate N and M rapidly to pull your tire; SPACE starts the race and replays after Game Over. MiSTer Edition: alternate any left-group key (N, A, W, numpad 4/8, or Left/Up arrow CHR$(29)/CHR$(30)) and right-group key (M, D, S, numpad 6/2, or Right/Down arrow CHR$(28)/CHR$(31)); SPACE advances prompts and replays; Enter at YOUR NAME= defaults to PLAYER. With Joypad keys: On in the FM-7_MiSTer core OSD, alternate D-pad Left/Right (4/6) or Up/Down (8/2) or L/R (N/Y), press B for SPACE, and press A for RETURN.",
   "variants": {
     "original": {
-      "file": "Tire-Pulling-Race.t77",
+      "file": "Tire-Pulling Race.t77",
       "sha256": "ce37c2a9e6fc057ab7fd5d1c05aa38fd8bb5d5b62b8daf985fbc080006f0c3ec",
       "size": 259450,
       "description": "Faithful reconstruction of the printed F-BASIC V3.0 listing, built directly into a .t77 cassette image."
     },
     "mister": {
-      "file": "Tire-Pulling-Race.t77",
+      "file": "Tire-Pulling Race.t77",
       "sha256": "107f6cd649d6865e6180833a4330e25cb0472146bd31d945c7b6a1816287b2ff",
       "size": 313718,
       "description": "MiSTer Edition: two-page English intro and instructions, translated title/opponent/HUD text, WASD, FM-7 cursor arrows (CHR$(28)-CHR$(31)), and numpad/joypad D-pad + L/R support, line 400 INKET$ and line 540 missing NEXT fixes, line 815 ERASE of one-shot init buffers to prevent Out of Memory in 820, and SPACE-to-replay."

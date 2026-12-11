@@ -18,13 +18,13 @@
   "controls": "Cursor keys or joystick to move. SPACE or the joystick button to fire.",
   "variants": {
     "original": {
-      "file": "3-D-Fighter.p6t",
+      "file": "3-D Fighter.p6t",
       "sha256": "f7f81907f8b18745d1f9dd7b86f23fa81d3773f5bc9fb3cae0ff7c1e142d83e5",
       "size": 2740,
       "description": "Faithful reconstruction of the printed listing, with the DLE-compatible auto-run footer."
     },
     "mister": {
-      "file": "3-D-Fighter.p6t",
+      "file": "3-D Fighter.p6t",
       "sha256": "178b89fdd3a199fac94fc3d4488b982b7f630870e8c818d67663a6d067f8bfd4",
       "size": 3279,
       "description": "MiSTer Edition: two-page English intro and credits, plus a replay fix. The original title routine is kept but unused."

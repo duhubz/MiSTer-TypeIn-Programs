@@ -19,13 +19,13 @@
   "controls": "Numpad 2/4/6/8 move the paddle down/left/right/up. Bounce the ball into the P targets before the 1:30 timer runs out.",
   "variants": {
     "original": {
-      "file": "Ball-Point.t88",
+      "file": "Ball Point.t88",
       "sha256": "32bd1940f3e8256645b76dbcda4de70c0d265e57933385e4dc8d33edcbf8135f",
       "size": 2836,
       "description": "Reviewed reconstruction of the printed listing, token-identical to the archive tape."
     },
     "mister": {
-      "file": "Ball-Point.t88",
+      "file": "Ball Point.t88",
       "sha256": "410a5327f8e68269da28bfb0f4f4847db8e0a19c822c7067fa3f5f06ad54ac60",
       "size": 3170,
       "description": "MiSTer Edition: English intro and credits, an English title/legend screen, and spelling fixes on the score and hi-score lines."

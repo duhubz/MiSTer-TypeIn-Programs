@@ -20,11 +20,11 @@ Then run **Update All** (or the MiSTer Downloader). Files are installed as:
 
 ```text
 /media/fat/games/PC6001/_Type-Ins/Original/
-/media/fat/games/PC6001/_Type-Ins/MiSTer-Edition/
+/media/fat/games/PC6001/_Type-Ins/MiSTer Edition/
 /media/fat/games/PC8001/_Type-Ins/Original/
-/media/fat/games/PC8001/_Type-Ins/MiSTer-Edition/
+/media/fat/games/PC8001/_Type-Ins/MiSTer Edition/
 /media/fat/games/FM-7/_Type-Ins/Original/
-/media/fat/games/FM-7/_Type-Ins/MiSTer-Edition/
+/media/fat/games/FM-7/_Type-Ins/MiSTer Edition/
 ```
 
 The `_Type-Ins` folder sorts near the top of each core's tape picker. Files are
@@ -42,6 +42,7 @@ folder, and it does not install anything unless you add the `db_url` above.
 | PC-6001 | [Bees!](games/pc6001/bees/) | 横田 啓 | ✅ | ✅ |
 | PC-6001 | [Magic Hand](games/pc6001/magic-hand/) | もりあきら | ✅ | — |
 | PC-6001 | [Galaxy Wars](games/pc6001/galaxy-wars/) | STAR-REM | ✅ | ✅ |
+| PC-6001 | [Rocket Journey](games/pc6001/rocket-journey/) | KAJA | ✅ | ✅ |
 | PC-8001 | [ALIEN](games/pc8001/alien/) | 斉藤匡邦 | ✅ | ✅ |
 | PC-8001 | [BALL POINT](games/pc8001/ball-point/) | 河野義宣 | ✅ | ✅ |
 | PC-8001 | [TESUTO](games/pc8001/tesuto/) | 加藤友晴 | ✅ | ✅ |

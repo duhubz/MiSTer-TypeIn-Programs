@@ -11,8 +11,8 @@ and clear the `P` targets before the 1:30 timer expires.
 
 | Variant | File | What it is |
 |---|---|---|
-| Original | `original/Ball-Point.t88` | Reviewed reconstruction of the printed listing. |
-| MiSTer Edition | `mister/Ball-Point.t88` | English intro/credits and an English title/legend screen, plus score-line spelling fixes. |
+| Original | `original/Ball Point.t88` | Reviewed reconstruction of the printed listing. |
+| MiSTer Edition | `mister/Ball Point.t88` | English intro/credits and an English title/legend screen, plus score-line spelling fixes. |
 
 ### What the MiSTer Edition changes
 

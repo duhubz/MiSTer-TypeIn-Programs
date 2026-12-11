@@ -18,13 +18,13 @@
   "controls": "Original: 1 (left), 2 (down), 3 (right), 5 (up); uppercase S replays normally and uppercase D replays with scrambled palette colors on Game Over. MiSTer Edition: accepts 1/2/3/5, numpad 2/4/6/8, WASD, and FM-7 cursor arrows (CHR$(28)-CHR$(31)); SPACE or S/s replays normally and D/d replays with scrambled colors. With Joypad keys: On in the FM-7_MiSTer core OSD, D-pad moves and B acts as SPACE to advance the intro and replay.",
   "variants": {
     "original": {
-      "file": "Air-Battle.t77",
+      "file": "Air Battle.t77",
       "sha256": "348e69c44caf80bfcf7c1c5c17dcc5009af573a8be24b0d62f72cab9dc38ad41",
       "size": 93474,
       "description": "Faithful reconstruction of the printed F-BASIC V3.0 listing, built directly into a .t77 cassette image."
     },
     "mister": {
-      "file": "Air-Battle.t77",
+      "file": "Air Battle.t77",
       "sha256": "83dde6712f2b89ab2641ddbb50abc9a626b21fdb056fc1b380b9f9bfa4e255d2",
       "size": 146378,
       "description": "MiSTer Edition: two-page English intro and instructions, translated STAGE HUD label, WASD, FM-7 cursor arrows (CHR$(28)-CHR$(31)), and numpad/D-pad 2/4/6/8 support alongside 1/2/3/5, plus a visible Game Over prompt accepting SPACE, S/s, and D/d."

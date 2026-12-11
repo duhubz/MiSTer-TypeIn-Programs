@@ -18,13 +18,13 @@
   "controls": "LEFT/RIGHT cursor keys move the rocket. SPACE thrusts upward. Avoid meteors and UFOs; clear the UFOs to advance.",
   "variants": {
     "original": {
-      "file": "Galaxy-Wars.p6t",
+      "file": "Galaxy Wars.p6t",
       "sha256": "d4aab77e13d51a77123a03570abdc2cf75fb59d31a87758ff48f7157d36e64bc",
       "size": 3597,
       "description": "Faithful reconstruction of the printed listing: the operator's play-tested DLE image."
     },
     "mister": {
-      "file": "Galaxy-Wars.p6t",
+      "file": "Galaxy Wars.p6t",
       "sha256": "d2e2450dd82559d7d0e71c73eb7b3c3327c369a78f4811175663b0e613964394",
       "size": 4089,
       "description": "MiSTer Edition: two-page English intro and credits, plus English translations of the stage-clear and construction-error messages."

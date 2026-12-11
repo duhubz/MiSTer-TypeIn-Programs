@@ -24,8 +24,8 @@ opponent to the finish line.
 
 | Variant | File | What it is |
 |---|---|---|
-| Original | `original/Tire-Pulling-Race.t77` | Faithful reconstruction of the printed F-BASIC V3.0 listing. |
-| MiSTer Edition | `mister/Tire-Pulling-Race.t77` | Two-page English intro/instructions, English labels, WASD + FM-7 cursor arrows + numpad/joypad support, printed bug fixes, and SPACE-to-replay. |
+| Original | `original/Tire-Pulling Race.t77` | Faithful reconstruction of the printed F-BASIC V3.0 listing. |
+| MiSTer Edition | `mister/Tire-Pulling Race.t77` | Two-page English intro/instructions, English labels, WASD + FM-7 cursor arrows + numpad/joypad support, printed bug fixes, and SPACE-to-replay. |
 
 ### What the MiSTer Edition changes
 
@@ -57,7 +57,7 @@ opponent to the finish line.
 
 ## Running it on MiSTer
 
-Load `Tire-Pulling-Race.t77` via **Load Tape** in the `FM-7_MiSTer` core OSD. At
+Load `Tire-Pulling Race.t77` via **Load Tape** in the `FM-7_MiSTer` core OSD. At
 the F-BASIC `Ready` prompt, type `RUN""` and press Enter (quotes are
 **Shift+2** on the FM-7 JIS keyboard) — or type `LOAD`, wait for `Ready`, and
 then type `RUN`. Tape loading runs at **3x** by default with a bottom-left

@@ -61,8 +61,9 @@ pipeline and re-run the game's verification before merging.
    - `source/` — the readable listing used to build the image;
    - `original/` — the verified tape image;
    - optionally `mister/` — a documented MiSTer Edition.
-2. Use a **safe filename**: ASCII letters, digits, `.`, `_`, and `-` only. No
-   spaces, because filenames become URLs in the Downloader database.
+2. Use a **safe filename**: ASCII letters, digits, `.`, `_`, `-`, and single
+   interior spaces only. Download URLs are percent-encoded automatically by
+   `scripts/build_db.py`.
 3. Fill in `sha256` and `size` for every variant. `scripts/build_db.py
    --check` fails if they do not match.
 4. Document provenance and verification in `game.json`:

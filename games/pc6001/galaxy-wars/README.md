@@ -12,8 +12,8 @@ characters.
 
 | Variant | File | What it is |
 |---|---|---|
-| Original | `original/Galaxy-Wars.p6t` | The operator's play-tested DLE image, token-identical to the reviewed native export. |
-| MiSTer Edition | `mister/Galaxy-Wars.p6t` | Adds a two-page English intro/credits screen and translates the stage-clear and construction-error messages. The original title menu is kept. |
+| Original | `original/Galaxy Wars.p6t` | The operator's play-tested DLE image, token-identical to the reviewed native export. |
+| MiSTer Edition | `mister/Galaxy Wars.p6t` | Adds a two-page English intro/credits screen and translates the stage-clear and construction-error messages. The original title menu is kept. |
 
 At the title menu, `1` starts the game and `2` enters construction.
 

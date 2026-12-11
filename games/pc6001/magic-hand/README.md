@@ -11,8 +11,8 @@ Catch the falling bomb with the magic hand.
 
 | Variant | File | What it is |
 |---|---|---|
-| Original | `original/Magic-Hand.p6t` | Faithful reconstruction of the printed listing. |
-| MiSTer Edition | `mister/Magic-Hand.p6t` | Adds a two-page English intro/credits screen. |
+| Original | `original/Magic Hand.p6t` | Faithful reconstruction of the printed listing. |
+| MiSTer Edition | `mister/Magic Hand.p6t` | Adds a two-page English intro/credits screen. |
 
 The game is already short and self-explanatory, so the MiSTer Edition only adds
 the intro. The hand, bomb, scoring, and the original fire-to-replay loop are
