@@ -1,0 +1,33 @@
+{
+  "id": "crush-circles",
+  "system": "pc6001",
+  "title": "Crush Circles",
+  "title_jp": null,
+  "author": "PoM",
+  "year": 1984,
+  "source": {
+    "publication": "Micom BASIC Magazine (マイコンBASICマガジン) December 1984",
+    "printed_pages": "114-115",
+    "note": "PC-6001/mkII/6601 (32K, BASIC Mode 2, 2 pages). Hybrid BASIC + 789-byte Z80 machine language routine (&HD6E0-&HD9F4)."
+  },
+  "verification": {
+    "status": "verified",
+    "summary": "101/101 lines transcribed and verified against the 2-page scan and Hubz's Gaming Alexandria tape. All 50 DATA lines (789 machine-language bytes) and all executable code lines are byte-identical to Hubz's tape; 6 minor cosmetic whitespace differences in REM comments and SOUND spacing match the printed scan on 2x zoom crops.",
+    "play_tested": true
+  },
+  "controls": "LEFT/RIGHT cursor keys move the beam cannon; SPACE fires the beam. Shoot 15 UFOs per stage as UFO count increases from 1 to 5.",
+  "variants": {
+    "original": {
+      "file": "Crush Circles.p6t",
+      "sha256": "5e576d8178be755d20993c0d81c79280a1383432a72efb7c8a925ba0853f8843",
+      "size": 4092,
+      "description": "Faithful reconstruction of the printed 101-line listing with DLE-compatible auto-run footer (Mode 2, 2 pages)."
+    },
+    "mister": {
+      "file": "Crush Circles.p6t",
+      "sha256": "a332d291dd4ff5d28e245678e686574f65e68ecafcbe406863413385009a0bb0",
+      "size": 4646,
+      "description": "MiSTer Edition: two-page English intro and instructions (skipped on replay), deferred loading banner, Stage 26 POKE clamp, and clean GAME OVER / PRESS SPACE TO PLAY AGAIN replay loop."
+    }
+  }
+}

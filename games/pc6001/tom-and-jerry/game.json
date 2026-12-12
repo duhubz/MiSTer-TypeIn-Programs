@@ -1,0 +1,33 @@
+{
+  "id": "tom-and-jerry",
+  "system": "pc6001",
+  "title": "Tom and Jerry",
+  "title_jp": "ハム＆チェリー",
+  "author": "Takuo Miyazaki (宮崎 沢男)",
+  "year": 1984,
+  "source": {
+    "publication": "Micom BASIC Magazine (マイコンBASICマガジン) December 1984",
+    "printed_pages": "112-113",
+    "note": "PC-6001/mkII/6601 (16K, BASIC Mode 1, 2 pages). Printed under the magazine title ハム＆チェリー with listing header TOM and JERRY for PC-6oo1 by Mr. TAKUO MIYAZAKI."
+  },
+  "verification": {
+    "status": "verified",
+    "summary": "74/74 lines transcribed and verified against the 2-page scan and Hubz's Gaming Alexandria tape. All gameplay logic matches Hubz's tape except 11 transcription typos in Hubz's tape (most critically line 51 THEN 4 instead of THEN 48) and 5 hand-drawn title-box REM lines where Hubz added box-drawing glyphs.",
+    "play_tested": true
+  },
+  "controls": "Cursor keys or joystick move Tom the cat in 8 directions. SPACE (or joystick trigger) arms a mousetrap (up to 10 active), which drops behind Tom on his next step; Tom cannot walk onto traps. Catch mice directly or let them spawn onto traps for 10 points each. 5 mice on screen ends the game.",
+  "variants": {
+    "original": {
+      "file": "Tom and Jerry.p6t",
+      "sha256": "83febcc504f016d45af37d1e8cabbdeedb7e1012923b2018854fff706e0760ed",
+      "size": 2223,
+      "description": "Faithful reconstruction of the 74-line printed listing (Mode 1, 2 pages, DLE-compatible auto-run footer)."
+    },
+    "mister": {
+      "file": "Tom and Jerry.p6t",
+      "sha256": "04dd98c6451570731f287779ac3df23f78218e9eef8ad5ec910425cea03c5655",
+      "size": 2758,
+      "description": "MiSTer Edition: two-page English intro and instructions (skipped on replay), English translation of on-screen instructions, and clean GAME OVER / PRESS SPACE TO PLAY AGAIN replay loop."
+    }
+  }
+}

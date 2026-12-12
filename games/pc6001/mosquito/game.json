@@ -1,0 +1,39 @@
+{
+  "id": "mosquito",
+  "system": "pc6001",
+  "title": "Mosquito",
+  "title_jp": null,
+  "author": "Mr. Slump (Mr. スランプ)",
+  "year": 1985,
+  "source": {
+    "publication": "Micom BASIC Magazine (マイコンBASIC) January 1985",
+    "printed_pages": "112-113",
+    "note": "PC-6001/mkII/6601 16K 2-page listing (N60-BASIC Mode 1, SCREEN 3,2,2). Rules and screenshots on p. 112; listing lines 10-1060 on p. 113."
+  },
+  "verification": {
+    "status": "archive-match",
+    "summary": "97/97 lines verified via strictly blind two-pass scan transcription (93/97 initial agreement; 4 disagreements plus 12 alternating box-dash divider lines resolved on 2x zoomed crops and CGROM60.60 inspection) and line-by-line token comparison against Hubz's Gaming Alexandria .p6t (79/97 byte-identical; all 18 differences are Hubz's typos/cosmetic dash substitutions vs the printed scan, notably E(1) instead of E(I) on line 460). Bugfixed Original built from source/bugfixed.txt and verified via round-trip parse_p6t (97 lines, 0 warnings), flow/basic_checks (0 warnings), and headless CSCP smoke check (LOAD -> RUN -> gameplay). MiSTer Edition built from source/mister.txt and verified via round-trip parse_p6t (119 lines, 0 warnings), flow/basic_checks (0 warnings), and headless CSCP smoke checks across both intro pages, range meter, and gameplay.",
+    "play_tested": false
+  },
+  "controls": "Press S to lock the spray range (1-5). Move the sprayer with the cursor keys or joystick, and press SPACE to spray left (20 shots total). Clear the target number of mosquitoes each stage while avoiding contact.",
+  "variants": {
+    "original": {
+      "file": "Mosquito.p6t",
+      "sha256": "71bd5e92ee18993e75ccd1ebe14c9ba1a4386c9efe47dbe7dc518466f84c0832",
+      "size": 2386,
+      "description": "Faithful reconstruction of the printed N60-BASIC listing, built with the DLE-compatible auto-run footer."
+    },
+    "bugfixed": {
+      "file": "Mosquito (Bugfixed).p6t",
+      "sha256": "0947bfa9e40b308588e58a4e9d327f7a5ea1de8b758e64300ef6410e5f1197c1",
+      "size": 2383,
+      "description": "Original Japanese N60-BASIC listing with all Japanese text preserved and fixes for 2 printed magazine bugs (line 980 missing colon before REM; line 1060 RUN to reset FOR/GOSUB stack on replay)."
+    },
+    "mister": {
+      "file": "Mosquito.p6t",
+      "sha256": "9d6b9a9071c18abaf2fe08007551bddd59191ef69615ff9875e77fe0bee6f4b6",
+      "size": 3153,
+      "description": "MiSTer Edition: two-page English intro and instructions, translated 16-column HUD, case-insensitive S meter lock, stack-safe replay loop, and printed bug fixes."
+    }
+  }
+}

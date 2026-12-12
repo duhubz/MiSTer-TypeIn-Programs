@@ -43,6 +43,9 @@ folder, and it does not install anything unless you add the `db_url` above.
 | PC-6001 | [Magic Hand](games/pc6001/magic-hand/) | もりあきら | ✅ | ✅ |
 | PC-6001 | [Galaxy Wars](games/pc6001/galaxy-wars/) | STAR-REM | ✅ | ✅ |
 | PC-6001 | [Rocket Journey](games/pc6001/rocket-journey/) | KAJA | ✅ | ✅ |
+| PC-6001 | [Crush Circles](games/pc6001/crush-circles/) | PoM | ✅ | ✅ |
+| PC-6001 | [Mosquito](games/pc6001/mosquito/) | Mr. Slump | ✅ (+ Bugfixed) | ✅ |
+| PC-6001 | [Tom and Jerry](games/pc6001/tom-and-jerry/) | Takuo Miyazaki | ✅ | ✅ |
 | PC-8001 | [ALIEN](games/pc8001/alien/) | 斉藤匡邦 | ✅ | ✅ |
 | PC-8001 | [BALL POINT](games/pc8001/ball-point/) | 河野義宣 | ✅ | ✅ |
 | PC-8001 | [TESUTO](games/pc8001/tesuto/) | 加藤友晴 | ✅ | ✅ |
