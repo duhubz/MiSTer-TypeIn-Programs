@@ -1,0 +1,466 @@
+{
+  "db_id": "duhubz_typein_programs",
+  "files": {
+    "games/FM-7/_Type-Ins/MiSTer Edition/Air Battle.t77": {
+      "hash": "46c63d0ef54ea0984af2390280ae88e7",
+      "path": "pext",
+      "size": 146378,
+      "tags": [
+        "fm7",
+        "mister",
+        "type-in"
+      ],
+      "url": "https://raw.githubusercontent.com/duhubz/MiSTer-TypeIn-Programs/main/games/fm7/air-battle/mister/Air%20Battle.t77"
+    },
+    "games/FM-7/_Type-Ins/MiSTer Edition/Front.t77": {
+      "hash": "134c1aa3ee4918e765a19dd401a1d79a",
+      "path": "pext",
+      "size": 127278,
+      "tags": [
+        "fm7",
+        "mister",
+        "type-in"
+      ],
+      "url": "https://raw.githubusercontent.com/duhubz/MiSTer-TypeIn-Programs/main/games/fm7/front/mister/Front.t77"
+    },
+    "games/FM-7/_Type-Ins/MiSTer Edition/Gold Rush.t77": {
+      "hash": "ddc3769783824bc9ef3c3f3adcb691eb",
+      "path": "pext",
+      "size": 387310,
+      "tags": [
+        "fm7",
+        "mister",
+        "type-in"
+      ],
+      "url": "https://raw.githubusercontent.com/duhubz/MiSTer-TypeIn-Programs/main/games/fm7/gold-rush/mister/Gold%20Rush.t77"
+    },
+    "games/FM-7/_Type-Ins/MiSTer Edition/JS-70.t77": {
+      "hash": "82064d9ad7109180dd173470fa4accfe",
+      "path": "pext",
+      "size": 323226,
+      "tags": [
+        "fm7",
+        "mister",
+        "type-in"
+      ],
+      "url": "https://raw.githubusercontent.com/duhubz/MiSTer-TypeIn-Programs/main/games/fm7/js-70/mister/JS-70.t77"
+    },
+    "games/FM-7/_Type-Ins/MiSTer Edition/Planet Miners.t77": {
+      "hash": "cb966a4368b4ef6bcdb8f0f15dc7c67a",
+      "path": "pext",
+      "size": 711690,
+      "tags": [
+        "fm7",
+        "mister",
+        "type-in"
+      ],
+      "url": "https://raw.githubusercontent.com/duhubz/MiSTer-TypeIn-Programs/main/games/fm7/planet-miners/mister/Planet%20Miners.t77"
+    },
+    "games/FM-7/_Type-Ins/MiSTer Edition/Popping Crusher.t77": {
+      "hash": "3d9d0ea9f289286a5849172fe11e75bc",
+      "path": "pext",
+      "size": 131238,
+      "tags": [
+        "fm7",
+        "mister",
+        "type-in"
+      ],
+      "url": "https://raw.githubusercontent.com/duhubz/MiSTer-TypeIn-Programs/main/games/fm7/popping-crusher/mister/Popping%20Crusher.t77"
+    },
+    "games/FM-7/_Type-Ins/MiSTer Edition/Tire-Pulling Race.t77": {
+      "hash": "e4f09aca3de975299e19f86cb877c749",
+      "path": "pext",
+      "size": 313718,
+      "tags": [
+        "fm7",
+        "mister",
+        "type-in"
+      ],
+      "url": "https://raw.githubusercontent.com/duhubz/MiSTer-TypeIn-Programs/main/games/fm7/tire-pulling-race/mister/Tire-Pulling%20Race.t77"
+    },
+    "games/FM-7/_Type-Ins/Original/Air Battle.t77": {
+      "hash": "3131eb2bf6c028197c840514aba8bc61",
+      "path": "pext",
+      "size": 93474,
+      "tags": [
+        "fm7",
+        "original",
+        "type-in"
+      ],
+      "url": "https://raw.githubusercontent.com/duhubz/MiSTer-TypeIn-Programs/main/games/fm7/air-battle/original/Air%20Battle.t77"
+    },
+    "games/FM-7/_Type-Ins/Original/Front.t77": {
+      "hash": "0e9940c90c1091e53bea7de17889c24a",
+      "path": "pext",
+      "size": 75518,
+      "tags": [
+        "fm7",
+        "original",
+        "type-in"
+      ],
+      "url": "https://raw.githubusercontent.com/duhubz/MiSTer-TypeIn-Programs/main/games/fm7/front/original/Front.t77"
+    },
+    "games/FM-7/_Type-Ins/Original/Gold Rush.t77": {
+      "hash": "6328d2f1931cedcc8161baf1ff75f164",
+      "path": "pext",
+      "size": 344970,
+      "tags": [
+        "fm7",
+        "original",
+        "type-in"
+      ],
+      "url": "https://raw.githubusercontent.com/duhubz/MiSTer-TypeIn-Programs/main/games/fm7/gold-rush/original/Gold%20Rush.t77"
+    },
+    "games/FM-7/_Type-Ins/Original/JS-70.t77": {
+      "hash": "650d49255283d822c418559f8c4e6ea0",
+      "path": "pext",
+      "size": 271070,
+      "tags": [
+        "fm7",
+        "original",
+        "type-in"
+      ],
+      "url": "https://raw.githubusercontent.com/duhubz/MiSTer-TypeIn-Programs/main/games/fm7/js-70/original/JS-70.t77"
+    },
+    "games/FM-7/_Type-Ins/Original/Planet Miners (Bugfixed).t77": {
+      "hash": "295a95be17c4eef62cbaede10ac8e374",
+      "path": "pext",
+      "size": 680046,
+      "tags": [
+        "fm7",
+        "bugfixed",
+        "type-in"
+      ],
+      "url": "https://raw.githubusercontent.com/duhubz/MiSTer-TypeIn-Programs/main/games/fm7/planet-miners/original/Planet%20Miners%20%28Bugfixed%29.t77"
+    },
+    "games/FM-7/_Type-Ins/Original/Planet Miners.t77": {
+      "hash": "ec7ff6dfe7d33f39857158dc52455532",
+      "path": "pext",
+      "size": 680266,
+      "tags": [
+        "fm7",
+        "original",
+        "type-in"
+      ],
+      "url": "https://raw.githubusercontent.com/duhubz/MiSTer-TypeIn-Programs/main/games/fm7/planet-miners/original/Planet%20Miners.t77"
+    },
+    "games/FM-7/_Type-Ins/Original/Popping Crusher.t77": {
+      "hash": "b5e5d2ae910007c04790af34773b4070",
+      "path": "pext",
+      "size": 83350,
+      "tags": [
+        "fm7",
+        "original",
+        "type-in"
+      ],
+      "url": "https://raw.githubusercontent.com/duhubz/MiSTer-TypeIn-Programs/main/games/fm7/popping-crusher/original/Popping%20Crusher.t77"
+    },
+    "games/FM-7/_Type-Ins/Original/Tire-Pulling Race.t77": {
+      "hash": "5c9723b3dc6bc391b86fc33906cc00b0",
+      "path": "pext",
+      "size": 259450,
+      "tags": [
+        "fm7",
+        "original",
+        "type-in"
+      ],
+      "url": "https://raw.githubusercontent.com/duhubz/MiSTer-TypeIn-Programs/main/games/fm7/tire-pulling-race/original/Tire-Pulling%20Race.t77"
+    },
+    "games/PC6001/_Type-Ins/MiSTer Edition/3-D Fighter.p6t": {
+      "hash": "659c9a2ef3718cfd8cfd945b82e8a83b",
+      "path": "pext",
+      "size": 3279,
+      "tags": [
+        "pc6001",
+        "mister",
+        "type-in"
+      ],
+      "url": "https://raw.githubusercontent.com/duhubz/MiSTer-TypeIn-Programs/main/games/pc6001/3d-fighter/mister/3-D%20Fighter.p6t"
+    },
+    "games/PC6001/_Type-Ins/MiSTer Edition/Bees.p6t": {
+      "hash": "023d0189da4b5381baa81a0800cdeb90",
+      "path": "pext",
+      "size": 1185,
+      "tags": [
+        "pc6001",
+        "mister",
+        "type-in"
+      ],
+      "url": "https://raw.githubusercontent.com/duhubz/MiSTer-TypeIn-Programs/main/games/pc6001/bees/mister/Bees.p6t"
+    },
+    "games/PC6001/_Type-Ins/MiSTer Edition/Crush Circles.p6t": {
+      "hash": "d23f6ee33aac9d3dbb3f0f416576a426",
+      "path": "pext",
+      "size": 4646,
+      "tags": [
+        "pc6001",
+        "mister",
+        "type-in"
+      ],
+      "url": "https://raw.githubusercontent.com/duhubz/MiSTer-TypeIn-Programs/main/games/pc6001/crush-circles/mister/Crush%20Circles.p6t"
+    },
+    "games/PC6001/_Type-Ins/MiSTer Edition/Galaxy Wars.p6t": {
+      "hash": "47348e8fed8dd21bb0853d69f4de92bf",
+      "path": "pext",
+      "size": 4089,
+      "tags": [
+        "pc6001",
+        "mister",
+        "type-in"
+      ],
+      "url": "https://raw.githubusercontent.com/duhubz/MiSTer-TypeIn-Programs/main/games/pc6001/galaxy-wars/mister/Galaxy%20Wars.p6t"
+    },
+    "games/PC6001/_Type-Ins/MiSTer Edition/Magic Hand.p6t": {
+      "hash": "e9c55914ba1e56013243c8ebe86664da",
+      "path": "pext",
+      "size": 866,
+      "tags": [
+        "pc6001",
+        "mister",
+        "type-in"
+      ],
+      "url": "https://raw.githubusercontent.com/duhubz/MiSTer-TypeIn-Programs/main/games/pc6001/magic-hand/mister/Magic%20Hand.p6t"
+    },
+    "games/PC6001/_Type-Ins/MiSTer Edition/Mosquito.p6t": {
+      "hash": "7dffd86cbd8bfbb78c48571ee590bbfd",
+      "path": "pext",
+      "size": 3153,
+      "tags": [
+        "pc6001",
+        "mister",
+        "type-in"
+      ],
+      "url": "https://raw.githubusercontent.com/duhubz/MiSTer-TypeIn-Programs/main/games/pc6001/mosquito/mister/Mosquito.p6t"
+    },
+    "games/PC6001/_Type-Ins/MiSTer Edition/Rocket Journey.p6t": {
+      "hash": "f1d97a3224fc6538b34abfa1692bb80a",
+      "path": "pext",
+      "size": 1674,
+      "tags": [
+        "pc6001",
+        "mister",
+        "type-in"
+      ],
+      "url": "https://raw.githubusercontent.com/duhubz/MiSTer-TypeIn-Programs/main/games/pc6001/rocket-journey/mister/Rocket%20Journey.p6t"
+    },
+    "games/PC6001/_Type-Ins/MiSTer Edition/Tom and Jerry.p6t": {
+      "hash": "2faf860ef88c9ce1cf1ef4eb1cf65fe2",
+      "path": "pext",
+      "size": 2758,
+      "tags": [
+        "pc6001",
+        "mister",
+        "type-in"
+      ],
+      "url": "https://raw.githubusercontent.com/duhubz/MiSTer-TypeIn-Programs/main/games/pc6001/tom-and-jerry/mister/Tom%20and%20Jerry.p6t"
+    },
+    "games/PC6001/_Type-Ins/Original/3-D Fighter.p6t": {
+      "hash": "3c42657e568f2e41bcc9aa79415f8545",
+      "path": "pext",
+      "size": 2740,
+      "tags": [
+        "pc6001",
+        "original",
+        "type-in"
+      ],
+      "url": "https://raw.githubusercontent.com/duhubz/MiSTer-TypeIn-Programs/main/games/pc6001/3d-fighter/original/3-D%20Fighter.p6t"
+    },
+    "games/PC6001/_Type-Ins/Original/Bees.p6t": {
+      "hash": "3d9c7bd80745caf2d6a00dd28d82a494",
+      "path": "pext",
+      "size": 503,
+      "tags": [
+        "pc6001",
+        "original",
+        "type-in"
+      ],
+      "url": "https://raw.githubusercontent.com/duhubz/MiSTer-TypeIn-Programs/main/games/pc6001/bees/original/Bees.p6t"
+    },
+    "games/PC6001/_Type-Ins/Original/Crush Circles.p6t": {
+      "hash": "438be1713af39e66e677456a950799d0",
+      "path": "pext",
+      "size": 4092,
+      "tags": [
+        "pc6001",
+        "original",
+        "type-in"
+      ],
+      "url": "https://raw.githubusercontent.com/duhubz/MiSTer-TypeIn-Programs/main/games/pc6001/crush-circles/original/Crush%20Circles.p6t"
+    },
+    "games/PC6001/_Type-Ins/Original/Galaxy Wars.p6t": {
+      "hash": "62e765638ed705f42ca3a0321738204e",
+      "path": "pext",
+      "size": 3597,
+      "tags": [
+        "pc6001",
+        "original",
+        "type-in"
+      ],
+      "url": "https://raw.githubusercontent.com/duhubz/MiSTer-TypeIn-Programs/main/games/pc6001/galaxy-wars/original/Galaxy%20Wars.p6t"
+    },
+    "games/PC6001/_Type-Ins/Original/Magic Hand.p6t": {
+      "hash": "39dacde1654b418ae6b2f7c7a82d3f69",
+      "path": "pext",
+      "size": 415,
+      "tags": [
+        "pc6001",
+        "original",
+        "type-in"
+      ],
+      "url": "https://raw.githubusercontent.com/duhubz/MiSTer-TypeIn-Programs/main/games/pc6001/magic-hand/original/Magic%20Hand.p6t"
+    },
+    "games/PC6001/_Type-Ins/Original/Mosquito (Bugfixed).p6t": {
+      "hash": "fe250c03895d281226742d8a614a02a8",
+      "path": "pext",
+      "size": 2383,
+      "tags": [
+        "pc6001",
+        "bugfixed",
+        "type-in"
+      ],
+      "url": "https://raw.githubusercontent.com/duhubz/MiSTer-TypeIn-Programs/main/games/pc6001/mosquito/original/Mosquito%20%28Bugfixed%29.p6t"
+    },
+    "games/PC6001/_Type-Ins/Original/Mosquito.p6t": {
+      "hash": "7b5bd1170ed3a066756a80fac7d96ea8",
+      "path": "pext",
+      "size": 2386,
+      "tags": [
+        "pc6001",
+        "original",
+        "type-in"
+      ],
+      "url": "https://raw.githubusercontent.com/duhubz/MiSTer-TypeIn-Programs/main/games/pc6001/mosquito/original/Mosquito.p6t"
+    },
+    "games/PC6001/_Type-Ins/Original/Rocket Journey.p6t": {
+      "hash": "309cb68ad58d1895df57cb5c0a086893",
+      "path": "pext",
+      "size": 509,
+      "tags": [
+        "pc6001",
+        "original",
+        "type-in"
+      ],
+      "url": "https://raw.githubusercontent.com/duhubz/MiSTer-TypeIn-Programs/main/games/pc6001/rocket-journey/original/Rocket%20Journey.p6t"
+    },
+    "games/PC6001/_Type-Ins/Original/Tom and Jerry.p6t": {
+      "hash": "0af0085c5760edbba663c9163d20f299",
+      "path": "pext",
+      "size": 2223,
+      "tags": [
+        "pc6001",
+        "original",
+        "type-in"
+      ],
+      "url": "https://raw.githubusercontent.com/duhubz/MiSTer-TypeIn-Programs/main/games/pc6001/tom-and-jerry/original/Tom%20and%20Jerry.p6t"
+    },
+    "games/PC8001/_Type-Ins/MiSTer Edition/Alien.t88": {
+      "hash": "5ea59f4983f2c36b468f08575b889f88",
+      "path": "pext",
+      "size": 3203,
+      "tags": [
+        "pc8001",
+        "mister",
+        "type-in"
+      ],
+      "url": "https://raw.githubusercontent.com/duhubz/MiSTer-TypeIn-Programs/main/games/pc8001/alien/mister/Alien.t88"
+    },
+    "games/PC8001/_Type-Ins/MiSTer Edition/Ball Point.t88": {
+      "hash": "a3053ec7e980e1265529383dc8866aca",
+      "path": "pext",
+      "size": 3170,
+      "tags": [
+        "pc8001",
+        "mister",
+        "type-in"
+      ],
+      "url": "https://raw.githubusercontent.com/duhubz/MiSTer-TypeIn-Programs/main/games/pc8001/ball-point/mister/Ball%20Point.t88"
+    },
+    "games/PC8001/_Type-Ins/MiSTer Edition/Tesuto.t88": {
+      "hash": "c3f9c8586c3724455b0469d6b61bbeed",
+      "path": "pext",
+      "size": 2042,
+      "tags": [
+        "pc8001",
+        "mister",
+        "type-in"
+      ],
+      "url": "https://raw.githubusercontent.com/duhubz/MiSTer-TypeIn-Programs/main/games/pc8001/tesuto/mister/Tesuto.t88"
+    },
+    "games/PC8001/_Type-Ins/Original/Alien.t88": {
+      "hash": "27d0eda42dfd2de35de93eb49d36df92",
+      "path": "pext",
+      "size": 2704,
+      "tags": [
+        "pc8001",
+        "original",
+        "type-in"
+      ],
+      "url": "https://raw.githubusercontent.com/duhubz/MiSTer-TypeIn-Programs/main/games/pc8001/alien/original/Alien.t88"
+    },
+    "games/PC8001/_Type-Ins/Original/Ball Point.t88": {
+      "hash": "ee3a9dde02c5808d78e717b172725e2b",
+      "path": "pext",
+      "size": 2836,
+      "tags": [
+        "pc8001",
+        "original",
+        "type-in"
+      ],
+      "url": "https://raw.githubusercontent.com/duhubz/MiSTer-TypeIn-Programs/main/games/pc8001/ball-point/original/Ball%20Point.t88"
+    },
+    "games/PC8001/_Type-Ins/Original/Tesuto.t88": {
+      "hash": "e13a3cec49f43825a8fe0fdd13ab7eac",
+      "path": "pext",
+      "size": 1673,
+      "tags": [
+        "pc8001",
+        "original",
+        "type-in"
+      ],
+      "url": "https://raw.githubusercontent.com/duhubz/MiSTer-TypeIn-Programs/main/games/pc8001/tesuto/original/Tesuto.t88"
+    }
+  },
+  "folders": {
+    "games": {
+      "path": "pext"
+    },
+    "games/FM-7": {
+      "path": "pext"
+    },
+    "games/FM-7/_Type-Ins": {
+      "path": "pext"
+    },
+    "games/FM-7/_Type-Ins/MiSTer Edition": {
+      "path": "pext"
+    },
+    "games/FM-7/_Type-Ins/Original": {
+      "path": "pext"
+    },
+    "games/PC6001": {
+      "path": "pext"
+    },
+    "games/PC6001/_Type-Ins": {
+      "path": "pext"
+    },
+    "games/PC6001/_Type-Ins/MiSTer Edition": {
+      "path": "pext"
+    },
+    "games/PC6001/_Type-Ins/Original": {
+      "path": "pext"
+    },
+    "games/PC8001": {
+      "path": "pext"
+    },
+    "games/PC8001/_Type-Ins": {
+      "path": "pext"
+    },
+    "games/PC8001/_Type-Ins/MiSTer Edition": {
+      "path": "pext"
+    },
+    "games/PC8001/_Type-Ins/Original": {
+      "path": "pext"
+    }
+  },
+  "timestamp": 1797037130,
+  "v": 1
+}
