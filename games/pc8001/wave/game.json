@@ -1,0 +1,34 @@
+{
+  "id": "wave",
+  "system": "pc8001",
+  "title": "WAVE",
+  "title_jp": "ウェイブ",
+  "author": "加藤 充 (Mitsuru Kato)",
+  "year": 1985,
+  "source": {
+    "publication": "Program Pochette '85 Vol. 4",
+    "printed_pages": "8",
+    "note": "Single-page listing on printed page 8."
+  },
+  "verification": {
+    "status": "archive-match",
+    "summary": "22 lines, compared against archived Wave (Mitsuru Kato).t88: zero semantic differences, identical graphic codes (0x86/0x87/0xE8/0xE9/0xEA) and PRINT USING spacing; line 10 restores the scan's double semicolon (;;) and encoder preserves exact scan keyword spacing.",
+    "play_tested": false,
+    "runtime": "Both Original and MiSTer Edition pass headless CSCP pc8001 probes, including 2-page intro, numpad 8 upward flight, game over, and intro-free replay (2026-12-13)."
+  },
+  "controls": "Hold SPACE or Numpad 8 to fly up; release to fall down.",
+  "variants": {
+    "original": {
+      "file": "Wave.t88",
+      "sha256": "f090c1a71608f1caef69caa4f240fd4061c339d05a6de380bde504b3100fa246",
+      "size": 1231,
+      "description": "Reviewed reconstruction of the printed listing."
+    },
+    "mister": {
+      "file": "Wave.t88",
+      "sha256": "3290298f05439b993c611f8a03c01f363efb4d11feed7d82cff6872d4c75c15c",
+      "size": 2028,
+      "description": "MiSTer Edition: 2-page English intro, English HUD (LIVES) and error text, numpad 8 support alongside SPACE, and game-over screen with intro-free replay."
+    }
+  }
+}

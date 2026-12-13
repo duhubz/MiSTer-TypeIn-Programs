@@ -1,0 +1,34 @@
+{
+  "id": "star-wars-fight",
+  "system": "pc8001",
+  "title": "Star Wars Fight",
+  "title_jp": null,
+  "author": "ABESHI",
+  "year": 1984,
+  "source": {
+    "publication": "Program Pochette '84 Vol. 4",
+    "printed_pages": "18-19",
+    "note": "Article and instructions on printed page 18; N-BASIC listing occupies printed page 19 (92 lines, lines 10-920)."
+  },
+  "verification": {
+    "status": "scan-verified",
+    "summary": "Reconstructed from the Program Pochette '84 Vol. 4 scan and compared against the archived Star Wars Fight (ABESHI).t88: 92 lines total. All substantive executable differences vs the archive tape were resolved against the scan (fixed archive double-comma typo in DATA line 900, scan-matched HUD spacing on line 90, scan-matched '|' pipe glyph on lines 500/540, and stripped three stray trailing TAB bytes).",
+    "play_tested": false,
+    "runtime": "Both Original and MiSTer Edition pass headless CSCP PC-8001 verification (title/intro, Numpad 4/6 movement, Spacebar beam firing, out-of-ammo game over, and intro-free Spacebar replay)."
+  },
+  "controls": "Numpad 4/6 move the A-Wing left/right; Spacebar fires the beam.",
+  "variants": {
+    "original": {
+      "file": "Star Wars Fight.t88",
+      "sha256": "6c958794d1166848792341b6ce1126b5e4657ea19f2981d316882a4555f4e04e",
+      "size": 2705,
+      "description": "Scan-verified reconstruction of the printed N-BASIC listing (92 lines)."
+    },
+    "mister": {
+      "file": "Star Wars Fight.t88",
+      "sha256": "dbde1ffe14d84705741c8eea0b5d16e97284513632de92f7dd80d6bfa8b6369b",
+      "size": 3166,
+      "description": "MiSTer Edition: 2-page English intro/credits and controls screen, corrected English out-of-ammo/time-over alerts, and a Game Over screen with score and intro-free Spacebar replay."
+    }
+  }
+}

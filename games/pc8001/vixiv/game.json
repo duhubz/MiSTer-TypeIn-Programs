@@ -1,0 +1,39 @@
+{
+  "id": "vixiv",
+  "system": "pc8001",
+  "title": "Vixiv",
+  "title_jp": null,
+  "author": "山本 浩 (Hiroshi Yamamoto)",
+  "year": 1984,
+  "source": {
+    "publication": "Program Pochette '84 Vol. 4",
+    "printed_pages": "15",
+    "note": "Single-page N-BASIC listing (lines 10-230), rules, and variable/program notes on printed page 15."
+  },
+  "verification": {
+    "status": "archive-match",
+    "summary": "23/23 printed lines verified via strictly blind two-pass scan transcription (19/23 initial agreement; lines 50, 70, 220, and 230 resolved on zoomed crops and PC-8001 FONT.ROM) and compared against Hubz's Gaming Alexandria Vixiv (Hiroshi Yamamoto).t88. Hubz's tape differs on line 50/200 (0x97 ▕ vs printed centered 0x96 ┃), line 60 (1 space vs printed 2 spaces in \" SCORE  #### \"), lines 70/200 (silently fixes the 4 printed magazine typos), line 220/230 (0x8E ▉ vs printed 0x87 ■ on M legs), and line 230 (omits ￣ crossbar in A). Original preserves the exact printed listing (including the 4 magazine typos on lines 70 and 200). Original (Bugfixed) fixes only those 4 typos (23 lines, 0 flow findings, 0 basic_checks warnings) and passes headless CSCP PC-8001 verification. MiSTer Edition (44 lines, 0 flow findings, 0 basic_checks warnings) passes round-trip parse_t88 and headless CSCP PC-8001 tests across both intro screens, Numpad 4/6 movement, Z/SPACE firing, enemy scoring, GAME OVER banner, and intro-free SPACE replay with HI-SCORE preserved.",
+    "play_tested": false
+  },
+  "controls": "Numpad 4/6 (or printed Numpad 1/3) move left/right; Z or SPACE fires the wave cannon (Z only on Original/Bugfixed). SPACE replays on Game Over in MiSTer Edition (HOME/CLR on Original/Bugfixed).",
+  "variants": {
+    "original": {
+      "file": "Vixiv.t88",
+      "sha256": "d6930b59b2b2883ffa04653d6b5fdb262df3cae35cbfeef5db5eb5e0a7f8febf",
+      "size": 984,
+      "description": "Faithful 23-line reconstruction of the printed N-BASIC listing on p. 15, preserving the four printed magazine typos (:H and :T on line 70; :S and :RETU on line 200)."
+    },
+    "bugfixed": {
+      "file": "Vixiv (Bugfixed).t88",
+      "sha256": "a0532b7cafdedad4208d4e0cd139b00da9ecad85c1bae01eb51fc796c805aa02",
+      "size": 981,
+      "description": "Original N-BASIC listing with printed keys (Numpad 1/3, Z, HOME/CLR) preserved, fixing only the four printed magazine typos (;H and ;T on line 70; ;S and :RETURN on line 200)."
+    },
+    "mister": {
+      "file": "Vixiv.t88",
+      "sha256": "eb6c3824a8bbf39719894e7fcda8c24bec13d880c40e9006a94407414fda5756",
+      "size": 1571,
+      "description": "MiSTer Edition: 2-page English intro/controls, the four printed typos fixed, Numpad 4/6 added alongside 1/3, SPACE and uppercase Z added alongside lowercase z fire, clean loop exit on Game Over, and intro-free SPACE replay preserving HI-SCORE."
+    }
+  }
+}

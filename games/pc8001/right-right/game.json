@@ -1,0 +1,34 @@
+{
+  "id": "right-right",
+  "system": "pc8001",
+  "title": "Right Right",
+  "title_jp": null,
+  "author": "根津光伸 (Mitsunobu Nezu)",
+  "year": 1984,
+  "source": {
+    "publication": "Program Pochette '84 Vol. 4",
+    "printed_pages": "14",
+    "note": "Single-page listing and instructions on printed page 14."
+  },
+  "verification": {
+    "status": "archive-match",
+    "summary": "22 lines compared against Hubz's archived Right Right (Mitsunobu Nezu).t88: 21/22 lines match up to N-BASIC unquoted token whitespace; line 420 keeps the printed 'COUGHT !!!' spelling (Hubz typed 'CAUGHT !!!' on line 420 while leaving line 350 as 'COUGHT !!!').",
+    "play_tested": false,
+    "runtime": "Both images pass parse_t88 round-trip, flow.analyze, basic_checks.check_listing, and headless CSCP PC-8001 tests (2-page intro, Numpad 6 turning, wall-crash Game Over, and intro-free replay)."
+  },
+  "controls": "Numpad 6 turns right relative to your direction of travel at intersections. Press SPACE to advance after GOAL !!! and to replay after Game Over.",
+  "variants": {
+    "original": {
+      "file": "Right Right.t88",
+      "sha256": "769d35e76e75a157ffd48be29c15680ac86d5bdbcd8b6f88ff3e9052f103f76b",
+      "size": 1515,
+      "description": "Reviewed reconstruction of the printed listing on page 14."
+    },
+    "mister": {
+      "file": "Right Right.t88",
+      "sha256": "4c643e54b3ff3654e6ad6d9c34645a9209383b675adcf94c1b2dde085b1389c3",
+      "size": 2247,
+      "description": "MiSTer Edition: 2-page English intro and controls, corrected 'CAUGHT !!!' spelling, and a clean Game Over screen with score and intro-free replay."
+    }
+  }
+}

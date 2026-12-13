@@ -1,0 +1,40 @@
+{
+  "id": "the-29",
+  "system": "pc8001",
+  "title": "The 29",
+  "title_jp": null,
+  "author": "尾崎陽一 (Yoichi Ozaki / Midnight･Sun)",
+  "year": 1984,
+  "source": {
+    "publication": "Program Pochette '84 Vol. 4",
+    "printed_pages": "16-17",
+    "note": "Article occupies printed page 16; BASIC listing occupies printed page 17."
+  },
+  "verification": {
+    "status": "reviewed",
+    "summary": "60-line listing transcribed from printed page 17 and compared against Hubz's archived The 29 (Yoichi Ozaki).t88. Scan crops confirm all 24 line-record differences (printed comment/DATA spacing, nakaten glyphs, 590 '5,88,43' vs archive typo 'B8', and three authentic printed magazine bugs in lines 150, 230, and 540).",
+    "play_tested": false,
+    "runtime": "Verified via headless CSCP PC-8001 probes: Original confirms printed Syntax error in 230; Bugfixed and MiSTer Edition pass clean load, CG render, scramble, play, peek, win prompt, and intro-free replay (2026-12-13)."
+  },
+  "controls": "2/4/6/8 (numpad or number row) move the blank square down/left/right/up, 5 peeks at the original picture, RETURN checks completion, and f.1 toggles reverse video.",
+  "variants": {
+    "original": {
+      "file": "The 29.t88",
+      "sha256": "1b3cb1207fecceec2a28b66ce3ff5bd87096633f97da1fae5cef6dd8046ab422",
+      "size": 5364,
+      "description": "Exact scan-verified reconstruction of the printed listing, preserving the three printed magazine bugs (lines 150, 230, 540)."
+    },
+    "bugfixed": {
+      "file": "The 29 (Bugfixed).t88",
+      "sha256": "278062be2e703cda368b2da97031bc4856fe8b01e1c267e3a2c1ea199bef58cc",
+      "size": 5365,
+      "description": "Scan-accurate listing with the three printed magazine bugs fixed (150 trailing ';', 230 ';' separator, and 540 DATA zero alignment)."
+    },
+    "mister": {
+      "file": "The 29.t88",
+      "sha256": "120463e61288023fe751114bd868af1908ac475eeab4c5e61303803924f160b3",
+      "size": 6020,
+      "description": "MiSTer Edition: bugfixed listing plus a two-page English intro/controls screen and completion prompt with intro-free SPACE replay."
+    }
+  }
+}
