@@ -1,0 +1,39 @@
+{
+  "id": "eat-eat",
+  "system": "pc8001",
+  "title": "Eat Eat",
+  "title_jp": null,
+  "author": "倉方俊輔 (Shunsuke Kurakata)",
+  "year": 1984,
+  "source": {
+    "publication": "Program Pochette '84 Vol. 4",
+    "printed_pages": "12",
+    "note": "N-BASIC listing (lines 1-16), rules, variable list, and screenshot all occupy printed page 12."
+  },
+  "verification": {
+    "status": "archive-match",
+    "summary": "16/16 printed lines verified via strictly blind two-pass scan transcription (14/16 initial agreement; lines 13 ╪ and 15 ━━ resolved on 2x zoom crops, pixel-width measurement, article screenshot, and PC-8001 FONT.ROM) and compared against Hubz's Gaming Alexandria .t88 (13/16 token-identical; lines 1-12 and 16 match byte-for-byte; line 13 keeps scan space GOTO 7; line 15 keeps scan box bars ━━; lines 14 and 15 preserve printed colon bugs :B and :S which cause Syntax Error in 14/15). Original (Bugfixed) fixes :B -> ;B and :S -> ;S (16 lines, 0 flow/basic_checks findings). MiSTer Edition (42 lines, 0 flow/basic_checks findings) verified via round-trip parse_t88 and headless CSCP PC-8001 tests covering both intro screens, SPACE release drain, ore collection, mole spawn, BONUS stage-clear display, GAME OVER screen, numpad 2/4/6/8 + UP steering, and intro-free replay.",
+    "play_tested": false
+  },
+  "controls": "UP arrow toggles vertical/horizontal movement and SPACE reverses direction (original 2-key scheme), or use Numpad 4/6/2/8 to steer directly (MiSTer Edition). Press SPACE or S to replay on Game Over.",
+  "variants": {
+    "original": {
+      "file": "Eat Eat.t88",
+      "sha256": "3bb8d5d0ed19bc5a9f51374ebe51652e8fcf9a8849bf2460b260d4f2153b8478",
+      "size": 724,
+      "description": "Faithful reconstruction of the 16-line printed N-BASIC listing (including the printed :B and :S syntax typos on lines 14 and 15)."
+    },
+    "bugfixed": {
+      "file": "Eat Eat (Bugfixed).t88",
+      "sha256": "7d7d33327a36b0394c5d3bda9bd41b1a4f965fb86c9d6e0dfa7b04662ca202ea",
+      "size": 724,
+      "description": "Original N-BASIC listing with scan-faithful ━━ GAMEOVER ━━ bars and the two printed colon typos fixed (:B -> ;B on line 14, :S -> ;S on line 15)."
+    },
+    "mister": {
+      "file": "Eat Eat.t88",
+      "sha256": "9d80538bfba7809b6ba9351035fc985cc82b942f3ca17ba8ac1499fd96c256a1",
+      "size": 1457,
+      "description": "MiSTer Edition: 2-page English intro/controls with SPACE release drain, :B/;B and :S/;S bugfixes, Numpad 2/4/6/8 steering alongside UP+SPACE, centered GAME OVER prompt, and intro-free replay."
+    }
+  }
+}

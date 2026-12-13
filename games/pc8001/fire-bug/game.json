@@ -1,0 +1,34 @@
+{
+  "id": "fire-bug",
+  "system": "pc8001",
+  "title": "FIRE BUG",
+  "title_jp": null,
+  "author": "PC-HITODAMA",
+  "year": 1984,
+  "source": {
+    "publication": "Program Pochette '84 Vol. 4",
+    "printed_pages": "20-23",
+    "note": "Article and screenshots on printed page 20; code listing on printed pages 21-23."
+  },
+  "verification": {
+    "status": "scan-verified",
+    "summary": "182 lines transcribed independently in two passes and audited against 2x/3x scan crops and PC-8001 FONT.ROM. All 10 stage maps (1330-1430), 12 police setups (1480-1510), and 646 Z80 machine-code bytes (1540-1820) are byte-identical to Hubz's archived Fire Bug (PC-HITODAMA).t88; executable diffs fix Hubz archive typos (lines 140, 120/1160, 430/440, 450/460) and preserve printed colon/whitespace formatting.",
+    "play_tested": false,
+    "runtime": "Both images pass headless CSCP PC-8001 probes: CLOAD\"FIREBG\" + RUN, 2-page English intro with SPACE release drain, animated briefing and difficulty selection (1/2), Numpad 4 movement, Z80 police patrol and gunfire, Game Over score display, and SPACE intro-free replay."
+  },
+  "controls": "Numpad 2/4/6/8 move down/left/right/up. Touch ♥ to arm the bomb timer, enter a ● or letter target to plant it, and escape before detonation. Collect F-I-R-E-B-U-G in order for a bonus. Press X while moving to drop a stone (*) and Z while moving onto a stone to clear it.",
+  "variants": {
+    "original": {
+      "file": "Fire Bug.t88",
+      "sha256": "34db34eb1d7543eba64082317011d747aff767f425e8643832b13a426ad23da3",
+      "size": 8971,
+      "description": "Reviewed reconstruction of the printed listing with PC-8001 graphic glyphs on lines 390, 410, 450, 460, 500, 1090, and 1190 verified against the magazine CRT screenshot and PC-8001 FONT.ROM."
+    },
+    "mister": {
+      "file": "Fire Bug.t88",
+      "sha256": "0d8b6f5de0f91de6d844ea0d03020cae016c85117d6b1057f5836e34a4416035",
+      "size": 9686,
+      "description": "MiSTer Edition: 2-page English intro and controls (skipped on replay), translated loading/briefing/difficulty/Game Over prompts, and SPACE or RETURN replay."
+    }
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "id": "warp-door",
+  "system": "pc8001",
+  "title": "Warp Door",
+  "title_jp": null,
+  "author": "Kamidora Soft",
+  "year": 1984,
+  "source": {
+    "publication": "Micom BASIC Magazine (マイコンBASICマガジン) December 1984",
+    "printed_pages": "118-119",
+    "note": "Article, rules, and photos on printed p. 118; 166-line N-BASIC listing and variable table on printed p. 119 (rotated 90 degrees CCW in scan)."
+  },
+  "verification": {
+    "status": "archive-match",
+    "summary": "166/166 printed lines transcribed via strictly blind two-pass scan pipeline (140/166 initial agreement; 26 disagreements resolved against 2x/3x zoomed crops, pixel-pitch measurement, article photos, and PC-8001 FONT.ROM) and compared against Hubz's Gaming Alexandria .t88 (WARPDO header; 137/166 token-identical; 29 diffs are 15 scan-confirmed Hubz typos including line 80 MD+15 vs MD*15, line 210 UA=2 vs WA=3, line 520 LU vs LO, line 590 T/1OO vs T/100, line 1090 LOCATE 0,1 vs 0,2, line 1390 BEEPO vs BEEP0, plus banner/whitespace/kana diffs). Original (Bugfixed) fixes the unreachable GREATEST PLAYER branch (1240-1250) and unclosed FOR YU loop (1390). MiSTer Edition (185 lines, 0 flow/basic_checks findings) verified via round-trip parse_t88 and headless CSCP pc8001 probes covering both intro screens, SPACE release drain, Numpad 4 movement, SPACE warp, Game Over, and intro-free replay.",
+    "play_tested": false,
+    "runtime": "All three T88 images pass round-trip parse_t88, flow.analyze, basic_checks, and headless CSCP pc8001 verification (2026-12-13)."
+  },
+  "controls": "Numpad 4/6 (MiSTer Edition) or 1/3 (Original) move left/right; SPACE warps through the current door. Press S (Original) or SPACE (MiSTer Edition) to start and replay.",
+  "variants": {
+    "original": {
+      "file": "Warp Door.t88",
+      "sha256": "835506f9ace1cf209399246e5c6582cf0fd9e46dff592851828ee3846b2566dc",
+      "size": 5680,
+      "description": "Faithful reconstruction of the 166-line printed N-BASIC listing (CLOAD\"WARPDO\")."
+    },
+    "bugfixed": {
+      "file": "Warp Door (Bugfixed).t88",
+      "sha256": "034f242be3bd9a99cbb45e3a289702948fc9f830916626a9b90213ceee017a6f",
+      "size": 5682,
+      "description": "Original listing with the unreachable GREATEST PLAYER rank check (lines 1240-1250) and unclosed FOR YU loop (line 1390) fixed."
+    },
+    "mister": {
+      "file": "Warp Door.t88",
+      "sha256": "41df7f822999085c21af6161abd9b843e147d41938b706bd5ca96085388a7111",
+      "size": 6230,
+      "description": "MiSTer Edition: 2-page centered English intro with SPACE release drain, English HUD/ending labels, bugfixes, Numpad 4/6 movement alongside 1/3, and intro-free SPACE replay."
+    }
+  }
+}

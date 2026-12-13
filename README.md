@@ -52,6 +52,11 @@ folder, and it does not install anything unless you add the `db_url` above.
 | PC-8001 | [Fighter](games/pc8001/fighter/) | 杉原光昭 | ✅ (+ Bugfixed) | ✅ |
 | PC-8001 | [The Thunder](games/pc8001/the-thunder/) | 奥村信人 | ✅ | ✅ |
 | PC-8001 | [Thief](games/pc8001/thief/) | 時岡良平 | ✅ | ✅ |
+| PC-8001 | [2001 Car Race](games/pc8001/2001-car-race/) | 大村一也 | ✅ | ✅ |
+| PC-8001 | [Missile & Missile](games/pc8001/missile-and-missile/) | 七海善久 | ✅ | ✅ |
+| PC-8001 | [Warp Door](games/pc8001/warp-door/) | Kamidora Soft | ✅ (+ Bugfixed) | ✅ |
+| PC-8001 | [Eat Eat](games/pc8001/eat-eat/) | 倉方俊輔 | ✅ (+ Bugfixed) | ✅ |
+| PC-8001 | [Fire Bug](games/pc8001/fire-bug/) | PC-HITODAMA | ✅ | ✅ |
 | FM-7 | [GOLD RUSH](games/fm7/gold-rush/) | 浅川 徹 | ✅ | ✅ |
 | FM-7 | [JS-70](games/fm7/js-70/) | ..G | ✅ | ✅ |
 | FM-7 | [Tire-Pulling Race](games/fm7/tire-pulling-race/) | 天下のPC1250 | ✅ | ✅ |
