@@ -49,6 +49,9 @@ folder, and it does not install anything unless you add the `db_url` above.
 | PC-8001 | [ALIEN](games/pc8001/alien/) | 斉藤匡邦 | ✅ | ✅ |
 | PC-8001 | [BALL POINT](games/pc8001/ball-point/) | 河野義宣 | ✅ | ✅ |
 | PC-8001 | [TESUTO](games/pc8001/tesuto/) | 加藤友晴 | ✅ | ✅ |
+| PC-8001 | [Fighter](games/pc8001/fighter/) | 杉原光昭 | ✅ (+ Bugfixed) | ✅ |
+| PC-8001 | [The Thunder](games/pc8001/the-thunder/) | 奥村信人 | ✅ | ✅ |
+| PC-8001 | [Thief](games/pc8001/thief/) | 時岡良平 | ✅ | ✅ |
 | FM-7 | [GOLD RUSH](games/fm7/gold-rush/) | 浅川 徹 | ✅ | ✅ |
 | FM-7 | [JS-70](games/fm7/js-70/) | ..G | ✅ | ✅ |
 | FM-7 | [Tire-Pulling Race](games/fm7/tire-pulling-race/) | 天下のPC1250 | ✅ | ✅ |

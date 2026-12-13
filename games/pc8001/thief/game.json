@@ -1,0 +1,33 @@
+{
+  "id": "thief",
+  "system": "pc8001",
+  "title": "Thief",
+  "title_jp": "ドロボウくん",
+  "author": "時岡良平 (Ryohei Tokioka)",
+  "year": 1984,
+  "source": {
+    "publication": "Program Pochette '84 Vol. 1",
+    "printed_pages": "33-34",
+    "note": "Article and lines 100-230 on printed p. 33 (PDF p. 36); lines 240-980 on printed p. 34 (PDF p. 37)."
+  },
+  "verification": {
+    "status": "archive-match",
+    "summary": "89/89 printed lines transcribed via strictly blind two-pass scan transcription and 2x/3x zoom + pixel-pitch verification (47/89 initial agreement; 42 disagreements resolved against crops). Staged original.txt matches typeinarchive 466_ドロボウくん.t88 on 80/89 lines token-for-token (remaining 9 diffs verified on the printed scan: 160 'Soft' vs 'soft', 190 ';;' vs ';', 490/510/600/610 printed 'O' and 9-char line 490 vs archive '○'/11-char 490, and 660/840/860 6-digit '#' vs 5-digit '#') and Hubz's Gaming Alexandria .t88 on 68/89 lines (banner asterisks/spacing, 400/900 spacing, plus the 9 shared scan diffs). MiSTer Edition (107 lines, 0 flow/check findings) verified via round-trip t88 parse and headless CSCP PC-8001 probes across both intro screens, gameplay, warp/clear, game-over, and intro-free SPACE replay.",
+    "play_tested": false
+  },
+  "controls": "Numpad 2/4/6/8 move down/left/right/up. SPACE warps (5 per stage). Collect '$' from the top row and carry each to the 'O'/'○' vaults at the bottom.",
+  "variants": {
+    "original": {
+      "file": "Thief.t88",
+      "sha256": "baa692e7b85e18b71e3e64d276267ab0c7b7a2c91eb289f752697683b4e16396",
+      "size": 3712,
+      "description": "Faithful reconstruction of the 89-line printed N-BASIC listing (CLOAD\"DORO\")."
+    },
+    "mister": {
+      "file": "Thief.t88",
+      "sha256": "a1f4b11a2ec74255a3d2632bc4999c01d4daeec8131bb84ddce026c018c3d891",
+      "size": 4290,
+      "description": "MiSTer Edition: 2-page English intro/controls, 'LIVES' HUD label, 11-char '○' vault layout matching the magazine TV photo, clean screen clears, and SPACE/Y/N replay loop."
+    }
+  }
+}

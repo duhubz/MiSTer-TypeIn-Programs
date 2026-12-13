@@ -1,0 +1,39 @@
+{
+  "id": "fighter",
+  "system": "pc8001",
+  "title": "Fighter",
+  "title_jp": "ファイター",
+  "author": "杉原光昭 (Mitsuaki Sugihara)",
+  "year": 1984,
+  "source": {
+    "publication": "Program Pochette '84 Vol. 1",
+    "printed_pages": "30-31",
+    "note": "Rules and controls on pp. 30-31; N-BASIC listing (lines 10-150) on p. 31."
+  },
+  "verification": {
+    "status": "archive-match",
+    "summary": "14/14 printed lines verified via strictly blind two-pass scan transcription (12/14 initial agreement; lines 110 and 140 ○ vs O resolved on 2x zoom crops and PC-8001 CGROM 0xED) and compared against both typeinarchive 481_ファイター.t88 (all 14 printed lines match except 481's intentional INP(1)=191 numpad '.' remap and reconstructed line 70; 481's raw text matches 14/14) and Hubz's Gaming Alexandria .t88 (10/15 token-identical; lines 30/40/60 remapped for j80, line 70 reconstructed, line 90 space). Original (Bugfixed) adds the missing printed line 70 so Player 1 can move and fire (15 lines, 0 flow findings). MiSTer Edition (37 lines, 0 flow findings) verified via t88 round-trip parse and headless CSCP PC-8001 tests across both intro screens, setup prompt, Mode 1 & Mode 2 dual-player movement/firing, win banner, and intro-free replay.",
+    "play_tested": false
+  },
+  "controls": "2-player arena duel. Player 1 (●): X turns clockwise, Z or GRPH/ALT fires. Player 2 (○): Numpad 2 turns, Numpad . (or printed Numpad ,) fires.",
+  "variants": {
+    "original": {
+      "file": "Fighter.t88",
+      "sha256": "73a69a04f45f979f9ef8bd6f692f3f8001762139a142c59f57f104bab8dbf23c",
+      "size": 1057,
+      "description": "Faithful reconstruction of the 14-line printed N-BASIC listing (omits line 70 as printed)."
+    },
+    "bugfixed": {
+      "file": "Fighter (Bugfixed).t88",
+      "sha256": "c4fc43ffa8a9cc7126f5463e329ed59a8c74861355e2d4e912d5e990b9c2b7b3",
+      "size": 1110,
+      "description": "Original Japanese N-BASIC listing with all Japanese text and printed key ports preserved, restoring missing line 70 so Player 1 can move and fire."
+    },
+    "mister": {
+      "file": "Fighter.t88",
+      "sha256": "76275a7329d39e1d398314ba4a3d161571fa8fc170e59ba2857b4e9098a6b8f5",
+      "size": 1742,
+      "description": "MiSTer Edition: 2-page English intro/controls, English setup prompt and win messages, Z/GRPH and Numpad '.' fire bindings alongside printed keys, missing line 70 restored, and an intro-free SPACE replay loop."
+    }
+  }
+}
