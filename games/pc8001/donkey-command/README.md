@@ -41,7 +41,7 @@ advance floors or extract (`*`).
 ### What the MiSTer Edition changes
 
 - Translates all stat screens, bonus descriptions, equipment tables, right-hand HUD, combat/accident/mission messages, room names, and prompts into English fitted to the 80x25 PC-8001 grid.
-- Fixes `FOOD` -> `GREN`, `NO HANDGUN` -> `NO COUNTERATTACK`, `DASH` -> `SEIZE`, `14`-char room names (`DEMO POINT [●]` / `DASH POINT [○]` -> `BLASTED [●]` / `SEIZED [○]`) that previously overwrote the right room wall at column 32, spurious `## ` bonus prefixes, blank line gaps, equipment table column alignment, and double `??` on `INPUT` prompts.
+- Fixes `FOOD` -> `GREN`, `NO HANDGUN` -> `NO COUNTERATTACK`, `DASH` -> `SEIZE`, `14`-char room names (`DEMO POINT [●]` / `DASH POINT [○]` -> `BLASTED [●]` / `SEIZED [○]`) that previously overwrote the right room wall at column 32, spurious `## ` bonus prefixes, blank line gaps, equipment table column alignment, double `??` on `INPUT` prompts, clearer combat/room/camera prompts (`5=CANCEL` vs `5=NONE`, `CAUGHT ON CAMERA`, `NEXT FLR=[Y] STAY=[0]`, `KEEP GEAR?`), and grenade `EN` column fit.
 - Includes all 10 published-listing bugfixes above.
 
 ## Running it on MiSTer
@@ -105,7 +105,7 @@ prompt `HOW MANY`. When finished, enter **`10`** (`BIBLE (END)`, weight `0`):
 
 > **What `ACCURACY` & `AMMO` mean:** You hit a regular enemy when `2d6 >= Base Acc. - ACCUR` (plus `+1` or `+2` against tougher enemies). After firing a gun, `1d6 <= Ammo Drain` empties its magazine (`●` → `○`).
 
-After entering `10`, choose which weapon starts in your hand at `HOLD (1=SMG,2=AR,3=P,4=ATR,5=NO)` (any other picked guns go to Shoulder `S` or Belt `B` for the Pistol), then answer `N` at `REDO ALL (Y or N)` to begin.
+After entering `10`, choose which weapon starts in your hand at `HOLD (1=SMG,2=AR,3=P,4=ATR,5=NONE)` (any other picked guns go to Shoulder `S` or Belt `B` for the Pistol), then answer `N` at `REDO ALL (Y or N)` to begin.
 
 **Recommended starter loadout:** Take `SMG` (lightweight crowd-clearer) or `ASSAULT` (versatile single/burst) in your hand, a `PISTOL` (backup in Belt that needs no swap), a `DOC KIT`, `5–6 AMMO`, `4–6 EXPLOSIVE`, and a `GRENADE` or `KNIFE` if weight permits.
 
@@ -121,7 +121,7 @@ At `WHICH WAY (N=8 W=4 S=2 E=6  MAP=0 )?`:
 - **Door wall** (bar with two gaps): Passable and blocks sight, but entering through a door rolls a Luck check (`1d6 >= LUCK` triggers an **Accident**):
   - **Map Lost:** Wipes your drawn Floor Map (the layout itself does not change).
   - **Stumbled:** Starts any combat on that tile with only `LUCK` Move Points.
-  - **TV Monitor:** Spawns an immediate ambush (`1d6 + floor`) in your square.
+  - **Caught on Camera:** Spawns an immediate ambush (`1d6 + floor`) in your square (`CAUGHT ON CAMERA.`).
   - **Sneezed:** Drops your held gun (`H` → `╳` on the floor).
   - **Hiccup:** Harmless scare.
 - **Wide opening** (two corner posts with an open gap): Passable with **no** door accident; lets you see and shoot directly into adjacent open tiles.
@@ -147,7 +147,7 @@ When enemies appear (color-coded by strength: **Cyan** = regular guards, **Yello
 | `GREN` (Grenade) | `6` (`5`) | Any | Multi-target blast; disallowed in `[S]`, `[E]`, `[A]`. While `PRONE`, hits `5=HERE` only. |
 | `KNIFE` / `MELEE` | `6` / `7` | `UP` only | Attacks 1 enemy in your own tile (`5=HERE`). `MELEE` needs no knife (2/3 hit). |
 | `MAG CHANGE` | `3` (`2`) | `UP` only | Reloads an empty (`○`) gun in `H`/`S`/`B` using `1 AMMO`. |
-| `SWAP` | `4` | `UP` only | Equips a `S`/`B` gun to `H`, **dropping your old `H` gun (`╳`) on the floor**. |
+| `SWAP` | `4` | `UP` only | Equips a `S`/`B` gun to `H` (or enter `5=CANCEL` at no MP cost), **dropping your old `H` gun (`╳`) on the floor**. |
 | `PRONE` / `STAND` | `3` | Toggle | Drops to `DN` (cuts enemy counterattack damage by 1 tier; needed for `ATR`) or stands back `UP`. |
 | `FLEE` | `7` | `UP` only | Retreats to your previous tile (`5–6` on `1d6`, or `3–6` w/ Bonus). Fails right after `*` or an Alert; failing zeroes MP; fleeing permanently loses any dropped (`╳`) guns. |
 | `THROW KNF` *(Bonus)* | `3` | `UP` only | 2/3 chance to kill 1 enemy in any visible tile; loses 1 knife on a miss. |

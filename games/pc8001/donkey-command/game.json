@@ -32,8 +32,8 @@
     },
     "mister": {
       "file": "Donkey Command.t88",
-      "sha256": "53e4d60ab412544592c73b6b7001fe2bb38e7507358300a9a83a733c5bf666f4",
-      "size": 22621,
+      "sha256": "cb6a9c464313bd760a33925b063a8dc32f39ff3a6dde18592775cd8fdb03d82a",
+      "size": 22635,
       "description": "MiSTer Edition: full English translation of UI, HUD, room/item/bonus tables, combat, missions, and prompts aligned to the 80x25 screen, plus all 10 published-listing bugfixes."
     }
   }
