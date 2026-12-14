@@ -12,7 +12,7 @@
   },
   "verification": {
     "status": "no-reference",
-    "summary": "All 485 printed N-BASIC lines verified line-by-line against 600 dpi scans (image0170.jpg-image0173.jpg and Donkey Command Listing.pdf), restoring line 1490 integer division (SS\\10-EE) and beveled diagonal title art (lines 3830-3990). Original keeps printed magazine behavior (except the syntax-breaking stray period on line 3000). Original (Bugfixed) and MiSTer Edition (489 lines each) fix 10 published-listing bugs; MiSTer Edition adds full English UI/HUD/prompts/messages aligned to the 80x25 PC-8001 grid.",
+    "summary": "All 485 printed N-BASIC lines verified line-by-line against 600 dpi scans (image0170.jpg-image0173.jpg and Donkey Command Listing.pdf) and the 1983 CRT screenshot, restoring line 1490 integer division (SS\\10-EE), beveled diagonal title art (lines 3830-3990), and solid 0x87 wall blocks (lines 6110-6220). Original keeps printed magazine behavior (except the syntax-breaking stray period on line 3000). Original (Bugfixed) and MiSTer Edition (489 lines each) fix 10 published-listing bugs; MiSTer Edition adds full English UI/HUD/prompts/messages aligned to the 80x25 PC-8001 grid.",
     "play_tested": false,
     "runtime": "All three T88 images verified via parse_t88 and headless CSCP pc8001 tests covering title art, stats/bonuses, equipment tables, map, combat, Armory, score screen, and automated unit checks for all 10 bugfixes (2026-12-13)."
   },
@@ -20,19 +20,19 @@
   "variants": {
     "original": {
       "file": "Donkey Command.t88",
-      "sha256": "852e35748dddf7f6751a50e23ac9b54355e529edab5959ef95c37ec7c81f57f9",
+      "sha256": "7faff0b02b38256294fc95a08d861ad96889377620ce428d6758f78a23cdfb39",
       "size": 22708,
       "description": "Faithful reconstruction of the 485-line printed N-BASIC listing (CLOAD\"DONKEY\")."
     },
     "bugfixed": {
       "file": "Donkey Command (Bugfixed).t88",
-      "sha256": "b3f104a71a7a73d6bde065bfcc5e2724a1604674dc63711ad1a73e5bf5dcdab7",
+      "sha256": "0b40c2ace5174592ba97b7edb13c600c26799ada48a5ee2d55320d821edf95aa",
       "size": 22889,
       "description": "Original listing with 10 published-listing bugs fixed (ATR kills on 810, knife AN(5) on 890, reload/swap bounds on 920/950, floor reset on 1520-1522, alert guard on 1546, bonus bounds/empty-slot guard on 1620-1621/2180-2181, incremental strength drain on 2140-2150, zero-weapon AE=1 on 2300, negative qty guard on 3290/3560/3690, plus 3430/4010/4070 polish)."
     },
     "mister": {
       "file": "Donkey Command.t88",
-      "sha256": "5ec39f58eb302a182893ebe2a8a90b4aa664a9a4b614197d41aac03d9287800d",
+      "sha256": "53e4d60ab412544592c73b6b7001fe2bb38e7507358300a9a83a733c5bf666f4",
       "size": 22621,
       "description": "MiSTer Edition: full English translation of UI, HUD, room/item/bonus tables, combat, missions, and prompts aligned to the 80x25 screen, plus all 10 published-listing bugfixes."
     }
