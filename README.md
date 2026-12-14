@@ -62,6 +62,7 @@ folder, and it does not install anything unless you add the `db_url` above.
 | PC-8001 | [The 29](games/pc8001/the-29/) | 尾崎陽一 | ✅ (+ Bugfixed) | ✅ |
 | PC-8001 | [Vixiv](games/pc8001/vixiv/) | 山本 浩 | ✅ (+ Bugfixed) | ✅ |
 | PC-8001 | [Wave](games/pc8001/wave/) | 加藤 充 | ✅ | ✅ |
+| PC-8001 | [Donkey Command](games/pc8001/donkey-command/) | Kazuya Ohrui & Hiromi Hiraumi | ✅ (+ Bugfixed) | ✅ |
 | FM-7 | [GOLD RUSH](games/fm7/gold-rush/) | 浅川 徹 | ✅ | ✅ |
 | FM-7 | [JS-70](games/fm7/js-70/) | ..G | ✅ | ✅ |
 | FM-7 | [Tire-Pulling Race](games/fm7/tire-pulling-race/) | 天下のPC1250 | ✅ | ✅ |
