@@ -1,0 +1,40 @@
+{
+  "id": "docking",
+  "system": "fbasic",
+  "title": "Docking",
+  "title_jp": "ドッキング",
+  "author": "Goro Takahashi",
+  "year": 1985,
+  "source": {
+    "publication": "Micom BASIC",
+    "issue": "July 1985",
+    "preserver": "ximwix",
+    "url": "https://www.gamingalexandria.com/wp/2024/03/docking-goro-takahashi/"
+  },
+  "verification": {
+    "status": "dual-pass-verified",
+    "passes": 2,
+    "audit_clean": true,
+    "cscp_tested": true,
+    "notes": "Dual-pass 18/18 scan reconstruction matched ximwix's Docking .nes archive token-for-token and layout-for-layout, embedded with 1 KB BG screen."
+  },
+  "controls": {
+    "dpad": "Thrust Left / Right",
+    "a": "Hold to slow descent",
+    "start": "Begin game"
+  },
+  "variants": {
+    "original": {
+      "file": "Docking.nes",
+      "sha256": "e6edc2363685c8df7df6e3a31ef4580231467b48a809649ce2b5963cca30ca92",
+      "size": 40976,
+      "description": "Faithful reconstruction of Goro Takahashi's Micom BASIC listing and 1 KB BG screen."
+    },
+    "mister": {
+      "file": "Docking.nes",
+      "sha256": "69ac9d43dc09d3cfeeedde84226c081d0db26802c86dfff3a2f9438b3ff7c1c5",
+      "size": 40976,
+      "description": "Adds a 2-page English intro screen and translates the title prompt and author credit to English."
+    }
+  }
+}

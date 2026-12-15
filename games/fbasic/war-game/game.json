@@ -1,0 +1,40 @@
+{
+  "id": "war-game",
+  "system": "fbasic",
+  "title": "War Game",
+  "title_jp": "ウォーゲーム",
+  "author": "Junichi Kato",
+  "year": 1985,
+  "source": {
+    "publication": "Micom BASIC",
+    "issue": "May 1985",
+    "preserver": "Ozidual",
+    "url": "https://www.gamingalexandria.com/wp/2022/09/war-game-junichi-kato/"
+  },
+  "verification": {
+    "status": "archive-match",
+    "passes": 1,
+    "audit_clean": true,
+    "cscp_tested": true,
+    "notes": "No magazine scans were included in the archive; detokenized from Ozidual's .nes archive, round-trip rebuilt with 1 KB BG screen, and smoke-tested in CSCP."
+  },
+  "controls": {
+    "dpad": "Fly (4-way)",
+    "a": "Fire laser",
+    "start": "Replay after Game Over"
+  },
+  "variants": {
+    "original": {
+      "file": "War Game.nes",
+      "sha256": "8f8e3df0562c55aa0c28b62d49b4f68a8b0b4d7afbc162288e29e1cdbd8c5b25",
+      "size": 40976,
+      "description": "Faithful NROM-256 rebuild of Junichi Kato's Micom BASIC listing and 1 KB BG screen."
+    },
+    "mister": {
+      "file": "War Game.nes",
+      "sha256": "8553a703af21672297d65b1e75ccf23608fa3a348c8fed715ad89f12ea442a4a",
+      "size": 40976,
+      "description": "Adds a 2-page English intro screen and cleans the Game Over Start replay loop."
+    }
+  }
+}

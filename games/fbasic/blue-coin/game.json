@@ -1,0 +1,40 @@
+{
+  "id": "blue-coin",
+  "system": "fbasic",
+  "title": "Blue Coin",
+  "title_jp": "ブルー・コイン",
+  "author": "Noboru Izakaya",
+  "year": 1985,
+  "source": {
+    "publication": "Micom BASIC",
+    "issue": "October 1985",
+    "preserver": "ximwix",
+    "url": "https://www.gamingalexandria.com/wp/2024/10/blue-coin-noboru-izakaya/"
+  },
+  "verification": {
+    "status": "dual-pass-verified",
+    "passes": 2,
+    "audit_clean": true,
+    "cscp_tested": true,
+    "notes": "Dual-pass scan reconstruction audited against Micom BASIC October 1985 listing and ximwix archive; both Original and MiSTer Edition verified in CSCP."
+  },
+  "controls": {
+    "dpad": "Steer Left / Right",
+    "a": "Hold to flap upward",
+    "start": "Replay after Game Over"
+  },
+  "variants": {
+    "original": {
+      "file": "Blue Coin.nes",
+      "sha256": "ad3005e966408b13093574c9ae6956f0749e86336d31181a614ce3c00868c09f",
+      "size": 40976,
+      "description": "Faithful reconstruction of Noboru Izakaya's Micom BASIC listing in self-booting NROM-256 Family BASIC V3 format."
+    },
+    "mister": {
+      "file": "Blue Coin.nes",
+      "sha256": "c53f7f3113b5014eb475bdb6ab711d862af27cd98318e8e7e0d207c2525b9fd5",
+      "size": 40976,
+      "description": "Adds a 2-page English intro screen and replays cleanly from Round 1 on Start without re-showing the intro."
+    }
+  }
+}

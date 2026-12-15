@@ -82,6 +82,11 @@ folder, and it does not install anything unless you add the `db_url` above.
 | Family BASIC | [Mischievous Crow](games/fbasic/mischievous-crow/) | AOBA | ✅ | ✅ |
 | Family BASIC | [Star Dust](games/fbasic/star-dust/) | Hisanori Takeuchi | ✅ | ✅ |
 | Family BASIC | [Star Ship Go!!](games/fbasic/star-ship-go/) | Gokudon | ✅ | ✅ |
+| Family BASIC | [Blue Coin](games/fbasic/blue-coin/) | Noboru Izakaya | ✅ | ✅ |
+| Family BASIC | [Diving NitaNita](games/fbasic/diving-nitanita/) | Norio Yaguchi | ✅ | ✅ |
+| Family BASIC | [Docking](games/fbasic/docking/) | Goro Takahashi | ✅ | ✅ |
+| Family BASIC | [Famicom Daisakusen Family Basic Hop Game](games/fbasic/famicom-hop-game/) | Shogakukan | ✅ | ✅ |
+| Family BASIC | [War Game](games/fbasic/war-game/) | Junichi Kato | ✅ | ✅ |
 
 Each game folder has a `README.md` with controls, loading notes, and exactly
 what the MiSTer Edition changes. The plain-text listing used to build each

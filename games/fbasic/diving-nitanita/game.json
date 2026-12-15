@@ -1,0 +1,40 @@
+{
+  "id": "diving-nitanita",
+  "system": "fbasic",
+  "title": "Diving NitaNita",
+  "title_jp": "DIVING ニタニタ",
+  "author": "Norio Yaguchi",
+  "year": 1985,
+  "source": {
+    "publication": "Micom BASIC",
+    "issue": "October 1985",
+    "preserver": "ximwix",
+    "url": "https://www.gamingalexandria.com/wp/2024/10/diving-nitanita-norio-yaguchi/"
+  },
+  "verification": {
+    "status": "dual-pass-verified",
+    "passes": 2,
+    "audit_clean": true,
+    "cscp_tested": true,
+    "notes": "Dual-pass scan reconstruction audited against Micom BASIC October 1985 listing; line 440 preserves printed value 220 accurately, and both editions passed CSCP."
+  },
+  "controls": {
+    "a": "Hold to dive; release to float upward",
+    "dpad": "Steer Left / Right",
+    "start": "Replay after Game Over"
+  },
+  "variants": {
+    "original": {
+      "file": "Diving NitaNita.nes",
+      "sha256": "d9d3e0ae94bef0fa9da92885cd06e3a4bd0c10936f8c63ba73fa14eab4146fff",
+      "size": 40976,
+      "description": "Faithful reconstruction of Norio Yaguchi's Micom BASIC listing in self-booting NROM-256 Family BASIC V3 format."
+    },
+    "mister": {
+      "file": "Diving NitaNita.nes",
+      "sha256": "9395ee8512f4fccf840c0090d8ae7dd49a7b3b5dfe39fdc24eb815a2cebe1b0b",
+      "size": 40976,
+      "description": "Adds a 2-page English intro screen and replays cleanly on Start without re-showing the intro."
+    }
+  }
+}

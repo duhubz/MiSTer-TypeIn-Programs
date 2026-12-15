@@ -1,0 +1,40 @@
+{
+  "id": "famicom-hop-game",
+  "system": "fbasic",
+  "title": "Famicom Daisakusen Family Basic Hop Game",
+  "title_jp": "ファミコン大作戦 ファミリーベーシック ホップ",
+  "author": "Shogakukan",
+  "year": 1985,
+  "source": {
+    "publication": "Famicom Daisakusen Family Basic Hop (Shogakukan)",
+    "issue": "Vol. 1",
+    "preserver": "ozidual",
+    "url": "https://www.gamingalexandria.com/wp/2025/09/famicom-daisakusen-family-basic-hop-game/"
+  },
+  "verification": {
+    "status": "dual-pass-verified",
+    "passes": 2,
+    "audit_clean": true,
+    "cscp_tested": true,
+    "notes": "Dual-pass 46/46 scan transcription matched Hop Game.nes archive token-for-token and layout-for-layout; both Original and MiSTer Edition verified in CSCP."
+  },
+  "controls": {
+    "dpad": "Move ship Left / Right",
+    "a": "Fire shot upward",
+    "start": "Replay after Game Over (MiSTer Edition)"
+  },
+  "variants": {
+    "original": {
+      "file": "Famicom Daisakusen Family Basic Hop Game.nes",
+      "sha256": "f729dc1f328e71d12afeb9e56f0a05d9d4ff9b55a43e5cf687bc50758857c6f0",
+      "size": 40976,
+      "description": "Faithful reconstruction of the Famicom Daisakusen book listing in self-booting NROM-256 Family BASIC V3 format."
+    },
+    "mister": {
+      "file": "Famicom Daisakusen Family Basic Hop Game.nes",
+      "sha256": "810ab6f4d63d8c22ab0726712ac5e7fd02154678662eccaca5f17e2654b9209a",
+      "size": 40976,
+      "description": "Adds a 2-page English intro screen, translates the remaining lives counter to English, and adds a clean Start-to-replay Game Over loop."
+    }
+  }
+}
