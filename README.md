@@ -77,6 +77,11 @@ folder, and it does not install anything unless you add the `db_url` above.
 | Family BASIC | [BLOCK HIT](games/fbasic/block-hit/) | Katsuhisa Tagaki | ✅ | ✅ |
 | Family BASIC | [Crab Carry the Flag](games/fbasic/crab-carry-the-flag/) | Kazuyuki Nishiyama | ✅ | ✅ |
 | Family BASIC | [Fruit Panic](games/fbasic/fruit-panic/) | Kimura-kun | ✅ | ✅ |
+| Family BASIC | [Bomb Panic](games/fbasic/bomb-panic/) | Kenji Hosimoto | ✅ | ✅ |
+| Family BASIC | [Dangerous PENPEN](games/fbasic/dangerous-penpen/) | Tomokazu Taniyama | ✅ | ✅ |
+| Family BASIC | [Mischievous Crow](games/fbasic/mischievous-crow/) | AOBA | ✅ | ✅ |
+| Family BASIC | [Star Dust](games/fbasic/star-dust/) | Hisanori Takeuchi | ✅ | ✅ |
+| Family BASIC | [Star Ship Go!!](games/fbasic/star-ship-go/) | Gokudon | ✅ | ✅ |
 
 Each game folder has a `README.md` with controls, loading notes, and exactly
 what the MiSTer Edition changes. The plain-text listing used to build each

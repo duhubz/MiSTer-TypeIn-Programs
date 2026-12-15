@@ -1,0 +1,40 @@
+{
+  "id": "star-dust",
+  "system": "fbasic",
+  "title": "Star Dust",
+  "title_jp": "スターダスト",
+  "author": "Hisanori Takeuchi",
+  "year": 1985,
+  "source": {
+    "publication": "Micom BASIC",
+    "issue": "January 1985",
+    "preserver": "Ozidual",
+    "url": "https://www.gamingalexandria.com/wp/2022/09/star-dust-hisanori-takeuchi/"
+  },
+  "verification": {
+    "status": "archive-match",
+    "passes": 1,
+    "audit_clean": true,
+    "cscp_tested": true,
+    "notes": "No magazine scans were included in the archive; detokenized from Ozidual's .nes archive, round-trip rebuilt with 1 KB BG screen, and smoke-tested in CSCP."
+  },
+  "controls": {
+    "a": "Hold to thrust upward",
+    "dpad": "Steer Left / Right",
+    "start": "Replay after Game Over"
+  },
+  "variants": {
+    "original": {
+      "file": "Star Dust.nes",
+      "sha256": "4fcd23d04d5f3746f4810adafad8873ef71b9664dea1dd7c45d07a10a64b7fd1",
+      "size": 40976,
+      "description": "Faithful NROM-256 rebuild of Hisanori Takeuchi's Micom BASIC listing and 1 KB BG screen."
+    },
+    "mister": {
+      "file": "Star Dust.nes",
+      "sha256": "bc77995e4a789b2445fa5d3cf5bb86d4d2c86c7c5d0f039ecb57a91b8c165233",
+      "size": 40976,
+      "description": "Adds a 2-page English intro screen and adds a clean Start replay prompt after Game Over."
+    }
+  }
+}

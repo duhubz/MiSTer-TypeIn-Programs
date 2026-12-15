@@ -1,0 +1,40 @@
+{
+  "id": "star-ship-go",
+  "system": "fbasic",
+  "title": "Star Ship Go!!",
+  "title_jp": "スターシップGO!!",
+  "author": "Gokudon",
+  "year": 1985,
+  "source": {
+    "publication": "Micom BASIC",
+    "issue": "April 1985",
+    "preserver": "Ozidual",
+    "url": "https://www.gamingalexandria.com/wp/2022/09/star-ship-go-gokudon/"
+  },
+  "verification": {
+    "status": "archive-match",
+    "passes": 1,
+    "audit_clean": true,
+    "cscp_tested": true,
+    "notes": "No magazine scans were included in the archive; detokenized from Ozidual's .nes archive, round-trip rebuilt with 1 KB BG screen, and smoke-tested in CSCP."
+  },
+  "controls": {
+    "dpad": "Fly (4-way)",
+    "a": "Fire missile",
+    "start": "Replay after Game Over (MiSTer Edition)"
+  },
+  "variants": {
+    "original": {
+      "file": "Star Ship Go.nes",
+      "sha256": "94f10c0cf25f16936f2579e5ce6ab29e7d4e98906a899a4d76b758a34f0d5303",
+      "size": 40976,
+      "description": "Faithful NROM-256 rebuild of Gokudon's Micom BASIC listing and 1 KB BG screen."
+    },
+    "mister": {
+      "file": "Star Ship Go.nes",
+      "sha256": "620f3453cb68540c6da97fea63c573d3bb1fdeabcb5fea284f2e4dd7edaefa07",
+      "size": 40976,
+      "description": "Adds a 2-page English intro screen and adds a Game Over / Start replay loop that skips the intro."
+    }
+  }
+}

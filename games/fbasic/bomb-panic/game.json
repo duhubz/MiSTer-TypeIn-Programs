@@ -1,0 +1,40 @@
+{
+  "id": "bomb-panic",
+  "system": "fbasic",
+  "title": "Bomb Panic",
+  "title_jp": "バクダンショリノテツジン",
+  "author": "Kenji Hosimoto",
+  "year": 1996,
+  "source": {
+    "publication": "Micom BASIC",
+    "issue": "February 1996",
+    "preserver": "ozidual",
+    "url": "https://www.gamingalexandria.com/wp/2022/10/bomb-panic-kenji-hosimoto/"
+  },
+  "verification": {
+    "status": "archive-match",
+    "passes": 1,
+    "audit_clean": true,
+    "cscp_tested": true,
+    "notes": "No magazine scans were included in the archive; detokenized from ozidual's .nes archive, round-trip rebuilt with 1 KB BG screen, and smoke-tested in CSCP."
+  },
+  "controls": {
+    "dpad": "Select & place bomb/fuse/starter",
+    "a": "Drop immediately",
+    "b": "Stop bomb roulette"
+  },
+  "variants": {
+    "original": {
+      "file": "Bomb Panic.nes",
+      "sha256": "4418b993865c6f93b361ebcd79d20ebb6c7750e6834be4486a1fe151b5f5fa9e",
+      "size": 40976,
+      "description": "Faithful NROM-256 rebuild of Kenji Hosimoto's Micom BASIC listing and 1 KB BG screen."
+    },
+    "mister": {
+      "file": "Bomb Panic.nes",
+      "sha256": "f7a6116417fd996063cefbcd954e8f48e43a3235e599e5c907c248bc7ee9ca9a",
+      "size": 40976,
+      "description": "Adds a 2-page English intro screen and trims comment-only REM headers so the program fits comfortably in V3 SRAM."
+    }
+  }
+}

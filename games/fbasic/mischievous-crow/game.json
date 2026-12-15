@@ -1,0 +1,40 @@
+{
+  "id": "mischievous-crow",
+  "system": "fbasic",
+  "title": "Mischievous Crow",
+  "title_jp": "イタズラ カラス",
+  "author": "AOBA",
+  "year": 1985,
+  "source": {
+    "publication": "Micom BASIC",
+    "issue": "March 1985",
+    "preserver": "Ozidual",
+    "url": "https://www.gamingalexandria.com/wp/2022/09/mischievous-crow-aoba/"
+  },
+  "verification": {
+    "status": "archive-match",
+    "passes": 1,
+    "audit_clean": true,
+    "cscp_tested": true,
+    "notes": "No magazine scans were included in the archive; detokenized from Ozidual's .nes archive, round-trip rebuilt with 1 KB BG screen, and smoke-tested in CSCP."
+  },
+  "controls": {
+    "dpad": "Steer crow Left / Right",
+    "a": "Drop bomb",
+    "start": "Start / Replay"
+  },
+  "variants": {
+    "original": {
+      "file": "Mischievous Crow.nes",
+      "sha256": "3006b608d0265238845d72ef4d4c005890c3e21aa3fc1c6be33d17892321fcbd",
+      "size": 40976,
+      "description": "Faithful NROM-256 rebuild of AOBA's Micom BASIC listing and 1 KB BG screen."
+    },
+    "mister": {
+      "file": "Mischievous Crow.nes",
+      "sha256": "0afc2d597f13ee84dc2816d9597965d5bf7d2b4f6b6ce99a818475b21ca03302",
+      "size": 40976,
+      "description": "Adds a 2-page English intro screen and converts title prompt quotes to ASCII while preserving Game Over replay."
+    }
+  }
+}

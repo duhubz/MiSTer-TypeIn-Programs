@@ -1,0 +1,39 @@
+{
+  "id": "dangerous-penpen",
+  "system": "fbasic",
+  "title": "Dangerous PENPEN",
+  "title_jp": "デンジャラス・ペンペン",
+  "author": "Tomokazu Taniyama",
+  "year": 1985,
+  "source": {
+    "publication": "Micom BASIC",
+    "issue": "February 1985",
+    "preserver": "Ozidual",
+    "url": "https://www.gamingalexandria.com/wp/2022/09/dangerous-penpen-tomokazu-taniyama/"
+  },
+  "verification": {
+    "status": "archive-match",
+    "passes": 1,
+    "audit_clean": true,
+    "cscp_tested": true,
+    "notes": "No magazine scans were included in the archive; detokenized from Ozidual's .nes archive, round-trip rebuilt with 1 KB BG screen, and smoke-tested in CSCP."
+  },
+  "controls": {
+    "dpad": "Move Left / Right",
+    "start": "Replay after Game Over (MiSTer Edition)"
+  },
+  "variants": {
+    "original": {
+      "file": "Dangerous PENPEN.nes",
+      "sha256": "10939ab2b6bca976495459019b0c1d16dcd46e5e34f0d23cf9bf0513d952ac57",
+      "size": 40976,
+      "description": "Faithful NROM-256 rebuild of Tomokazu Taniyama's Micom BASIC listing and 1 KB BG screen."
+    },
+    "mister": {
+      "file": "Dangerous PENPEN.nes",
+      "sha256": "cf7e8d4240f6be70a9245a2920d7184ec650183983159b16d774cde76f0d3e0c",
+      "size": 40976,
+      "description": "Adds a 2-page English intro screen and replaces the Game Over keyboard INPUT prompt with a Start button replay loop."
+    }
+  }
+}
