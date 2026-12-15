@@ -1,0 +1,40 @@
+{
+  "id": "diy-iron-man",
+  "system": "fbasic",
+  "title": "D.I.Y. Iron Man",
+  "title_jp": "日曜大工の鉄人",
+  "author": "Kenji Hosimoto",
+  "year": 1995,
+  "source": {
+    "publication": "Micom Basic",
+    "issue": "1995-11",
+    "preserver": "Devan Wolf",
+    "url": "https://www.gamingalexandria.com/wp/2024/10/d-i-y-iron-man-kenji-hosimoto/"
+  },
+  "verification": {
+    "status": "dual-pass-verified",
+    "passes": 2,
+    "audit_clean": true,
+    "cscp_tested": true,
+    "notes": "Dual-pass scan transcription verified against Micom Basic Nov 1995 listing (including original comments); Original and MiSTer Edition verified in CSCP."
+  },
+  "controls": {
+    "dpad": "Move hammer left and right",
+    "a": "Hold to raise hammer; release to drop and strike nails",
+    "start": "Advance intro / Start game / Toggle pause"
+  },
+  "variants": {
+    "original": {
+      "file": "D.I.Y. Iron Man.nes",
+      "sha256": "a9d8d5c472400ce3721b345a45b8820f0c14dd1c31312a5e7eebb920d054715c",
+      "size": 40976,
+      "description": "Faithful reconstruction of the Micom Basic Nov 1995 nail-hammering action game with extracted border BG."
+    },
+    "mister": {
+      "file": "D.I.Y. Iron Man.nes",
+      "sha256": "bf1c1a2c053c6b092f2837a39e9de3ba00002c3b8c99329fe0e9cd4df3f0a361",
+      "size": 40976,
+      "description": "Adds a 2-page English intro, translates title and level rank messages, fixes YOUR MISTAKE spelling, and trims comments for SRAM headroom."
+    }
+  }
+}

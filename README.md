@@ -126,6 +126,11 @@ folder, and it does not install anything unless you add the `db_url` above.
 | Family BASIC | [FLYFLY](games/fbasic/flyfly/) | Unknown | ✅ | ✅ |
 | Family BASIC | [Soccer Shoot Game](games/fbasic/soccer-shoot-game/) | Unknown | ✅ | ✅ |
 | Family BASIC | [Starchaser](games/fbasic/starchaser/) | Unknown | ✅ | ✅ |
+| Family BASIC | [Boomerang](games/fbasic/boomerang/) | Terai Kusa | ✅ | ✅ |
+| Family BASIC | [D.I.Y. Iron Man](games/fbasic/diy-iron-man/) | Kenji Hosimoto | ✅ | ✅ |
+| Family BASIC | [Heading Volley 2](games/fbasic/heading-volley-2/) | Motohiko Miyazaki | ✅ (+ Bugfixed) | ✅ |
+| Family BASIC | [Jump Game](games/fbasic/jump-game/) | Unknown | ✅ (+ Bugfixed) | ✅ |
+| Family BASIC | [Penpen's Great Adventure](games/fbasic/penpens-great-adventure/) | Unknown | ✅ | ✅ |
 
 Each game folder has a `README.md` with controls, loading notes, and exactly
 what the MiSTer Edition changes. The plain-text listing used to build each

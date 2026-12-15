@@ -1,0 +1,47 @@
+{
+  "id": "heading-volley-2",
+  "system": "fbasic",
+  "title": "Heading Volley 2",
+  "title_jp": "ヘディング・バレー2",
+  "author": "Motohiko Miyazaki",
+  "year": 1986,
+  "source": {
+    "publication": "Micom Basic",
+    "issue": "1986-01",
+    "preserver": "ximwix",
+    "url": "https://www.gamingalexandria.com/wp/2025/07/heading-volley-2-motohiko-miyazaki/"
+  },
+  "verification": {
+    "status": "dual-pass-verified",
+    "passes": 2,
+    "audit_clean": true,
+    "cscp_tested": true,
+    "notes": "Dual-pass scan transcription verified against Micom Basic scan; printed 10RMS=2/O typos preserved in Original and fixed in Bugfixed and MiSTer Edition; CSCP tested."
+  },
+  "controls": {
+    "dpad": "Move Mario (P1) or Luigi (P2) left and right",
+    "a": "High hop hit",
+    "b": "Fast low hop hit",
+    "start": "Advance intro / Play again after victory (MiSTer Edition)"
+  },
+  "variants": {
+    "original": {
+      "file": "Heading Volley 2.nes",
+      "sha256": "aeae44fc212fb4d1d06f513fac03e80d57a1c9a0937df106132f9e9b379b05fb",
+      "size": 40976,
+      "description": "Faithful reconstruction of the printed Micom Basic Jan 1986 listing (hits ?SN ERROR IN 300 from printed 10RMS=2) with extracted BG."
+    },
+    "mister": {
+      "file": "Heading Volley 2.nes",
+      "sha256": "65015ff8b0877e1904f6d5efebd4b3f8787a070f972b2caf768f6250164333ff",
+      "size": 40976,
+      "description": "Fixes printed syntax/MML typos, adds a 2-page English intro, translates win/deuce messages, and adds clean Start/A rematch replay."
+    },
+    "bugfixed": {
+      "file": "Heading Volley 2 (Bugfixed).nes",
+      "sha256": "a9782513687e4a47fa217da0df71c16ebee0d59480b20948171accdb16678aa0",
+      "size": 40976,
+      "description": "Fixes printed Micom Basic misprints (170 DEFSPRITE0 + B=13, 300/310 1 OR MS=2/1 OR LS=2, and MML 0 instead of letter O)."
+    }
+  }
+}

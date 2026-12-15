@@ -1,0 +1,47 @@
+{
+  "id": "jump-game",
+  "system": "fbasic",
+  "title": "Jump Game",
+  "title_jp": "ジャンペンゲーム",
+  "author": "Unknown",
+  "year": 1986,
+  "source": {
+    "publication": "Shogakukan Introductory Encyclopedia Series 191: You Can Make It Too!! Family Computer Games",
+    "issue": "",
+    "preserver": "ozidual",
+    "url": "https://www.gamingalexandria.com/wp/2025/09/jump-game/"
+  },
+  "verification": {
+    "status": "dual-pass-verified",
+    "passes": 2,
+    "audit_clean": true,
+    "cscp_tested": true,
+    "notes": "Dual-pass scan transcription verified against Shogakukan 191 scans; printed TR=STRIG(0) bug preserved in Original and fixed in Bugfixed and MiSTer Edition; CSCP tested."
+  },
+  "controls": {
+    "dpad": "Move Penpen up and down between lanes",
+    "a": "Cycle creature (Crab, Turtle, Crow, Fly)",
+    "b": "Launch selected creature",
+    "start": "Advance intro / Play again at Game Over (MiSTer Edition)"
+  },
+  "variants": {
+    "original": {
+      "file": "Jump Game.nes",
+      "sha256": "259e394eedeef491fd1d98e0996eb6498fe041780e33e36faba01a0212f0c188",
+      "size": 40976,
+      "description": "Faithful reconstruction of the printed Shogakukan Series 191 lane-battle game (preserves printed TR=STRIG(0) causing ?SN ERROR IN 1010) with extracted BG."
+    },
+    "mister": {
+      "file": "Jump Game.nes",
+      "sha256": "7c4d51cc898766d2ad1002b339abef6dce66c0e2c1a0a3d4e0d21dd66e133ccc",
+      "size": 40976,
+      "description": "Fixes TR=STRIG(0), adds a 2-page English intro, translates GAME OVER, and replays cleanly via Start/A without returning to END."
+    },
+    "bugfixed": {
+      "file": "Jump Game (Bugfixed).nes",
+      "sha256": "4b66f080a0bd43398e8cc3d378597d37551cc9c3dad2a40a718d84465ad50966",
+      "size": 40976,
+      "description": "Fixes printed TR=STRIG(0) reserved-token syntax error (?SN ERROR IN 1010) using T=STRIG(0) while preserving the rest of the magazine listing."
+    }
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "id": "boomerang",
+  "system": "fbasic",
+  "title": "Boomerang",
+  "title_jp": "ブーメラン",
+  "author": "Terai Kusa",
+  "year": 1988,
+  "source": {
+    "publication": "Micom Basic",
+    "issue": "1988-01",
+    "preserver": "ozidual",
+    "url": "https://www.gamingalexandria.com/wp/2024/11/boomerang-terai-kusa/"
+  },
+  "verification": {
+    "status": "dual-pass-verified",
+    "passes": 2,
+    "audit_clean": true,
+    "cscp_tested": true,
+    "notes": "Dual-pass scan transcription verified against upright Micom Basic Jan 1988 scan strips and archive ROM; Original and MiSTer Edition verified in CSCP."
+  },
+  "controls": {
+    "dpad": "Move active player's racket around the court",
+    "a": "Strike the ball into play toward the hoop",
+    "start": "Advance intro / Play again after 3-set victory (MiSTer Edition)"
+  },
+  "variants": {
+    "original": {
+      "file": "Boomerang.nes",
+      "sha256": "aafbb347334d26c16397506bf8e3c8515fe354ae49a4f5a976f4771b9a5bf2e2",
+      "size": 40976,
+      "description": "Faithful reconstruction of the Micom Basic Jan 1988 2-player hoop-and-block court duel with extracted BG."
+    },
+    "mister": {
+      "file": "Boomerang.nes",
+      "sha256": "9d29b6c63e667e285fd303401d7bea2f270fb0c00e5fe96af749984dfe6271a1",
+      "size": 40976,
+      "description": "Adds a 2-page English intro and Start/A rematch reset without returning to the BASIC prompt."
+    }
+  }
+}

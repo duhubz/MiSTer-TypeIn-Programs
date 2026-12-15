@@ -1,0 +1,40 @@
+{
+  "id": "penpens-great-adventure",
+  "system": "fbasic",
+  "title": "Penpen's Great Adventure",
+  "title_jp": "ペンペンの大冒険",
+  "author": "Unknown",
+  "year": 1986,
+  "source": {
+    "publication": "Family Computer Encyclopedia Part 8",
+    "issue": "",
+    "preserver": "ozidual",
+    "url": "https://www.gamingalexandria.com/wp/2025/11/penpens-great-adventure/"
+  },
+  "verification": {
+    "status": "dual-pass-verified",
+    "passes": 2,
+    "audit_clean": true,
+    "cscp_tested": true,
+    "notes": "Dual-pass scan transcription verified across all three Encyclopedia Part 8 scan pages (10..1460) and archive ROM; Original and MiSTer Edition verified in CSCP."
+  },
+  "controls": {
+    "dpad": "Move Penpen left and right (adjusts running speed vs power)",
+    "a": "Jump over incoming enemies",
+    "start": "Advance intro / Start next stage / Play again after Game Over"
+  },
+  "variants": {
+    "original": {
+      "file": "Penpens Great Adventure.nes",
+      "sha256": "80ea680c4d0900a8a89737ef19bc989dc4f00ef6b008db159e027603d320ccc6",
+      "size": 40976,
+      "description": "Faithful reconstruction of the Family Computer Encyclopedia Part 8 endless side-scrolling action game."
+    },
+    "mister": {
+      "file": "Penpens Great Adventure.nes",
+      "sha256": "06121e24f970603a90e88fe69105ebb3405fb1a3c1425771d27e0b5adc85235f",
+      "size": 40976,
+      "description": "Adds a 2-page English intro (skipped on replay), translates stage and distance HUD labels, and supports Start/A stage clear and replay."
+    }
+  }
+}
