@@ -30,6 +30,9 @@ the basis of the request.
 
 ## ROMs and magazine scans
 
-This repository does **not** contain ROMs, magazine PDFs, page scans, or the
-archive tape corpus used for verification. Only the reconstructed program
-images, their readable listings, and metadata are published.
+This repository does **not** contain standalone system BIOS ROMs, magazine PDFs,
+page scans, or the archive tape corpus used for verification. Only the
+reconstructed program images, their readable listings, and metadata are
+published. Family BASIC `.nes` builds are self-booting NROM-256 wrappers for the
+MiSTer NES core; if any rights holder requests removal under the Attribution
+policy above, the affected release will be removed promptly.

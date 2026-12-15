@@ -1,0 +1,33 @@
+{
+  "id": "trampoline-mario",
+  "system": "fbasic",
+  "title": "Trampoline Mario",
+  "title_jp": "トランポリン・マリオ",
+  "author": "Shintaro Tanimoto (谷本 伸太郎)",
+  "year": 1985,
+  "source": {
+    "publication": "Micom BASIC Magazine (マイコンBASICマガジン) September 1985",
+    "printed_pages": "61-62",
+    "note": "Sharp C1 / Nintendo Family Computer (Family BASIC V3, 1 KB BG screen + 53-line BASIC listing). Original BG reconstruction and archive preservation by ximwix (Gaming Alexandria)."
+  },
+  "verification": {
+    "status": "verified",
+    "summary": "53/53 lines verified by blind dual-pass scan transcription + crop audit; 52/53 lines match ximwix's Gaming Alexandria STTONES .nes byte-for-byte, with line 430 matching the printed scan (removing an extraneous trailing ELSE token present in the archive ROM). Both variants play-tested in headless CSCP familybasic.",
+    "play_tested": true
+  },
+  "controls": "Controller 1: SELECT on title screen cycles speed level (1=fast, 2=medium, 3=slow). START begins. LEFT/RIGHT while bouncing upward shifts Mario horizontally. Bounce on trampolines (+10 pts), reach the ceiling (+100 pts), dodge fireballs and walls, and grab the S flag for an extra life.",
+  "variants": {
+    "original": {
+      "file": "Trampoline Mario.nes",
+      "sha256": "fc5d422d9b9236f7e440d2dd06adc8b6bc8b05dd034c16859a6cb115f600f0c5",
+      "size": 40976,
+      "description": "Faithful reconstruction of the 53-line printed listing + 1 KB BG screen packaged as a self-booting NROM-256 .nes ROM (no keyboard required)."
+    },
+    "mister": {
+      "file": "Trampoline Mario.nes",
+      "sha256": "53b957a52404b743397d0a0a56311654b8808e2371ba9f9863a00eb7c617cdc9",
+      "size": 40976,
+      "description": "MiSTer Edition: two-page English intro and instructions (skipped on replay), English ** PRESS START BUTTON ** title prompt, and clean sprite/variable-reset replay back to the title screen."
+    }
+  }
+}

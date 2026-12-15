@@ -25,6 +25,11 @@
       "name": "Fujitsu FM-7",
       "mister_folder": "FM-7",
       "extensions": [".t77", ".d77", ".d88"]
+    },
+    "fbasic": {
+      "name": "Nintendo Family BASIC",
+      "mister_folder": "NES",
+      "extensions": [".nes"]
     }
   }
 }

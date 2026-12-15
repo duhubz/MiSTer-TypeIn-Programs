@@ -4,8 +4,8 @@ Playable, verified reconstructions of Japanese magazine type-in games for MiSTer
 FPGA computer cores — with **untouched originals** and **MiSTer Editions** that
 add English intros, credits, and quality-of-life fixes.
 
-The collection currently targets the NEC PC-6001, NEC PC-8001, and Fujitsu FM-7
-cores. More systems can be added by extending `systems.json`.
+The collection currently targets the NEC PC-6001, NEC PC-8001, Fujitsu FM-7, and
+Nintendo Family BASIC (NES) cores. More systems can be added by extending `systems.json`.
 
 ## Install on MiSTer
 
@@ -25,6 +25,8 @@ Then run **Update All** (or the MiSTer Downloader). Files are installed as:
 /media/fat/games/PC8001/_Type-Ins/MiSTer Edition/
 /media/fat/games/FM-7/_Type-Ins/Original/
 /media/fat/games/FM-7/_Type-Ins/MiSTer Edition/
+/media/fat/games/NES/_Type-Ins/Original/
+/media/fat/games/NES/_Type-Ins/MiSTer Edition/
 ```
 
 The `_Type-Ins` folder sorts near the top of each core's tape picker. Files are
@@ -70,6 +72,7 @@ folder, and it does not install anything unless you add the `db_url` above.
 | FM-7 | [Front](games/fm7/front/) | 久保田直行 | ✅ | ✅ |
 | FM-7 | [Popping Crusher](games/fm7/popping-crusher/) | 中越 靖行 | ✅ | ✅ |
 | FM-7 | [Planet Miners](games/fm7/planet-miners/) | Kiya Overseas / Avalon Hill | ✅ (+ Bugfixed) | ✅ |
+| Family BASIC | [Trampoline Mario](games/fbasic/trampoline-mario/) | 谷本 伸太郎 | ✅ | ✅ |
 
 Each game folder has a `README.md` with controls, loading notes, and exactly
 what the MiSTer Edition changes. The plain-text listing used to build each
@@ -110,6 +113,10 @@ every difference is recorded in the game's `game.json` and `README.md`.
   pad 1 to the FM-7 keypad (`1`–`9`), **B** → `SPACE`, **R** → `Y`, and **L**
   → `N`. On a MiSTer Edition, press SPACE (or **B** with Joypad keys On) to
   pass the English intro pages.
+- **Family BASIC (NES):** launch the `.nes` directly in the stock MiSTer
+  **NES** core. Each build is a self-booting NROM-256 wrapper with no keyboard
+  or tape loading required; use a gamepad on Port 1 (on the MiSTer Edition,
+  press START to pass the two English intro pages).
 
 ## Verification
 
