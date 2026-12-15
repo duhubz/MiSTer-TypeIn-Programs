@@ -1,0 +1,40 @@
+{
+  "id": "fighter-fly-land",
+  "system": "fbasic",
+  "title": "Fighter Fly Land",
+  "title_jp": "FIGHTER FLY LAND",
+  "author": "Toshiaki Muramoto",
+  "year": 1985,
+  "source": {
+    "publication": "Micom BASIC",
+    "issue": "September 1985",
+    "preserver": "ximwix",
+    "url": "https://www.gamingalexandria.com/wp/2024/10/fighter-fly-land-toshiaki-muramoto/"
+  },
+  "verification": {
+    "status": "dual-pass-verified",
+    "passes": 2,
+    "audit_clean": true,
+    "cscp_tested": true,
+    "notes": "Dual-pass scan reconstruction audited against Micom BASIC September 1985 listing and ximwix archive BG; both Original and MiSTer Edition verified in CSCP."
+  },
+  "controls": {
+    "dpad": "Move Pen Pen",
+    "a": "Shoot stun spark",
+    "start": "Replay after Game Over (MiSTer Edition)"
+  },
+  "variants": {
+    "original": {
+      "file": "Fighter Fly Land.nes",
+      "sha256": "7e8b3cb44442478e134a9cf366c1287b5af035720093996a2ceceae8bffa7c3e",
+      "size": 40976,
+      "description": "Faithful reconstruction of Toshiaki Muramoto's Micom BASIC listing in self-booting NROM-256 Family BASIC V3 format with BG screen."
+    },
+    "mister": {
+      "file": "Fighter Fly Land.nes",
+      "sha256": "10c6116b9507e6d235e4b3d9fd43eb94c0c20598654fd6e87687914851da25dc",
+      "size": 40976,
+      "description": "Adds a 2-page English intro screen and clean Start-button replay after Game Over without re-showing the intro."
+    }
+  }
+}

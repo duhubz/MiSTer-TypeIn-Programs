@@ -87,6 +87,11 @@ folder, and it does not install anything unless you add the `db_url` above.
 | Family BASIC | [Docking](games/fbasic/docking/) | Goro Takahashi | ✅ | ✅ |
 | Family BASIC | [Famicom Daisakusen Family Basic Hop Game](games/fbasic/famicom-hop-game/) | Shogakukan | ✅ | ✅ |
 | Family BASIC | [War Game](games/fbasic/war-game/) | Junichi Kato | ✅ | ✅ |
+| Family BASIC | [Crab's Love Story](games/fbasic/crabs-love-story/) | Kazuma Furukawa | ✅ | ✅ |
+| Family BASIC | [Fighter Fly Land](games/fbasic/fighter-fly-land/) | Toshiaki Muramoto | ✅ | ✅ |
+| Family BASIC | [Heading Volley](games/fbasic/heading-volley/) | Motohiko Miyazaki | ✅ | ✅ |
+| Family BASIC | [Jumpman](games/fbasic/jumpman/) | Noboru Izakaya | ✅ | ✅ |
+| Family BASIC | [Lady's Aerial Swimming](games/fbasic/ladys-aerial-swimming/) | Takayuki Marunaka | ✅ (+ Bugfixed) | ✅ |
 
 Each game folder has a `README.md` with controls, loading notes, and exactly
 what the MiSTer Edition changes. The plain-text listing used to build each

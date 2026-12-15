@@ -1,0 +1,45 @@
+{
+  "id": "ladys-aerial-swimming",
+  "system": "fbasic",
+  "title": "Lady's Aerial Swimming",
+  "title_jp": "レディの空中遊泳",
+  "author": "Takayuki Marunaka",
+  "year": 1985,
+  "source": {
+    "publication": "Micom BASIC",
+    "issue": "November 1985",
+    "preserver": "ximwix",
+    "url": "https://www.gamingalexandria.com/wp/2024/10/ladys-aerial-swimming-takayuki-marunaka/"
+  },
+  "verification": {
+    "status": "dual-pass-verified",
+    "passes": 2,
+    "audit_clean": true,
+    "cscp_tested": true,
+    "notes": "Dual-pass scan reconstruction audited against Micom BASIC November 1985 listing and ximwix archive BG. Original faithfully reproduces the printed line 32 PLAY=\"...=\" syntax error; Bugfixed closes line 32 quotes and removes keyboard INPUT\"NEME\" at line 210. Bugfixed and MiSTer Edition verified clean in CSCP."
+  },
+  "controls": {
+    "dpad": "Move paddle Left / Right",
+    "start": "Replay after Game Over"
+  },
+  "variants": {
+    "original": {
+      "file": "Ladys Aerial Swimming.nes",
+      "sha256": "1fd947b747f1ff0847ebf929a2a3b69b5ec5ad1f01162973a055e2931bec4b65",
+      "size": 40976,
+      "description": "Faithful reconstruction of Takayuki Marunaka's Micom BASIC listing as printed (with line 32 unclosed-quote '=' misprint and line 210 INPUT)."
+    },
+    "mister": {
+      "file": "Ladys Aerial Swimming.nes",
+      "sha256": "c05e2a292c969019daf554a3f63033b346491a07d0748374bb2ae7896297f551",
+      "size": 40976,
+      "description": "Based on the Bugfixed listing with a 2-page English intro screen and clean Start replay preserving high scores without re-showing the intro."
+    },
+    "bugfixed": {
+      "file": "Ladys Aerial Swimming (Bugfixed).nes",
+      "sha256": "17ce00466d88f1fe4c1c5240d6e70354b40f186e25d74d80ab9bf87ef9e29041",
+      "size": 40976,
+      "description": "Closes line 32 MML quote typo and removes line 210 keyboard INPUT\"NEME\";A$ so gameplay and high-score replay work with a gamepad alone."
+    }
+  }
+}

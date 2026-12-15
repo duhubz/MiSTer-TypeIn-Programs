@@ -1,0 +1,41 @@
+{
+  "id": "crabs-love-story",
+  "system": "fbasic",
+  "title": "Crab's Love Story",
+  "title_jp": "CRAB'S LOVE STORY",
+  "author": "Kazuma Furukawa",
+  "year": 1986,
+  "source": {
+    "publication": "Micom BASIC",
+    "issue": "April 1986",
+    "preserver": "ximwix",
+    "url": "https://www.gamingalexandria.com/wp/2026/09/crabs-love-story/"
+  },
+  "verification": {
+    "status": "dual-pass-verified",
+    "passes": 2,
+    "audit_clean": true,
+    "cscp_tested": true,
+    "notes": "Dual-pass scan reconstruction audited against Micom BASIC April 1986 listing and ximwix archive; both Original and MiSTer Edition verified in CSCP."
+  },
+  "controls": {
+    "dpad": "Move crab left / right",
+    "a": "Jump over floor gaps",
+    "b": "Fill gaps in current floor (2 helps)",
+    "start": "Replay after Game Over / clear"
+  },
+  "variants": {
+    "original": {
+      "file": "Crabs Love Story.nes",
+      "sha256": "c6d4dafeeddddd1c7fe9e1fb1ba755026a65f8e5e91cd53fd5ea31f678ae6c49",
+      "size": 40976,
+      "description": "Faithful reconstruction of Kazuma Furukawa's Micom BASIC listing in self-booting NROM-256 Family BASIC V3 format."
+    },
+    "mister": {
+      "file": "Crabs Love Story.nes",
+      "sha256": "97652f6397d33113b0294a61d23b2e948c18421fdd7fce552cb88cf693058241",
+      "size": 40976,
+      "description": "Adds a 2-page English intro screen and clean replay via Start without re-showing the intro."
+    }
+  }
+}

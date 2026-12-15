@@ -1,0 +1,40 @@
+{
+  "id": "jumpman",
+  "system": "fbasic",
+  "title": "Jumpman",
+  "title_jp": "JUMPMAN",
+  "author": "Noboru Izakaya",
+  "year": 1985,
+  "source": {
+    "publication": "Micom BASIC",
+    "issue": "June 1985",
+    "preserver": "ximwix",
+    "url": "https://www.gamingalexandria.com/wp/2024/03/jumpman-noboru-izakaya/"
+  },
+  "verification": {
+    "status": "dual-pass-verified",
+    "passes": 2,
+    "audit_clean": true,
+    "cscp_tested": true,
+    "notes": "Dual-pass scan reconstruction audited against Micom BASIC June 1985 listing and ximwix archive; both Original and MiSTer Edition verified in CSCP."
+  },
+  "controls": {
+    "dpad": "Move Left / Right",
+    "a": "Jump into flies",
+    "start": "Replay after Game Over"
+  },
+  "variants": {
+    "original": {
+      "file": "Jumpman.nes",
+      "sha256": "4178a647b3c7d9ae20f1458cbea9f1fcc4a0450ba1b5584efc981055f0e1e16e",
+      "size": 40976,
+      "description": "Faithful reconstruction of Noboru Izakaya's Micom BASIC listing in self-booting NROM-256 Family BASIC V3 format."
+    },
+    "mister": {
+      "file": "Jumpman.nes",
+      "sha256": "1fcff68aa77da5b26ad26209c6f81fab9cc678a046c996f4cb8b46361be3cd33",
+      "size": 40976,
+      "description": "Adds a 2-page English intro screen and replays cleanly on Start without re-showing the intro."
+    }
+  }
+}

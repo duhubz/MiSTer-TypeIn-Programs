@@ -1,0 +1,41 @@
+{
+  "id": "heading-volley",
+  "system": "fbasic",
+  "title": "Heading Volley",
+  "title_jp": "ヘディング・バレー",
+  "author": "Motohiko Miyazaki",
+  "year": 1985,
+  "source": {
+    "publication": "Micom BASIC",
+    "issue": "August 1985",
+    "preserver": "ximwix",
+    "url": "https://www.gamingalexandria.com/wp/2024/03/heading-volley-motohiko-miyazaki/"
+  },
+  "verification": {
+    "status": "dual-pass-verified",
+    "passes": 2,
+    "audit_clean": true,
+    "cscp_tested": true,
+    "notes": "Dual-pass scan reconstruction audited against Micom BASIC August 1985 listing and ximwix archive BG; both Original and MiSTer Edition verified in CSCP."
+  },
+  "controls": {
+    "dpad": "1P / 2P Left / Right move",
+    "a": "High-arc jump header",
+    "b": "Fast low-arc jump header",
+    "start": "Replay after match end"
+  },
+  "variants": {
+    "original": {
+      "file": "Heading Volley.nes",
+      "sha256": "74ae4e602c7d74e971c86f9d8e3839634e4c7339036debc18edf169c8dc71008",
+      "size": 40976,
+      "description": "Faithful reconstruction of Motohiko Miyazaki's Micom BASIC listing in self-booting NROM-256 Family BASIC V3 format with BG screen."
+    },
+    "mister": {
+      "file": "Heading Volley.nes",
+      "sha256": "29a2fc3de1db9472201d108187c0f2704a60c363ba0a64ed929c0eb0423fb955",
+      "size": 40976,
+      "description": "Adds a 2-page English intro screen, English winner/deuce prompts, and clean Start-button replay without re-showing the intro."
+    }
+  }
+}
