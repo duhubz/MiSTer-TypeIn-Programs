@@ -1,0 +1,42 @@
+{
+  "id": "window-wiping-panic",
+  "system": "fbasic",
+  "title": "Window Wiping Panic!",
+  "title_jp": "窓ふきパニック!",
+  "author": "Hidemi.U",
+  "year": 1986,
+  "source": {
+    "publication": "Micom BASIC",
+    "issue": "August 1986",
+    "preserver": "Devan Wolf",
+    "url": "https://www.gamingalexandria.com/wp/2024/10/window-wiping-panic-hidemi-u/"
+  },
+  "verification": {
+    "status": "dual-pass-verified",
+    "passes": 2,
+    "audit_clean": true,
+    "cscp_tested": true,
+    "notes": "Dual-pass scan reconstruction audited against Micom BASIC August 1986 listing and Devan Wolf archive BG/NES ROM. Both Original and MiSTer Edition verified clean in CSCP."
+  },
+  "controls": {
+    "dpad": "Move gondola in 4 directions (or select letters in high-score entry)",
+    "a": "Hold to wipe dirty windows (or confirm letter in high-score entry)",
+    "b": "Backspace during high-score entry",
+    "select": "Skip round start jingle",
+    "start": "Start round / Pause"
+  },
+  "variants": {
+    "original": {
+      "file": "Window Wiping Panic.nes",
+      "sha256": "0f16317430c5b27412bc98f9608024f25491932e19135cc14e8ccc92d1772535",
+      "size": 40976,
+      "description": "Faithful reconstruction of Hidemi.U's Micom BASIC August 1986 action listing with extracted building BG."
+    },
+    "mister": {
+      "file": "Window Wiping Panic.nes",
+      "sha256": "17e6b97726c5acae5bb5dcda112d5f062c86c94f7af113e68d7ac01b1ad1c07a",
+      "size": 40976,
+      "description": "Adds a 2-page English intro and translates remaining in-game status labels cleanly within Family BASIC V3 memory limits."
+    }
+  }
+}

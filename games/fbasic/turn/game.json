@@ -1,0 +1,41 @@
+{
+  "id": "turn",
+  "system": "fbasic",
+  "title": "Turn",
+  "title_jp": "TURN",
+  "author": "Studio-Crawl",
+  "year": 1996,
+  "source": {
+    "publication": "Micom BASIC",
+    "issue": "January 1996",
+    "preserver": "ozidual",
+    "url": "https://www.gamingalexandria.com/wp/2024/11/turn-studio-crawl/"
+  },
+  "verification": {
+    "status": "dual-pass-verified",
+    "passes": 2,
+    "audit_clean": true,
+    "cscp_tested": true,
+    "notes": "Dual-pass scan reconstruction audited against Micom BASIC January 1996 listing and ozidual archive NES ROM. Both Original and MiSTer Edition verified clean in CSCP."
+  },
+  "controls": {
+    "dpad": "Move board cursor",
+    "select": "Toggle VS CPU / VS HUMAN on title screen",
+    "a": "Place disc (also B or Start)",
+    "start": "Begin game / Place disc"
+  },
+  "variants": {
+    "original": {
+      "file": "Turn.nes",
+      "sha256": "2acad7667075694f061e9b1e97e7e82cc4b6358e54c0ea0064e7c11ceb8ba34f",
+      "size": 40976,
+      "description": "Faithful reconstruction of Studio-Crawl's Micom BASIC January 1996 Reversi listing."
+    },
+    "mister": {
+      "file": "Turn.nes",
+      "sha256": "b4031d61128c6d10ca9f4247ed95a7e7338902a733c41fd7e5099718444b444a",
+      "size": 40976,
+      "description": "Adds a 2-page English title/instructions screen documenting mode selection and controls (skipped on replay)."
+    }
+  }
+}

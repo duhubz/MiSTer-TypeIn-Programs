@@ -1,0 +1,42 @@
+{
+  "id": "high-speed",
+  "system": "fbasic",
+  "title": "High Speed",
+  "title_jp": "HIGH SPEED",
+  "author": "Hisanori Takeuchi",
+  "year": 1987,
+  "source": {
+    "publication": "Micom BASIC",
+    "issue": "February 1987",
+    "preserver": "Devan Wolf",
+    "url": "https://www.gamingalexandria.com/wp/2024/10/high-speed-hisanori-takeuchi/"
+  },
+  "verification": {
+    "status": "dual-pass-verified",
+    "passes": 2,
+    "audit_clean": true,
+    "cscp_tested": true,
+    "notes": "Dual-pass scan reconstruction audited against Micom BASIC February 1987 listing and Devan Wolf archive BG/NES ROM. Both Original and MiSTer Edition verified clean in CSCP."
+  },
+  "controls": {
+    "dpad": "Steer Left/Right",
+    "a": "Accelerate",
+    "b": "Brake",
+    "select": "Hold on title screen for Beginner mode (no rival car collisions)",
+    "start": "Start game"
+  },
+  "variants": {
+    "original": {
+      "file": "High Speed.nes",
+      "sha256": "2f278f82db2d22da537e458c8f3fa7e5ed4eab91b6d347aee0ca0798ef6b77cc",
+      "size": 40976,
+      "description": "Faithful reconstruction of Hisanori Takeuchi's Micom BASIC February 1987 F1 racing listing with extracted road/dashboard BG."
+    },
+    "mister": {
+      "file": "High Speed.nes",
+      "sha256": "0f16fff1e7a42a9e17d412bcf1a3f1dd6844247ab866138dcc93d9fb2cf8965c",
+      "size": 40976,
+      "description": "Adds a 2-page English intro and concise stage/fuel status banners while staying within Family BASIC V3 SRAM/RAM limits."
+    }
+  }
+}

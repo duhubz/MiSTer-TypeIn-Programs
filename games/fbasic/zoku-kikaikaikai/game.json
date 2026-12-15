@@ -1,0 +1,41 @@
+{
+  "id": "zoku-kikaikaikai",
+  "system": "fbasic",
+  "title": "Zoku Kikaikaikai",
+  "title_jp": "続・奇々怪界",
+  "author": "Takashi Endo",
+  "year": 1987,
+  "source": {
+    "publication": "Micom BASIC",
+    "issue": "October 1987",
+    "preserver": "ximwix",
+    "url": "https://www.gamingalexandria.com/wp/2023/12/zoku-kikaikaikai-takashi-endo/"
+  },
+  "verification": {
+    "status": "dual-pass-verified",
+    "passes": 2,
+    "audit_clean": true,
+    "cscp_tested": true,
+    "notes": "Dual-pass scan reconstruction audited against Micom BASIC October 1987 listing and ximwix archive BG/NES ROM. Both Original and MiSTer Edition verified clean in CSCP."
+  },
+  "controls": {
+    "dpad": "Move Left/Right",
+    "a": "Jump",
+    "b": "Throw talisman (Ofuda)",
+    "start": "Start game"
+  },
+  "variants": {
+    "original": {
+      "file": "Zoku Kikaikaikai.nes",
+      "sha256": "c6368d021b81a886936007a211cab4517e30575f9a75a494085eabc4614c8592",
+      "size": 40976,
+      "description": "Faithful reconstruction of Takashi Endo's Micom BASIC October 1987 action listing with extracted shrine BG."
+    },
+    "mister": {
+      "file": "Zoku Kikaikaikai.nes",
+      "sha256": "dfd4ecc82b6bca46aa643edd5bdee2a5d1915c5883742df25033462ce84c37cd",
+      "size": 40976,
+      "description": "Adds a 2-page English intro/how-to screen and translates Japanese title/stage messages without overflowing screen margins."
+    }
+  }
+}

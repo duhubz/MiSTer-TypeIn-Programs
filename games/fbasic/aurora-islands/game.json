@@ -1,0 +1,41 @@
+{
+  "id": "aurora-islands",
+  "system": "fbasic",
+  "title": "Aurora Islands",
+  "title_jp": "AURORA ISLANDS",
+  "author": "Takashi Endo",
+  "year": 1988,
+  "source": {
+    "publication": "Micom BASIC",
+    "issue": "October 1988",
+    "preserver": "Devan Wolf",
+    "url": "https://www.gamingalexandria.com/wp/2024/10/aurora-islands-takashi-endo/"
+  },
+  "verification": {
+    "status": "dual-pass-verified",
+    "passes": 2,
+    "audit_clean": true,
+    "cscp_tested": true,
+    "notes": "Dual-pass scan reconstruction audited against Micom BASIC October 1988 listing and Devan Wolf archive NES ROM. Both Original (preserving printed PUAH typo) and MiSTer Edition verified clean in CSCP."
+  },
+  "controls": {
+    "dpad": "Move Left/Right",
+    "a": "Jump",
+    "b": "Fire Aurora (can also be ridden as a platform)",
+    "start": "Start game"
+  },
+  "variants": {
+    "original": {
+      "file": "Aurora Islands.nes",
+      "sha256": "df115c69275bf4e4e9656431d3365ebb17b16af8016890a66a2bd36c50255cb1",
+      "size": 40976,
+      "description": "Faithful reconstruction of Takashi Endo's Micom BASIC October 1988 vertical platformer listing."
+    },
+    "mister": {
+      "file": "Aurora Islands.nes",
+      "sha256": "48c34aa7b57cdefef825ad451757922aac20d5f4ac6019e2203be4a133120f6d",
+      "size": 40976,
+      "description": "Adds a 2-page English intro/how-to screen, trims redundant display strings to preserve runtime RAM headroom, and fixes the printed PUAH title typo."
+    }
+  }
+}

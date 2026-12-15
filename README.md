@@ -102,6 +102,11 @@ folder, and it does not install anything unless you add the `db_url` above.
 | Family BASIC | [Space Rocky II](games/fbasic/space-rocky-ii/) | Muramoto Toshiaki | ✅ (+ Bugfixed) | ✅ |
 | Family BASIC | [Space War](games/fbasic/space-war/) | Dr. D | ✅ | ✅ |
 | Family BASIC | [Star Dust II](games/fbasic/star-dust-ii/) | Hisanori Takeuchi | ✅ | ✅ |
+| Family BASIC | [Aurora Islands](games/fbasic/aurora-islands/) | Takashi Endo | ✅ | ✅ |
+| Family BASIC | [High Speed](games/fbasic/high-speed/) | Hisanori Takeuchi | ✅ | ✅ |
+| Family BASIC | [Turn](games/fbasic/turn/) | Studio-Crawl | ✅ | ✅ |
+| Family BASIC | [Window Wiping Panic!](games/fbasic/window-wiping-panic/) | Hidemi.U | ✅ | ✅ |
+| Family BASIC | [Zoku Kikaikaikai](games/fbasic/zoku-kikaikaikai/) | Takashi Endo | ✅ | ✅ |
 
 Each game folder has a `README.md` with controls, loading notes, and exactly
 what the MiSTer Edition changes. The plain-text listing used to build each
