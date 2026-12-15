@@ -136,6 +136,10 @@ folder, and it does not install anything unless you add the `db_url` above.
 | Family BASIC | [Kudzu Sankai 2](games/fbasic/kudzu-sankai-2/) | Mitochi | ✅ | ✅ |
 | Family BASIC | [Othello Panel](games/fbasic/othello-panel/) | Mabby | ✅ | ✅ |
 | Family BASIC | [Well of Alka](games/fbasic/well-of-alka/) | Takanori Ishii | ✅ | ✅ |
+| Family BASIC | [Act Hands](games/fbasic/act-hands/) | Rapas | ✅ | ✅ |
+| Family BASIC | [Ball Game](games/fbasic/ball-game/) | Namukotto | ✅ | ✅ |
+| Family BASIC | [King of Hayaoshi](games/fbasic/king-of-hayaoshi/) | Shinichi Fujimoto | ✅ | ✅ |
+| Family BASIC | [Mario's Transformation Panic](games/fbasic/marios-transformation-panic/) | Programmer Takeshi | ✅ | ✅ |
 
 Each game folder has a `README.md` with controls, loading notes, and exactly
 what the MiSTer Edition changes. The plain-text listing used to build each

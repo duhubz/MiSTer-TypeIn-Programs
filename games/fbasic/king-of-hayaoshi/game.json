@@ -1,0 +1,40 @@
+{
+  "id": "king-of-hayaoshi",
+  "system": "fbasic",
+  "title": "King of Hayaoshi",
+  "title_jp": "KING OF 早押し",
+  "author": "Shinichi Fujimoto",
+  "year": 1993,
+  "source": {
+    "publication": "Micom BASIC",
+    "issue": "January 1993",
+    "preserver": "ozidual",
+    "url": "https://www.gamingalexandria.com/wp/2024/11/king-of-hayaoshi-shinichi-fujimoto/"
+  },
+  "verification": {
+    "status": "dual-pass-verified",
+    "passes": 2,
+    "audit_clean": true,
+    "cscp_tested": true,
+    "notes": "Dual-pass scan transcription verified against archive ROM (catching archive typist error E->F on line 370); 1 KB BG scoreboard reconstructed from Micom BASIC Fig. 1; Original and MiSTer Edition verified in CSCP."
+  },
+  "controls": {
+    "dpad": "Title: Left/Right select level 1-3; Guess: Up/Down pick character (P1 & P2)",
+    "a": "Advance intro / Buzz in & confirm answer (P1 & P2)",
+    "start": "Advance intro / Start game"
+  },
+  "variants": {
+    "original": {
+      "file": "King of Hayaoshi.nes",
+      "sha256": "051de14a3d24ae89b7a6c47bcb855aa1a71f15669f54650f36a202bc33eb00ce",
+      "size": 40976,
+      "description": "Scan-faithful Family BASIC V3 listing (restoring line 370 F=PEEK(&H73)) paired with the 1 KB BG scoreboard rebuilt from the magazine diagram."
+    },
+    "mister": {
+      "file": "King of Hayaoshi.nes",
+      "sha256": "a244debe41b2158f449c0b230f7c7e2b9d35527b721b9fab435e831de362811c",
+      "size": 40976,
+      "description": "Adds a 2-page English intro, translates match-point and block prompts, and returns cleanly to the title screen without re-showing the intro."
+    }
+  }
+}

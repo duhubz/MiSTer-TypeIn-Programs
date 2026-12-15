@@ -1,0 +1,41 @@
+{
+  "id": "act-hands",
+  "system": "fbasic",
+  "title": "Act Hands",
+  "title_jp": "ACT HANDS",
+  "author": "Rapas",
+  "year": 1991,
+  "source": {
+    "publication": "Micom BASIC",
+    "issue": "January 1991",
+    "preserver": "ozidual",
+    "url": "https://www.gamingalexandria.com/wp/2024/11/act-hands-rapas/"
+  },
+  "verification": {
+    "status": "dual-pass-verified",
+    "passes": 2,
+    "audit_clean": true,
+    "cscp_tested": true,
+    "notes": "Dual-pass scan transcription verified against archive ROM; Original and MiSTer Edition with 1 KB BG verified in CSCP."
+  },
+  "controls": {
+    "dpad": "P1/P2 move & drop pieces; RPS Duel: Down=Rock, Right=Scissors, Up=Paper",
+    "select": "Toggle 1P / 2P / Color on title",
+    "b": "Cycle option cursor/values",
+    "start": "Advance intro / Start game"
+  },
+  "variants": {
+    "original": {
+      "file": "Act Hands.nes",
+      "sha256": "0d54665b313ad19e1ca1aadb7b5df6a73d270fcfb6012d219ad44e434b60157e",
+      "size": 40976,
+      "description": "Scan-faithful Family BASIC V3 listing with extracted 1 KB playfield BG."
+    },
+    "mister": {
+      "file": "Act Hands.nes",
+      "sha256": "0118c98fdb4efa0c6e717683b541ebac7aaf369a5da796a14e432cabc32a57b7",
+      "size": 40976,
+      "description": "Adds a 2-page English intro, English RPS duel prompt, and clean sprite/array rematch reset."
+    }
+  }
+}

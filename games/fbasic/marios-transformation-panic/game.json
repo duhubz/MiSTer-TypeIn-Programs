@@ -1,0 +1,41 @@
+{
+  "id": "marios-transformation-panic",
+  "system": "fbasic",
+  "title": "Mario's Transformation Panic",
+  "title_jp": "マリオの変身パニック",
+  "author": "Programmer Takeshi",
+  "year": 1986,
+  "source": {
+    "publication": "Family Computer Magazine",
+    "issue": "March 1986",
+    "preserver": "ozidual",
+    "url": "https://www.gamingalexandria.com/wp/2024/11/marios-transformation-panic-programmer-takeshi/"
+  },
+  "verification": {
+    "status": "dual-pass-verified",
+    "passes": 2,
+    "audit_clean": true,
+    "cscp_tested": true,
+    "notes": "Dual-pass scan transcription matched archive .st0 savestate; Original and MiSTer Edition verified in CSCP."
+  },
+  "controls": {
+    "dpad": "Move sprite (wraps around screen edges)",
+    "a": "Cycle forward through 9 character forms",
+    "b": "Cycle backward through 9 character forms",
+    "start": "Advance intro / Retry after Game Over"
+  },
+  "variants": {
+    "original": {
+      "file": "Marios Transformation Panic.nes",
+      "sha256": "5297ec0dab4ca742a3faebc2ba8f2ece3600934ebac55c9437aa53652a82c216",
+      "size": 40976,
+      "description": "Scan-faithful Family BASIC V3 listing matching the archive savestate."
+    },
+    "mister": {
+      "file": "Marios Transformation Panic.nes",
+      "sha256": "7c0d44c29d0e0f3df9f5dd7850d0577d052e986f50c6cbdaf1825dc68744a61f",
+      "size": 40976,
+      "description": "Adds a 2-page English intro, translated title and retry prompt, and clean CLEAR/GOTO 8 rematch reset."
+    }
+  }
+}

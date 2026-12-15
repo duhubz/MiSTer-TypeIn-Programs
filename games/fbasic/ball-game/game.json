@@ -1,0 +1,42 @@
+{
+  "id": "ball-game",
+  "system": "fbasic",
+  "title": "Ball Game",
+  "title_jp": "ボールゲーム",
+  "author": "Namukotto",
+  "year": 1986,
+  "source": {
+    "publication": "Family Computer Magazine",
+    "issue": "February 1986",
+    "preserver": "ozidual",
+    "url": "https://www.gamingalexandria.com/wp/2024/11/ball-game-namukotto/"
+  },
+  "verification": {
+    "status": "dual-pass-verified",
+    "passes": 2,
+    "audit_clean": true,
+    "cscp_tested": true,
+    "notes": "Dual-pass scan transcription verified against archive .st0 savestate (fixing savestate typo LOCATE25,15 back to scan LOCATE25,12); Original and MiSTer Edition verified in CSCP."
+  },
+  "controls": {
+    "dpad": "Move ball left / right",
+    "a": "Float upward",
+    "b": "Drop quickly",
+    "a+b": "Break block ahead (costs 10 TIME; grants special bonus)",
+    "start": "Advance intro / Start game (locks palette color) / Pause"
+  },
+  "variants": {
+    "original": {
+      "file": "Ball Game.nes",
+      "sha256": "849bb7073a2e684204bd776ca6c75d1878c367b41cfc6837be27edee2a11ca21",
+      "size": 40976,
+      "description": "Scan-faithful Family BASIC V3 listing with corrected exit row LOCATE25,12 vs archive savestate typo."
+    },
+    "mister": {
+      "file": "Ball Game.nes",
+      "sha256": "d1dd055a4154bc20885d1d75d32bb8444328fe44e2dd9ea4dfdb6113638f4363",
+      "size": 40976,
+      "description": "Adds a 2-page English intro, PRESS START prompt, aligned English HUD, and clean CLEAR/GOTO restart skipping the intro."
+    }
+  }
+}
