@@ -1,0 +1,46 @@
+{
+  "id": "space-rocky-ii",
+  "system": "fbasic",
+  "title": "Space Rocky II",
+  "title_jp": "SPACE ROCKY II",
+  "author": "Muramoto Toshiaki",
+  "year": 1986,
+  "source": {
+    "publication": "Micom BASIC",
+    "issue": "March 1986",
+    "preserver": "ximwix",
+    "url": "https://www.gamingalexandria.com/wp/2026/01/space-rocky-ii/"
+  },
+  "verification": {
+    "status": "dual-pass-verified",
+    "passes": 2,
+    "audit_clean": true,
+    "cscp_tested": true,
+    "notes": "Dual-pass scan reconstruction audited against Micom BASIC March 1986 listing and ximwix archive BG. Original preserves the printed F=F-0 misprint on line 143; Bugfixed and MiSTer Edition restore F=F-O so sparks rise normally. All three ROMs verified clean in CSCP."
+  },
+  "controls": {
+    "dpad": "Left / Right steer ship; Up / Down steer scout",
+    "b": "Launch scout",
+    "start": "Begin game"
+  },
+  "variants": {
+    "original": {
+      "file": "Space Rocky II.nes",
+      "sha256": "fb2f60bbe76e92ad46e049cb001b3bfb6304ee20cd0a557eee38302b9c9763b5",
+      "size": 40976,
+      "description": "Faithful reconstruction of Muramoto Toshiaki's Micom BASIC March 1986 listing as printed (with line 143 F=F-0 misprint)."
+    },
+    "mister": {
+      "file": "Space Rocky II.nes",
+      "sha256": "5f6a38036d5ef3bd4ec7305af5197b2c103949be5b57f374e395488469e8c886",
+      "size": 40976,
+      "description": "Based on Bugfixed with a 2-page English title/instructions screen (skipped on replay)."
+    },
+    "bugfixed": {
+      "file": "Space Rocky II (Bugfixed).nes",
+      "sha256": "e20139fff90755a8d392432ee482c85b6044ef972a17db843a29206204b1cca5",
+      "size": 40976,
+      "description": "Fixes printed line 143 typo F=F-0 to F=F-O so rising sparks move toward the player."
+    }
+  }
+}

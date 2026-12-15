@@ -1,0 +1,41 @@
+{
+  "id": "star-dust-ii",
+  "system": "fbasic",
+  "title": "Star Dust II",
+  "title_jp": "STAR DUST II",
+  "author": "Hisanori Takeuchi",
+  "year": 1986,
+  "source": {
+    "publication": "Micom BASIC",
+    "issue": "February 1986",
+    "preserver": "ximwix",
+    "url": "https://www.gamingalexandria.com/wp/2025/11/star-dust-ii/"
+  },
+  "verification": {
+    "status": "dual-pass-verified",
+    "passes": 2,
+    "audit_clean": true,
+    "cscp_tested": true,
+    "notes": "Dual-pass scan reconstruction audited against Micom BASIC February 1986 listing and ximwix archive BG. High-score name entry natively uses gamepad (D-Pad/A/Select). Both Original and MiSTer Edition verified clean in CSCP."
+  },
+  "controls": {
+    "dpad": "Up/Down speed, Left/Right steer (also cycles high-score letters)",
+    "a": "Fire bending shot (or confirm high-score letter)",
+    "b": "Fire straight shot (or backspace high-score entry: Select)",
+    "start": "Start game"
+  },
+  "variants": {
+    "original": {
+      "file": "Star Dust II.nes",
+      "sha256": "289e02c1e240d05e62242c1f16af86d82bde4d97d229d84f8f48853d24f4dab2",
+      "size": 40976,
+      "description": "Faithful reconstruction of Hisanori Takeuchi's Micom BASIC February 1986 listing with extracted starfield/boss BG."
+    },
+    "mister": {
+      "file": "Star Dust II.nes",
+      "sha256": "28505aa3bcc0cf603bb03d9a6ad6f05a42ba08b2fb4dd2ec2562499a37efbec7",
+      "size": 40976,
+      "description": "Includes 2-page English title/instructions screen documenting controls and gamepad high-score entry (skipped on replay)."
+    }
+  }
+}

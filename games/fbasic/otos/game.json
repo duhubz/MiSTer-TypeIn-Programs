@@ -1,0 +1,40 @@
+{
+  "id": "otos",
+  "system": "fbasic",
+  "title": "Otos",
+  "title_jp": "OTOS",
+  "author": "Kato Junichi",
+  "year": 1986,
+  "source": {
+    "publication": "Micom BASIC",
+    "issue": "March 1986",
+    "preserver": "ximwix",
+    "url": "https://www.gamingalexandria.com/wp/2026/01/otos/"
+  },
+  "verification": {
+    "status": "dual-pass-verified",
+    "passes": 2,
+    "audit_clean": true,
+    "cscp_tested": true,
+    "notes": "Dual-pass scan reconstruction audited against Micom BASIC March 1986 listing and ximwix archive BG. Both Original and MiSTer Edition verified clean in CSCP."
+  },
+  "controls": {
+    "dpad": "1P/2P Move (or 1P moves cursor during tile setup)",
+    "a": "Toggle arena hole during setup / Jump during match",
+    "start": "Start match after setup"
+  },
+  "variants": {
+    "original": {
+      "file": "Otos.nes",
+      "sha256": "0d8cea9bf2a037696caa6da30e75f22ef92ac43408dda598b1299f2443f439f4",
+      "size": 40976,
+      "description": "Faithful reconstruction of Kato Junichi's Micom BASIC March 1986 listing with extracted BG arena."
+    },
+    "mister": {
+      "file": "Otos.nes",
+      "sha256": "133ad361f9c2ec5a1caed8d723c6feba5da16a449b4b900a25c1331bc55e1918",
+      "size": 40976,
+      "description": "Includes 2-page English title/instructions screen, translated victory banners, and clean Start/A replay preserving setup access without re-showing the intro."
+    }
+  }
+}

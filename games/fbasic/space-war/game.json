@@ -1,0 +1,40 @@
+{
+  "id": "space-war",
+  "system": "fbasic",
+  "title": "Space War",
+  "title_jp": "SPACE WAR",
+  "author": "Dr. D",
+  "year": 1985,
+  "source": {
+    "publication": "Micom BASIC",
+    "issue": "July 1985",
+    "preserver": "ximwix",
+    "url": "https://www.gamingalexandria.com/wp/2024/03/space-war-dr-d/"
+  },
+  "verification": {
+    "status": "dual-pass-verified",
+    "passes": 2,
+    "audit_clean": true,
+    "cscp_tested": true,
+    "notes": "Dual-pass scan reconstruction audited against Micom BASIC July 1985 listing (0 disagreements) and ximwix reconstructed BG. Both Original and MiSTer Edition verified clean in CSCP."
+  },
+  "controls": {
+    "dpad": "Thrust N/S/E/W (cardinal directions only)",
+    "a": "Fire laser",
+    "start": "Start / Replay after Game Over (MiSTer Edition)"
+  },
+  "variants": {
+    "original": {
+      "file": "Space War.nes",
+      "sha256": "efa172b2478d9f589047ef780a41deb34bc9371cc8dccf923042648a094ed9a8",
+      "size": 40976,
+      "description": "Faithful reconstruction of Dr. D's Micom BASIC July 1985 listing (ends with END at line 700)."
+    },
+    "mister": {
+      "file": "Space War.nes",
+      "sha256": "c3789e0d6488dbc7efe39771ff1687a15d615ae25cce337bbd87fb9c02d5b78e",
+      "size": 40976,
+      "description": "Includes 2-page English title/instructions screen and Start/A Game Over replay loop skipping the intro."
+    }
+  }
+}

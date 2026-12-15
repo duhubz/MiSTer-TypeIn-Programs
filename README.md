@@ -97,6 +97,11 @@ folder, and it does not install anything unless you add the `db_url` above.
 | Family BASIC | [Marble Wars 2](games/fbasic/marble-wars-2/) | LAP | ✅ | ✅ |
 | Family BASIC | [Mario in China](games/fbasic/mario-in-china/) | Dr. D | ✅ | ✅ |
 | Family BASIC | [Penguin's Bar](games/fbasic/penguins-bar/) | Kou Suzuki | ✅ (+ Bugfixed) | ✅ |
+| Family BASIC | [Otos](games/fbasic/otos/) | Kato Junichi | ✅ | ✅ |
+| Family BASIC | [Reverse](games/fbasic/reverse/) | Satoshi Tateoka | ✅ | ✅ |
+| Family BASIC | [Space Rocky II](games/fbasic/space-rocky-ii/) | Muramoto Toshiaki | ✅ (+ Bugfixed) | ✅ |
+| Family BASIC | [Space War](games/fbasic/space-war/) | Dr. D | ✅ | ✅ |
+| Family BASIC | [Star Dust II](games/fbasic/star-dust-ii/) | Hisanori Takeuchi | ✅ | ✅ |
 
 Each game folder has a `README.md` with controls, loading notes, and exactly
 what the MiSTer Edition changes. The plain-text listing used to build each
