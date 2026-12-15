@@ -1,0 +1,2469 @@
+{
+  "db_id": "duhubz_typein_programs",
+  "files": {
+    "games/FM-7/_Type-Ins/MiSTer Edition/Air Battle.t77": {
+      "hash": "46c63d0ef54ea0984af2390280ae88e7",
+      "path": "pext",
+      "size": 146378,
+      "tags": [
+        "fm7",
+        "mister",
+        "type-in"
+      ],
+      "url": "https://raw.githubusercontent.com/duhubz/MiSTer-TypeIn-Programs/main/games/fm7/air-battle/mister/Air%20Battle.t77"
+    },
+    "games/FM-7/_Type-Ins/MiSTer Edition/Front.t77": {
+      "hash": "134c1aa3ee4918e765a19dd401a1d79a",
+      "path": "pext",
+      "size": 127278,
+      "tags": [
+        "fm7",
+        "mister",
+        "type-in"
+      ],
+      "url": "https://raw.githubusercontent.com/duhubz/MiSTer-TypeIn-Programs/main/games/fm7/front/mister/Front.t77"
+    },
+    "games/FM-7/_Type-Ins/MiSTer Edition/Gold Rush.t77": {
+      "hash": "ddc3769783824bc9ef3c3f3adcb691eb",
+      "path": "pext",
+      "size": 387310,
+      "tags": [
+        "fm7",
+        "mister",
+        "type-in"
+      ],
+      "url": "https://raw.githubusercontent.com/duhubz/MiSTer-TypeIn-Programs/main/games/fm7/gold-rush/mister/Gold%20Rush.t77"
+    },
+    "games/FM-7/_Type-Ins/MiSTer Edition/JS-70.t77": {
+      "hash": "82064d9ad7109180dd173470fa4accfe",
+      "path": "pext",
+      "size": 323226,
+      "tags": [
+        "fm7",
+        "mister",
+        "type-in"
+      ],
+      "url": "https://raw.githubusercontent.com/duhubz/MiSTer-TypeIn-Programs/main/games/fm7/js-70/mister/JS-70.t77"
+    },
+    "games/FM-7/_Type-Ins/MiSTer Edition/Planet Miners.t77": {
+      "hash": "cb966a4368b4ef6bcdb8f0f15dc7c67a",
+      "path": "pext",
+      "size": 711690,
+      "tags": [
+        "fm7",
+        "mister",
+        "type-in"
+      ],
+      "url": "https://raw.githubusercontent.com/duhubz/MiSTer-TypeIn-Programs/main/games/fm7/planet-miners/mister/Planet%20Miners.t77"
+    },
+    "games/FM-7/_Type-Ins/MiSTer Edition/Popping Crusher.t77": {
+      "hash": "3d9d0ea9f289286a5849172fe11e75bc",
+      "path": "pext",
+      "size": 131238,
+      "tags": [
+        "fm7",
+        "mister",
+        "type-in"
+      ],
+      "url": "https://raw.githubusercontent.com/duhubz/MiSTer-TypeIn-Programs/main/games/fm7/popping-crusher/mister/Popping%20Crusher.t77"
+    },
+    "games/FM-7/_Type-Ins/MiSTer Edition/Tire-Pulling Race.t77": {
+      "hash": "e4f09aca3de975299e19f86cb877c749",
+      "path": "pext",
+      "size": 313718,
+      "tags": [
+        "fm7",
+        "mister",
+        "type-in"
+      ],
+      "url": "https://raw.githubusercontent.com/duhubz/MiSTer-TypeIn-Programs/main/games/fm7/tire-pulling-race/mister/Tire-Pulling%20Race.t77"
+    },
+    "games/FM-7/_Type-Ins/Original/Air Battle.t77": {
+      "hash": "3131eb2bf6c028197c840514aba8bc61",
+      "path": "pext",
+      "size": 93474,
+      "tags": [
+        "fm7",
+        "original",
+        "type-in"
+      ],
+      "url": "https://raw.githubusercontent.com/duhubz/MiSTer-TypeIn-Programs/main/games/fm7/air-battle/original/Air%20Battle.t77"
+    },
+    "games/FM-7/_Type-Ins/Original/Front.t77": {
+      "hash": "0e9940c90c1091e53bea7de17889c24a",
+      "path": "pext",
+      "size": 75518,
+      "tags": [
+        "fm7",
+        "original",
+        "type-in"
+      ],
+      "url": "https://raw.githubusercontent.com/duhubz/MiSTer-TypeIn-Programs/main/games/fm7/front/original/Front.t77"
+    },
+    "games/FM-7/_Type-Ins/Original/Gold Rush.t77": {
+      "hash": "6328d2f1931cedcc8161baf1ff75f164",
+      "path": "pext",
+      "size": 344970,
+      "tags": [
+        "fm7",
+        "original",
+        "type-in"
+      ],
+      "url": "https://raw.githubusercontent.com/duhubz/MiSTer-TypeIn-Programs/main/games/fm7/gold-rush/original/Gold%20Rush.t77"
+    },
+    "games/FM-7/_Type-Ins/Original/JS-70.t77": {
+      "hash": "650d49255283d822c418559f8c4e6ea0",
+      "path": "pext",
+      "size": 271070,
+      "tags": [
+        "fm7",
+        "original",
+        "type-in"
+      ],
+      "url": "https://raw.githubusercontent.com/duhubz/MiSTer-TypeIn-Programs/main/games/fm7/js-70/original/JS-70.t77"
+    },
+    "games/FM-7/_Type-Ins/Original/Planet Miners (Bugfixed).t77": {
+      "hash": "295a95be17c4eef62cbaede10ac8e374",
+      "path": "pext",
+      "size": 680046,
+      "tags": [
+        "fm7",
+        "bugfixed",
+        "type-in"
+      ],
+      "url": "https://raw.githubusercontent.com/duhubz/MiSTer-TypeIn-Programs/main/games/fm7/planet-miners/original/Planet%20Miners%20%28Bugfixed%29.t77"
+    },
+    "games/FM-7/_Type-Ins/Original/Planet Miners.t77": {
+      "hash": "ec7ff6dfe7d33f39857158dc52455532",
+      "path": "pext",
+      "size": 680266,
+      "tags": [
+        "fm7",
+        "original",
+        "type-in"
+      ],
+      "url": "https://raw.githubusercontent.com/duhubz/MiSTer-TypeIn-Programs/main/games/fm7/planet-miners/original/Planet%20Miners.t77"
+    },
+    "games/FM-7/_Type-Ins/Original/Popping Crusher.t77": {
+      "hash": "b5e5d2ae910007c04790af34773b4070",
+      "path": "pext",
+      "size": 83350,
+      "tags": [
+        "fm7",
+        "original",
+        "type-in"
+      ],
+      "url": "https://raw.githubusercontent.com/duhubz/MiSTer-TypeIn-Programs/main/games/fm7/popping-crusher/original/Popping%20Crusher.t77"
+    },
+    "games/FM-7/_Type-Ins/Original/Tire-Pulling Race.t77": {
+      "hash": "5c9723b3dc6bc391b86fc33906cc00b0",
+      "path": "pext",
+      "size": 259450,
+      "tags": [
+        "fm7",
+        "original",
+        "type-in"
+      ],
+      "url": "https://raw.githubusercontent.com/duhubz/MiSTer-TypeIn-Programs/main/games/fm7/tire-pulling-race/original/Tire-Pulling%20Race.t77"
+    },
+    "games/NES/_Type-Ins/MiSTer Edition/Act Hands.nes": {
+      "hash": "e9c4fa78f72586b32ceedf4645054957",
+      "path": "pext",
+      "size": 40976,
+      "tags": [
+        "fbasic",
+        "mister",
+        "type-in"
+      ],
+      "url": "https://raw.githubusercontent.com/duhubz/MiSTer-TypeIn-Programs/main/games/fbasic/act-hands/mister/Act%20Hands.nes"
+    },
+    "games/NES/_Type-Ins/MiSTer Edition/Asteroid.nes": {
+      "hash": "66e142312e387555ffad3e9b1540bb2c",
+      "path": "pext",
+      "size": 40976,
+      "tags": [
+        "fbasic",
+        "mister",
+        "type-in"
+      ],
+      "url": "https://raw.githubusercontent.com/duhubz/MiSTer-TypeIn-Programs/main/games/fbasic/asteroid/mister/Asteroid.nes"
+    },
+    "games/NES/_Type-Ins/MiSTer Edition/Aurora Islands.nes": {
+      "hash": "1102d5f66df5d0e909ade177463442c4",
+      "path": "pext",
+      "size": 40976,
+      "tags": [
+        "fbasic",
+        "mister",
+        "type-in"
+      ],
+      "url": "https://raw.githubusercontent.com/duhubz/MiSTer-TypeIn-Programs/main/games/fbasic/aurora-islands/mister/Aurora%20Islands.nes"
+    },
+    "games/NES/_Type-Ins/MiSTer Edition/Ball Game.nes": {
+      "hash": "5d7160a8bf5ce010f58bdc230c0b44d8",
+      "path": "pext",
+      "size": 40976,
+      "tags": [
+        "fbasic",
+        "mister",
+        "type-in"
+      ],
+      "url": "https://raw.githubusercontent.com/duhubz/MiSTer-TypeIn-Programs/main/games/fbasic/ball-game/mister/Ball%20Game.nes"
+    },
+    "games/NES/_Type-Ins/MiSTer Edition/Battling 2.nes": {
+      "hash": "c40f983e247cbd00908336152499f84f",
+      "path": "pext",
+      "size": 40976,
+      "tags": [
+        "fbasic",
+        "mister",
+        "type-in"
+      ],
+      "url": "https://raw.githubusercontent.com/duhubz/MiSTer-TypeIn-Programs/main/games/fbasic/battling-2/mister/Battling%202.nes"
+    },
+    "games/NES/_Type-Ins/MiSTer Edition/Battling.nes": {
+      "hash": "8146ed03ce0256adbf9f88c1cfca0c04",
+      "path": "pext",
+      "size": 40976,
+      "tags": [
+        "fbasic",
+        "mister",
+        "type-in"
+      ],
+      "url": "https://raw.githubusercontent.com/duhubz/MiSTer-TypeIn-Programs/main/games/fbasic/battling/mister/Battling.nes"
+    },
+    "games/NES/_Type-Ins/MiSTer Edition/Block Hit.nes": {
+      "hash": "67bf84bff08276e60c2c45f855081b7f",
+      "path": "pext",
+      "size": 40976,
+      "tags": [
+        "fbasic",
+        "mister",
+        "type-in"
+      ],
+      "url": "https://raw.githubusercontent.com/duhubz/MiSTer-TypeIn-Programs/main/games/fbasic/block-hit/mister/Block%20Hit.nes"
+    },
+    "games/NES/_Type-Ins/MiSTer Edition/Blue Coin.nes": {
+      "hash": "85cf0fc587e538765daf0f5acff4a060",
+      "path": "pext",
+      "size": 40976,
+      "tags": [
+        "fbasic",
+        "mister",
+        "type-in"
+      ],
+      "url": "https://raw.githubusercontent.com/duhubz/MiSTer-TypeIn-Programs/main/games/fbasic/blue-coin/mister/Blue%20Coin.nes"
+    },
+    "games/NES/_Type-Ins/MiSTer Edition/Bomb Panic.nes": {
+      "hash": "ded730ddeae8d798f19dda21b516c43e",
+      "path": "pext",
+      "size": 40976,
+      "tags": [
+        "fbasic",
+        "mister",
+        "type-in"
+      ],
+      "url": "https://raw.githubusercontent.com/duhubz/MiSTer-TypeIn-Programs/main/games/fbasic/bomb-panic/mister/Bomb%20Panic.nes"
+    },
+    "games/NES/_Type-Ins/MiSTer Edition/Boomerang.nes": {
+      "hash": "070bc0504b6a38f38f1f6e034d46f7ef",
+      "path": "pext",
+      "size": 40976,
+      "tags": [
+        "fbasic",
+        "mister",
+        "type-in"
+      ],
+      "url": "https://raw.githubusercontent.com/duhubz/MiSTer-TypeIn-Programs/main/games/fbasic/boomerang/mister/Boomerang.nes"
+    },
+    "games/NES/_Type-Ins/MiSTer Edition/Cosmo Gunship.nes": {
+      "hash": "954e0f76f54203b81e78abe3b42cc555",
+      "path": "pext",
+      "size": 40976,
+      "tags": [
+        "fbasic",
+        "mister",
+        "type-in"
+      ],
+      "url": "https://raw.githubusercontent.com/duhubz/MiSTer-TypeIn-Programs/main/games/fbasic/cosmo-gunship/mister/Cosmo%20Gunship.nes"
+    },
+    "games/NES/_Type-Ins/MiSTer Edition/Crab Carry the Flag.nes": {
+      "hash": "a68aae2d77652babb09747b38d3a8972",
+      "path": "pext",
+      "size": 40976,
+      "tags": [
+        "fbasic",
+        "mister",
+        "type-in"
+      ],
+      "url": "https://raw.githubusercontent.com/duhubz/MiSTer-TypeIn-Programs/main/games/fbasic/crab-carry-the-flag/mister/Crab%20Carry%20the%20Flag.nes"
+    },
+    "games/NES/_Type-Ins/MiSTer Edition/Crabs Love Story.nes": {
+      "hash": "f3f2f95bc8e91e44f3f22cd0cbefe382",
+      "path": "pext",
+      "size": 40976,
+      "tags": [
+        "fbasic",
+        "mister",
+        "type-in"
+      ],
+      "url": "https://raw.githubusercontent.com/duhubz/MiSTer-TypeIn-Programs/main/games/fbasic/crabs-love-story/mister/Crabs%20Love%20Story.nes"
+    },
+    "games/NES/_Type-Ins/MiSTer Edition/Crisis Zone.nes": {
+      "hash": "00424fb06a6faa4c9cb413671906ea8c",
+      "path": "pext",
+      "size": 40976,
+      "tags": [
+        "fbasic",
+        "mister",
+        "type-in"
+      ],
+      "url": "https://raw.githubusercontent.com/duhubz/MiSTer-TypeIn-Programs/main/games/fbasic/crisis-zone/mister/Crisis%20Zone.nes"
+    },
+    "games/NES/_Type-Ins/MiSTer Edition/Cross.nes": {
+      "hash": "f46f1de09e01aa587bfcbb4625a4a1ad",
+      "path": "pext",
+      "size": 40976,
+      "tags": [
+        "fbasic",
+        "mister",
+        "type-in"
+      ],
+      "url": "https://raw.githubusercontent.com/duhubz/MiSTer-TypeIn-Programs/main/games/fbasic/cross/mister/Cross.nes"
+    },
+    "games/NES/_Type-Ins/MiSTer Edition/D.I.Y. Iron Man.nes": {
+      "hash": "9ac8dc23713e258d50ce5d96da92faec",
+      "path": "pext",
+      "size": 40976,
+      "tags": [
+        "fbasic",
+        "mister",
+        "type-in"
+      ],
+      "url": "https://raw.githubusercontent.com/duhubz/MiSTer-TypeIn-Programs/main/games/fbasic/diy-iron-man/mister/D.I.Y.%20Iron%20Man.nes"
+    },
+    "games/NES/_Type-Ins/MiSTer Edition/Dangerous PENPEN.nes": {
+      "hash": "8feb0513ec6d95c2ea4f7ee300078d4f",
+      "path": "pext",
+      "size": 40976,
+      "tags": [
+        "fbasic",
+        "mister",
+        "type-in"
+      ],
+      "url": "https://raw.githubusercontent.com/duhubz/MiSTer-TypeIn-Programs/main/games/fbasic/dangerous-penpen/mister/Dangerous%20PENPEN.nes"
+    },
+    "games/NES/_Type-Ins/MiSTer Edition/Diving NitaNita.nes": {
+      "hash": "7b3e6399a118bc9b1971344cc793077a",
+      "path": "pext",
+      "size": 40976,
+      "tags": [
+        "fbasic",
+        "mister",
+        "type-in"
+      ],
+      "url": "https://raw.githubusercontent.com/duhubz/MiSTer-TypeIn-Programs/main/games/fbasic/diving-nitanita/mister/Diving%20NitaNita.nes"
+    },
+    "games/NES/_Type-Ins/MiSTer Edition/Docking.nes": {
+      "hash": "0d327c5b7dc4f7d90cbea79364c610dd",
+      "path": "pext",
+      "size": 40976,
+      "tags": [
+        "fbasic",
+        "mister",
+        "type-in"
+      ],
+      "url": "https://raw.githubusercontent.com/duhubz/MiSTer-TypeIn-Programs/main/games/fbasic/docking/mister/Docking.nes"
+    },
+    "games/NES/_Type-Ins/MiSTer Edition/Driving School.nes": {
+      "hash": "c7fae67f5c86791c5189c615c41492cc",
+      "path": "pext",
+      "size": 40976,
+      "tags": [
+        "fbasic",
+        "mister",
+        "type-in"
+      ],
+      "url": "https://raw.githubusercontent.com/duhubz/MiSTer-TypeIn-Programs/main/games/fbasic/driving-school/mister/Driving%20School.nes"
+    },
+    "games/NES/_Type-Ins/MiSTer Edition/Dungeon and Mario.nes": {
+      "hash": "8bf2d0196d2bd663c5481afee804b29d",
+      "path": "pext",
+      "size": 40976,
+      "tags": [
+        "fbasic",
+        "mister",
+        "type-in"
+      ],
+      "url": "https://raw.githubusercontent.com/duhubz/MiSTer-TypeIn-Programs/main/games/fbasic/dungeon-and-mario/mister/Dungeon%20and%20Mario.nes"
+    },
+    "games/NES/_Type-Ins/MiSTer Edition/FLYFLY.nes": {
+      "hash": "ce88bd55176596453fc49ce2b7904e3b",
+      "path": "pext",
+      "size": 40976,
+      "tags": [
+        "fbasic",
+        "mister",
+        "type-in"
+      ],
+      "url": "https://raw.githubusercontent.com/duhubz/MiSTer-TypeIn-Programs/main/games/fbasic/flyfly/mister/FLYFLY.nes"
+    },
+    "games/NES/_Type-Ins/MiSTer Edition/Famicom Daisakusen Family Basic Hop Game.nes": {
+      "hash": "8676d46efc5b994af813d594f43f0ece",
+      "path": "pext",
+      "size": 40976,
+      "tags": [
+        "fbasic",
+        "mister",
+        "type-in"
+      ],
+      "url": "https://raw.githubusercontent.com/duhubz/MiSTer-TypeIn-Programs/main/games/fbasic/famicom-hop-game/mister/Famicom%20Daisakusen%20Family%20Basic%20Hop%20Game.nes"
+    },
+    "games/NES/_Type-Ins/MiSTer Edition/Famicom Daisakusen Family Basic Step Game.nes": {
+      "hash": "763603ff3613dc74a317c1675e5daeb2",
+      "path": "pext",
+      "size": 40976,
+      "tags": [
+        "fbasic",
+        "mister",
+        "type-in"
+      ],
+      "url": "https://raw.githubusercontent.com/duhubz/MiSTer-TypeIn-Programs/main/games/fbasic/famicom-step-game/mister/Famicom%20Daisakusen%20Family%20Basic%20Step%20Game.nes"
+    },
+    "games/NES/_Type-Ins/MiSTer Edition/Fighter Fly Land.nes": {
+      "hash": "8d938f0b6136e6d0fbb8fa42805faeb0",
+      "path": "pext",
+      "size": 40976,
+      "tags": [
+        "fbasic",
+        "mister",
+        "type-in"
+      ],
+      "url": "https://raw.githubusercontent.com/duhubz/MiSTer-TypeIn-Programs/main/games/fbasic/fighter-fly-land/mister/Fighter%20Fly%20Land.nes"
+    },
+    "games/NES/_Type-Ins/MiSTer Edition/Flak Game.nes": {
+      "hash": "e367ba0bb131a9cf5711525d8e214071",
+      "path": "pext",
+      "size": 40976,
+      "tags": [
+        "fbasic",
+        "mister",
+        "type-in"
+      ],
+      "url": "https://raw.githubusercontent.com/duhubz/MiSTer-TypeIn-Programs/main/games/fbasic/flak-game/mister/Flak%20Game.nes"
+    },
+    "games/NES/_Type-Ins/MiSTer Edition/Fruit Panic.nes": {
+      "hash": "af9f99428debb88cb7aac93bf000e281",
+      "path": "pext",
+      "size": 40976,
+      "tags": [
+        "fbasic",
+        "mister",
+        "type-in"
+      ],
+      "url": "https://raw.githubusercontent.com/duhubz/MiSTer-TypeIn-Programs/main/games/fbasic/fruit-panic/mister/Fruit%20Panic.nes"
+    },
+    "games/NES/_Type-Ins/MiSTer Edition/Full Power Olympic.nes": {
+      "hash": "b37e1f7dd4cfd1a5c2447233e25a965c",
+      "path": "pext",
+      "size": 40976,
+      "tags": [
+        "fbasic",
+        "mister",
+        "type-in"
+      ],
+      "url": "https://raw.githubusercontent.com/duhubz/MiSTer-TypeIn-Programs/main/games/fbasic/full-power-olympic/mister/Full%20Power%20Olympic.nes"
+    },
+    "games/NES/_Type-Ins/MiSTer Edition/Goal Goal.nes": {
+      "hash": "297aa273d5692396bfb2c951321350a9",
+      "path": "pext",
+      "size": 40976,
+      "tags": [
+        "fbasic",
+        "mister",
+        "type-in"
+      ],
+      "url": "https://raw.githubusercontent.com/duhubz/MiSTer-TypeIn-Programs/main/games/fbasic/goal-goal/mister/Goal%20Goal.nes"
+    },
+    "games/NES/_Type-Ins/MiSTer Edition/Heading Volley 2.nes": {
+      "hash": "cd170ae643e27708b5db49eff791339a",
+      "path": "pext",
+      "size": 40976,
+      "tags": [
+        "fbasic",
+        "mister",
+        "type-in"
+      ],
+      "url": "https://raw.githubusercontent.com/duhubz/MiSTer-TypeIn-Programs/main/games/fbasic/heading-volley-2/mister/Heading%20Volley%202.nes"
+    },
+    "games/NES/_Type-Ins/MiSTer Edition/Heading Volley.nes": {
+      "hash": "a4f279ff2318d25fcbc9082d09742f7c",
+      "path": "pext",
+      "size": 40976,
+      "tags": [
+        "fbasic",
+        "mister",
+        "type-in"
+      ],
+      "url": "https://raw.githubusercontent.com/duhubz/MiSTer-TypeIn-Programs/main/games/fbasic/heading-volley/mister/Heading%20Volley.nes"
+    },
+    "games/NES/_Type-Ins/MiSTer Edition/High Speed.nes": {
+      "hash": "765932132cbe716111d8711da7f53822",
+      "path": "pext",
+      "size": 40976,
+      "tags": [
+        "fbasic",
+        "mister",
+        "type-in"
+      ],
+      "url": "https://raw.githubusercontent.com/duhubz/MiSTer-TypeIn-Programs/main/games/fbasic/high-speed/mister/High%20Speed.nes"
+    },
+    "games/NES/_Type-Ins/MiSTer Edition/Jump Game.nes": {
+      "hash": "f93d0d0227b2b2bc5dfae561f301bc0a",
+      "path": "pext",
+      "size": 40976,
+      "tags": [
+        "fbasic",
+        "mister",
+        "type-in"
+      ],
+      "url": "https://raw.githubusercontent.com/duhubz/MiSTer-TypeIn-Programs/main/games/fbasic/jump-game/mister/Jump%20Game.nes"
+    },
+    "games/NES/_Type-Ins/MiSTer Edition/Jumping Mario.nes": {
+      "hash": "30d26e8e68387c608315fb4460ddcc9c",
+      "path": "pext",
+      "size": 40976,
+      "tags": [
+        "fbasic",
+        "mister",
+        "type-in"
+      ],
+      "url": "https://raw.githubusercontent.com/duhubz/MiSTer-TypeIn-Programs/main/games/fbasic/jumping-mario/mister/Jumping%20Mario.nes"
+    },
+    "games/NES/_Type-Ins/MiSTer Edition/Jumpman.nes": {
+      "hash": "de0825b0942f585f314cfbcb07ae6bda",
+      "path": "pext",
+      "size": 40976,
+      "tags": [
+        "fbasic",
+        "mister",
+        "type-in"
+      ],
+      "url": "https://raw.githubusercontent.com/duhubz/MiSTer-TypeIn-Programs/main/games/fbasic/jumpman/mister/Jumpman.nes"
+    },
+    "games/NES/_Type-Ins/MiSTer Edition/Kamegon Buster.nes": {
+      "hash": "a67e6a8107bf2ef7b61be10f43caa570",
+      "path": "pext",
+      "size": 40976,
+      "tags": [
+        "fbasic",
+        "mister",
+        "type-in"
+      ],
+      "url": "https://raw.githubusercontent.com/duhubz/MiSTer-TypeIn-Programs/main/games/fbasic/kamegon-buster/mister/Kamegon%20Buster.nes"
+    },
+    "games/NES/_Type-Ins/MiSTer Edition/Kawagoe Panic III.nes": {
+      "hash": "8cbd6af76c565d77058eaadd28c01434",
+      "path": "pext",
+      "size": 40976,
+      "tags": [
+        "fbasic",
+        "mister",
+        "type-in"
+      ],
+      "url": "https://raw.githubusercontent.com/duhubz/MiSTer-TypeIn-Programs/main/games/fbasic/kawagoe-panic-iii/mister/Kawagoe%20Panic%20III.nes"
+    },
+    "games/NES/_Type-Ins/MiSTer Edition/King of Hayaoshi.nes": {
+      "hash": "6897c155f54486ed37592d8b2cb1b751",
+      "path": "pext",
+      "size": 40976,
+      "tags": [
+        "fbasic",
+        "mister",
+        "type-in"
+      ],
+      "url": "https://raw.githubusercontent.com/duhubz/MiSTer-TypeIn-Programs/main/games/fbasic/king-of-hayaoshi/mister/King%20of%20Hayaoshi.nes"
+    },
+    "games/NES/_Type-Ins/MiSTer Edition/Kudzu Sankai 2.nes": {
+      "hash": "9907f6ffd752fc8aa6fea478cf7b1db1",
+      "path": "pext",
+      "size": 40976,
+      "tags": [
+        "fbasic",
+        "mister",
+        "type-in"
+      ],
+      "url": "https://raw.githubusercontent.com/duhubz/MiSTer-TypeIn-Programs/main/games/fbasic/kudzu-sankai-2/mister/Kudzu%20Sankai%202.nes"
+    },
+    "games/NES/_Type-Ins/MiSTer Edition/Ladys Aerial Swimming.nes": {
+      "hash": "135f0cef0c6b1dd33f6834da87e28a1d",
+      "path": "pext",
+      "size": 40976,
+      "tags": [
+        "fbasic",
+        "mister",
+        "type-in"
+      ],
+      "url": "https://raw.githubusercontent.com/duhubz/MiSTer-TypeIn-Programs/main/games/fbasic/ladys-aerial-swimming/mister/Ladys%20Aerial%20Swimming.nes"
+    },
+    "games/NES/_Type-Ins/MiSTer Edition/Last Fight.nes": {
+      "hash": "fa5f44bda84d75498e1658958df14118",
+      "path": "pext",
+      "size": 40976,
+      "tags": [
+        "fbasic",
+        "mister",
+        "type-in"
+      ],
+      "url": "https://raw.githubusercontent.com/duhubz/MiSTer-TypeIn-Programs/main/games/fbasic/last-fight/mister/Last%20Fight.nes"
+    },
+    "games/NES/_Type-Ins/MiSTer Edition/Let Out.nes": {
+      "hash": "7be83d8bc762833ddafb79c77b06670b",
+      "path": "pext",
+      "size": 40976,
+      "tags": [
+        "fbasic",
+        "mister",
+        "type-in"
+      ],
+      "url": "https://raw.githubusercontent.com/duhubz/MiSTer-TypeIn-Programs/main/games/fbasic/let-out/mister/Let%20Out.nes"
+    },
+    "games/NES/_Type-Ins/MiSTer Edition/Marble Wars 2.nes": {
+      "hash": "33db586ba15024dd30dd63edd9d5ecf6",
+      "path": "pext",
+      "size": 40976,
+      "tags": [
+        "fbasic",
+        "mister",
+        "type-in"
+      ],
+      "url": "https://raw.githubusercontent.com/duhubz/MiSTer-TypeIn-Programs/main/games/fbasic/marble-wars-2/mister/Marble%20Wars%202.nes"
+    },
+    "games/NES/_Type-Ins/MiSTer Edition/Mario in China.nes": {
+      "hash": "ce51a849774b388a116faa63fabae1d0",
+      "path": "pext",
+      "size": 40976,
+      "tags": [
+        "fbasic",
+        "mister",
+        "type-in"
+      ],
+      "url": "https://raw.githubusercontent.com/duhubz/MiSTer-TypeIn-Programs/main/games/fbasic/mario-in-china/mister/Mario%20in%20China.nes"
+    },
+    "games/NES/_Type-Ins/MiSTer Edition/Marios Transformation Panic.nes": {
+      "hash": "60cdd1d44eefbe157cfa2a0b875c265f",
+      "path": "pext",
+      "size": 40976,
+      "tags": [
+        "fbasic",
+        "mister",
+        "type-in"
+      ],
+      "url": "https://raw.githubusercontent.com/duhubz/MiSTer-TypeIn-Programs/main/games/fbasic/marios-transformation-panic/mister/Marios%20Transformation%20Panic.nes"
+    },
+    "games/NES/_Type-Ins/MiSTer Edition/Maze Game.nes": {
+      "hash": "af5195adf3f648235e4c32a5ee9333d7",
+      "path": "pext",
+      "size": 40976,
+      "tags": [
+        "fbasic",
+        "mister",
+        "type-in"
+      ],
+      "url": "https://raw.githubusercontent.com/duhubz/MiSTer-TypeIn-Programs/main/games/fbasic/maze-game/mister/Maze%20Game.nes"
+    },
+    "games/NES/_Type-Ins/MiSTer Edition/Mischievous Crow.nes": {
+      "hash": "15c4a49fac4f43a6f2f14d143352d9d8",
+      "path": "pext",
+      "size": 40976,
+      "tags": [
+        "fbasic",
+        "mister",
+        "type-in"
+      ],
+      "url": "https://raw.githubusercontent.com/duhubz/MiSTer-TypeIn-Programs/main/games/fbasic/mischievous-crow/mister/Mischievous%20Crow.nes"
+    },
+    "games/NES/_Type-Ins/MiSTer Edition/Moritas Mario.nes": {
+      "hash": "caeaa93c91e4f42dae281109dcb5809a",
+      "path": "pext",
+      "size": 40976,
+      "tags": [
+        "fbasic",
+        "mister",
+        "type-in"
+      ],
+      "url": "https://raw.githubusercontent.com/duhubz/MiSTer-TypeIn-Programs/main/games/fbasic/moritas-mario/mister/Moritas%20Mario.nes"
+    },
+    "games/NES/_Type-Ins/MiSTer Edition/One and Only Human PART 2.nes": {
+      "hash": "76482b952ffc5c1b4650c1ebadcd4e90",
+      "path": "pext",
+      "size": 40976,
+      "tags": [
+        "fbasic",
+        "mister",
+        "type-in"
+      ],
+      "url": "https://raw.githubusercontent.com/duhubz/MiSTer-TypeIn-Programs/main/games/fbasic/one-and-only-human-2/mister/One%20and%20Only%20Human%20PART%202.nes"
+    },
+    "games/NES/_Type-Ins/MiSTer Edition/Othello Panel.nes": {
+      "hash": "844b35c97ebbc6ec7349ee07edaa2fd5",
+      "path": "pext",
+      "size": 40976,
+      "tags": [
+        "fbasic",
+        "mister",
+        "type-in"
+      ],
+      "url": "https://raw.githubusercontent.com/duhubz/MiSTer-TypeIn-Programs/main/games/fbasic/othello-panel/mister/Othello%20Panel.nes"
+    },
+    "games/NES/_Type-Ins/MiSTer Edition/Otos.nes": {
+      "hash": "0cabc27a8eb5976cb93e94b47628e703",
+      "path": "pext",
+      "size": 40976,
+      "tags": [
+        "fbasic",
+        "mister",
+        "type-in"
+      ],
+      "url": "https://raw.githubusercontent.com/duhubz/MiSTer-TypeIn-Programs/main/games/fbasic/otos/mister/Otos.nes"
+    },
+    "games/NES/_Type-Ins/MiSTer Edition/Penguin Fight.nes": {
+      "hash": "b1db5d83346d70a142a97c0d37c641a2",
+      "path": "pext",
+      "size": 40976,
+      "tags": [
+        "fbasic",
+        "mister",
+        "type-in"
+      ],
+      "url": "https://raw.githubusercontent.com/duhubz/MiSTer-TypeIn-Programs/main/games/fbasic/penguin-fight/mister/Penguin%20Fight.nes"
+    },
+    "games/NES/_Type-Ins/MiSTer Edition/Penguins Bar.nes": {
+      "hash": "0aa73738a1f97e498ba169f67d1ae12b",
+      "path": "pext",
+      "size": 40976,
+      "tags": [
+        "fbasic",
+        "mister",
+        "type-in"
+      ],
+      "url": "https://raw.githubusercontent.com/duhubz/MiSTer-TypeIn-Programs/main/games/fbasic/penguins-bar/mister/Penguins%20Bar.nes"
+    },
+    "games/NES/_Type-Ins/MiSTer Edition/Penpens Great Adventure.nes": {
+      "hash": "4ee94f120e7a03ccf40e11782f6a9021",
+      "path": "pext",
+      "size": 40976,
+      "tags": [
+        "fbasic",
+        "mister",
+        "type-in"
+      ],
+      "url": "https://raw.githubusercontent.com/duhubz/MiSTer-TypeIn-Programs/main/games/fbasic/penpens-great-adventure/mister/Penpens%20Great%20Adventure.nes"
+    },
+    "games/NES/_Type-Ins/MiSTer Edition/Reverse.nes": {
+      "hash": "9f3ae6239296a022798aec05d1b3e260",
+      "path": "pext",
+      "size": 40976,
+      "tags": [
+        "fbasic",
+        "mister",
+        "type-in"
+      ],
+      "url": "https://raw.githubusercontent.com/duhubz/MiSTer-TypeIn-Programs/main/games/fbasic/reverse/mister/Reverse.nes"
+    },
+    "games/NES/_Type-Ins/MiSTer Edition/Soccer Shoot Game.nes": {
+      "hash": "f373bd8fcfcaaa347a84aef98a6ce912",
+      "path": "pext",
+      "size": 40976,
+      "tags": [
+        "fbasic",
+        "mister",
+        "type-in"
+      ],
+      "url": "https://raw.githubusercontent.com/duhubz/MiSTer-TypeIn-Programs/main/games/fbasic/soccer-shoot-game/mister/Soccer%20Shoot%20Game.nes"
+    },
+    "games/NES/_Type-Ins/MiSTer Edition/Space Rocky II.nes": {
+      "hash": "6e57e61f5df88dee13d8395c205d9775",
+      "path": "pext",
+      "size": 40976,
+      "tags": [
+        "fbasic",
+        "mister",
+        "type-in"
+      ],
+      "url": "https://raw.githubusercontent.com/duhubz/MiSTer-TypeIn-Programs/main/games/fbasic/space-rocky-ii/mister/Space%20Rocky%20II.nes"
+    },
+    "games/NES/_Type-Ins/MiSTer Edition/Space War.nes": {
+      "hash": "fa53929e87a79945e92ced3577f3aadb",
+      "path": "pext",
+      "size": 40976,
+      "tags": [
+        "fbasic",
+        "mister",
+        "type-in"
+      ],
+      "url": "https://raw.githubusercontent.com/duhubz/MiSTer-TypeIn-Programs/main/games/fbasic/space-war/mister/Space%20War.nes"
+    },
+    "games/NES/_Type-Ins/MiSTer Edition/Star Dust II.nes": {
+      "hash": "ac7c79893423720992e3f9ae4db4e34f",
+      "path": "pext",
+      "size": 40976,
+      "tags": [
+        "fbasic",
+        "mister",
+        "type-in"
+      ],
+      "url": "https://raw.githubusercontent.com/duhubz/MiSTer-TypeIn-Programs/main/games/fbasic/star-dust-ii/mister/Star%20Dust%20II.nes"
+    },
+    "games/NES/_Type-Ins/MiSTer Edition/Star Dust.nes": {
+      "hash": "d7f223cb9b3492f733e0853832fdbae7",
+      "path": "pext",
+      "size": 40976,
+      "tags": [
+        "fbasic",
+        "mister",
+        "type-in"
+      ],
+      "url": "https://raw.githubusercontent.com/duhubz/MiSTer-TypeIn-Programs/main/games/fbasic/star-dust/mister/Star%20Dust.nes"
+    },
+    "games/NES/_Type-Ins/MiSTer Edition/Star Ship Go.nes": {
+      "hash": "2c5e38edb9ac9ab386ae79beb62e7104",
+      "path": "pext",
+      "size": 40976,
+      "tags": [
+        "fbasic",
+        "mister",
+        "type-in"
+      ],
+      "url": "https://raw.githubusercontent.com/duhubz/MiSTer-TypeIn-Programs/main/games/fbasic/star-ship-go/mister/Star%20Ship%20Go.nes"
+    },
+    "games/NES/_Type-Ins/MiSTer Edition/Starchaser.nes": {
+      "hash": "2bdb4181e78d0d69ea2168daec3f23f3",
+      "path": "pext",
+      "size": 40976,
+      "tags": [
+        "fbasic",
+        "mister",
+        "type-in"
+      ],
+      "url": "https://raw.githubusercontent.com/duhubz/MiSTer-TypeIn-Programs/main/games/fbasic/starchaser/mister/Starchaser.nes"
+    },
+    "games/NES/_Type-Ins/MiSTer Edition/Trampoline Mario.nes": {
+      "hash": "7a0cbc7bb033c7ecd914a4faa2301e07",
+      "path": "pext",
+      "size": 40976,
+      "tags": [
+        "fbasic",
+        "mister",
+        "type-in"
+      ],
+      "url": "https://raw.githubusercontent.com/duhubz/MiSTer-TypeIn-Programs/main/games/fbasic/trampoline-mario/mister/Trampoline%20Mario.nes"
+    },
+    "games/NES/_Type-Ins/MiSTer Edition/Turn.nes": {
+      "hash": "37ba224912cd0685af9cb1f2eff9a73e",
+      "path": "pext",
+      "size": 40976,
+      "tags": [
+        "fbasic",
+        "mister",
+        "type-in"
+      ],
+      "url": "https://raw.githubusercontent.com/duhubz/MiSTer-TypeIn-Programs/main/games/fbasic/turn/mister/Turn.nes"
+    },
+    "games/NES/_Type-Ins/MiSTer Edition/War Game.nes": {
+      "hash": "d5d02c87600a103ed6afd35765257d96",
+      "path": "pext",
+      "size": 40976,
+      "tags": [
+        "fbasic",
+        "mister",
+        "type-in"
+      ],
+      "url": "https://raw.githubusercontent.com/duhubz/MiSTer-TypeIn-Programs/main/games/fbasic/war-game/mister/War%20Game.nes"
+    },
+    "games/NES/_Type-Ins/MiSTer Edition/Well of Alka.nes": {
+      "hash": "33f48f24801e44574f238417cce0fdb6",
+      "path": "pext",
+      "size": 40976,
+      "tags": [
+        "fbasic",
+        "mister",
+        "type-in"
+      ],
+      "url": "https://raw.githubusercontent.com/duhubz/MiSTer-TypeIn-Programs/main/games/fbasic/well-of-alka/mister/Well%20of%20Alka.nes"
+    },
+    "games/NES/_Type-Ins/MiSTer Edition/Window Wiping Panic.nes": {
+      "hash": "ca102b99a2ba07e637b43269dafb75f2",
+      "path": "pext",
+      "size": 40976,
+      "tags": [
+        "fbasic",
+        "mister",
+        "type-in"
+      ],
+      "url": "https://raw.githubusercontent.com/duhubz/MiSTer-TypeIn-Programs/main/games/fbasic/window-wiping-panic/mister/Window%20Wiping%20Panic.nes"
+    },
+    "games/NES/_Type-Ins/MiSTer Edition/Zoku Kikaikaikai.nes": {
+      "hash": "8ae6f15266f52335c03c1b6e94db6fc0",
+      "path": "pext",
+      "size": 40976,
+      "tags": [
+        "fbasic",
+        "mister",
+        "type-in"
+      ],
+      "url": "https://raw.githubusercontent.com/duhubz/MiSTer-TypeIn-Programs/main/games/fbasic/zoku-kikaikaikai/mister/Zoku%20Kikaikaikai.nes"
+    },
+    "games/NES/_Type-Ins/Original/Act Hands.nes": {
+      "hash": "d078065e4789dbb37a637c446b60fd25",
+      "path": "pext",
+      "size": 40976,
+      "tags": [
+        "fbasic",
+        "original",
+        "type-in"
+      ],
+      "url": "https://raw.githubusercontent.com/duhubz/MiSTer-TypeIn-Programs/main/games/fbasic/act-hands/original/Act%20Hands.nes"
+    },
+    "games/NES/_Type-Ins/Original/Asteroid.nes": {
+      "hash": "f7c605a7d6d1b6cecf37c90d023cb4d1",
+      "path": "pext",
+      "size": 40976,
+      "tags": [
+        "fbasic",
+        "original",
+        "type-in"
+      ],
+      "url": "https://raw.githubusercontent.com/duhubz/MiSTer-TypeIn-Programs/main/games/fbasic/asteroid/original/Asteroid.nes"
+    },
+    "games/NES/_Type-Ins/Original/Aurora Islands.nes": {
+      "hash": "06caf88a81dc525c5db4e7606924a182",
+      "path": "pext",
+      "size": 40976,
+      "tags": [
+        "fbasic",
+        "original",
+        "type-in"
+      ],
+      "url": "https://raw.githubusercontent.com/duhubz/MiSTer-TypeIn-Programs/main/games/fbasic/aurora-islands/original/Aurora%20Islands.nes"
+    },
+    "games/NES/_Type-Ins/Original/Ball Game.nes": {
+      "hash": "f1ae6d34caa975a5d37e2cf6a1bdb030",
+      "path": "pext",
+      "size": 40976,
+      "tags": [
+        "fbasic",
+        "original",
+        "type-in"
+      ],
+      "url": "https://raw.githubusercontent.com/duhubz/MiSTer-TypeIn-Programs/main/games/fbasic/ball-game/original/Ball%20Game.nes"
+    },
+    "games/NES/_Type-Ins/Original/Battling 2 (Bugfixed).nes": {
+      "hash": "c8342a6d4b84c9e910378698108f2477",
+      "path": "pext",
+      "size": 40976,
+      "tags": [
+        "fbasic",
+        "bugfixed",
+        "type-in"
+      ],
+      "url": "https://raw.githubusercontent.com/duhubz/MiSTer-TypeIn-Programs/main/games/fbasic/battling-2/original/Battling%202%20%28Bugfixed%29.nes"
+    },
+    "games/NES/_Type-Ins/Original/Battling 2.nes": {
+      "hash": "9be243f01e78b8b077b179c992697c62",
+      "path": "pext",
+      "size": 40976,
+      "tags": [
+        "fbasic",
+        "original",
+        "type-in"
+      ],
+      "url": "https://raw.githubusercontent.com/duhubz/MiSTer-TypeIn-Programs/main/games/fbasic/battling-2/original/Battling%202.nes"
+    },
+    "games/NES/_Type-Ins/Original/Battling.nes": {
+      "hash": "5533d5d926ec3319e3e78ec293676a69",
+      "path": "pext",
+      "size": 40976,
+      "tags": [
+        "fbasic",
+        "original",
+        "type-in"
+      ],
+      "url": "https://raw.githubusercontent.com/duhubz/MiSTer-TypeIn-Programs/main/games/fbasic/battling/original/Battling.nes"
+    },
+    "games/NES/_Type-Ins/Original/Block Hit.nes": {
+      "hash": "b56f193c0b06086a006aab0df4d94c53",
+      "path": "pext",
+      "size": 40976,
+      "tags": [
+        "fbasic",
+        "original",
+        "type-in"
+      ],
+      "url": "https://raw.githubusercontent.com/duhubz/MiSTer-TypeIn-Programs/main/games/fbasic/block-hit/original/Block%20Hit.nes"
+    },
+    "games/NES/_Type-Ins/Original/Blue Coin.nes": {
+      "hash": "eda83e7242ece4aaf7554c38f0ea57bc",
+      "path": "pext",
+      "size": 40976,
+      "tags": [
+        "fbasic",
+        "original",
+        "type-in"
+      ],
+      "url": "https://raw.githubusercontent.com/duhubz/MiSTer-TypeIn-Programs/main/games/fbasic/blue-coin/original/Blue%20Coin.nes"
+    },
+    "games/NES/_Type-Ins/Original/Bomb Panic.nes": {
+      "hash": "da57325912b807888c84e3011de2e973",
+      "path": "pext",
+      "size": 40976,
+      "tags": [
+        "fbasic",
+        "original",
+        "type-in"
+      ],
+      "url": "https://raw.githubusercontent.com/duhubz/MiSTer-TypeIn-Programs/main/games/fbasic/bomb-panic/original/Bomb%20Panic.nes"
+    },
+    "games/NES/_Type-Ins/Original/Boomerang.nes": {
+      "hash": "7dd37ee081ddeef3950fbb26cd7da033",
+      "path": "pext",
+      "size": 40976,
+      "tags": [
+        "fbasic",
+        "original",
+        "type-in"
+      ],
+      "url": "https://raw.githubusercontent.com/duhubz/MiSTer-TypeIn-Programs/main/games/fbasic/boomerang/original/Boomerang.nes"
+    },
+    "games/NES/_Type-Ins/Original/Cosmo Gunship.nes": {
+      "hash": "0452726e187e0d1053d0cd3c246892bf",
+      "path": "pext",
+      "size": 40976,
+      "tags": [
+        "fbasic",
+        "original",
+        "type-in"
+      ],
+      "url": "https://raw.githubusercontent.com/duhubz/MiSTer-TypeIn-Programs/main/games/fbasic/cosmo-gunship/original/Cosmo%20Gunship.nes"
+    },
+    "games/NES/_Type-Ins/Original/Crab Carry the Flag.nes": {
+      "hash": "5521a19228ca2d2a975adebb6485a282",
+      "path": "pext",
+      "size": 40976,
+      "tags": [
+        "fbasic",
+        "original",
+        "type-in"
+      ],
+      "url": "https://raw.githubusercontent.com/duhubz/MiSTer-TypeIn-Programs/main/games/fbasic/crab-carry-the-flag/original/Crab%20Carry%20the%20Flag.nes"
+    },
+    "games/NES/_Type-Ins/Original/Crabs Love Story.nes": {
+      "hash": "701df03a2f626fd567f49ea23df753cb",
+      "path": "pext",
+      "size": 40976,
+      "tags": [
+        "fbasic",
+        "original",
+        "type-in"
+      ],
+      "url": "https://raw.githubusercontent.com/duhubz/MiSTer-TypeIn-Programs/main/games/fbasic/crabs-love-story/original/Crabs%20Love%20Story.nes"
+    },
+    "games/NES/_Type-Ins/Original/Crisis Zone.nes": {
+      "hash": "0f01b799bb4f01c35c5a4051d52918a5",
+      "path": "pext",
+      "size": 40976,
+      "tags": [
+        "fbasic",
+        "original",
+        "type-in"
+      ],
+      "url": "https://raw.githubusercontent.com/duhubz/MiSTer-TypeIn-Programs/main/games/fbasic/crisis-zone/original/Crisis%20Zone.nes"
+    },
+    "games/NES/_Type-Ins/Original/Cross (Bugfixed).nes": {
+      "hash": "bbe6486f5abe8604de5d30c8cad428ac",
+      "path": "pext",
+      "size": 40976,
+      "tags": [
+        "fbasic",
+        "bugfixed",
+        "type-in"
+      ],
+      "url": "https://raw.githubusercontent.com/duhubz/MiSTer-TypeIn-Programs/main/games/fbasic/cross/original/Cross%20%28Bugfixed%29.nes"
+    },
+    "games/NES/_Type-Ins/Original/Cross.nes": {
+      "hash": "ca766f0ea15a3889706162426b2e7366",
+      "path": "pext",
+      "size": 40976,
+      "tags": [
+        "fbasic",
+        "original",
+        "type-in"
+      ],
+      "url": "https://raw.githubusercontent.com/duhubz/MiSTer-TypeIn-Programs/main/games/fbasic/cross/original/Cross.nes"
+    },
+    "games/NES/_Type-Ins/Original/D.I.Y. Iron Man.nes": {
+      "hash": "816f755642dc780a78fec115a9f9bad2",
+      "path": "pext",
+      "size": 40976,
+      "tags": [
+        "fbasic",
+        "original",
+        "type-in"
+      ],
+      "url": "https://raw.githubusercontent.com/duhubz/MiSTer-TypeIn-Programs/main/games/fbasic/diy-iron-man/original/D.I.Y.%20Iron%20Man.nes"
+    },
+    "games/NES/_Type-Ins/Original/Dangerous PENPEN.nes": {
+      "hash": "a9d98eab54bf4439419554f1b65171c7",
+      "path": "pext",
+      "size": 40976,
+      "tags": [
+        "fbasic",
+        "original",
+        "type-in"
+      ],
+      "url": "https://raw.githubusercontent.com/duhubz/MiSTer-TypeIn-Programs/main/games/fbasic/dangerous-penpen/original/Dangerous%20PENPEN.nes"
+    },
+    "games/NES/_Type-Ins/Original/Diving NitaNita.nes": {
+      "hash": "629d215a36cf56e7e1788b5f9f87c6d5",
+      "path": "pext",
+      "size": 40976,
+      "tags": [
+        "fbasic",
+        "original",
+        "type-in"
+      ],
+      "url": "https://raw.githubusercontent.com/duhubz/MiSTer-TypeIn-Programs/main/games/fbasic/diving-nitanita/original/Diving%20NitaNita.nes"
+    },
+    "games/NES/_Type-Ins/Original/Docking.nes": {
+      "hash": "0d05b3722743b16b447943fe5aefbf4d",
+      "path": "pext",
+      "size": 40976,
+      "tags": [
+        "fbasic",
+        "original",
+        "type-in"
+      ],
+      "url": "https://raw.githubusercontent.com/duhubz/MiSTer-TypeIn-Programs/main/games/fbasic/docking/original/Docking.nes"
+    },
+    "games/NES/_Type-Ins/Original/Driving School.nes": {
+      "hash": "84f8549644656eeff31f15857cf01938",
+      "path": "pext",
+      "size": 40976,
+      "tags": [
+        "fbasic",
+        "original",
+        "type-in"
+      ],
+      "url": "https://raw.githubusercontent.com/duhubz/MiSTer-TypeIn-Programs/main/games/fbasic/driving-school/original/Driving%20School.nes"
+    },
+    "games/NES/_Type-Ins/Original/Dungeon and Mario.nes": {
+      "hash": "69025b99528c0c3aff2ffa548f846ee6",
+      "path": "pext",
+      "size": 40976,
+      "tags": [
+        "fbasic",
+        "original",
+        "type-in"
+      ],
+      "url": "https://raw.githubusercontent.com/duhubz/MiSTer-TypeIn-Programs/main/games/fbasic/dungeon-and-mario/original/Dungeon%20and%20Mario.nes"
+    },
+    "games/NES/_Type-Ins/Original/FLYFLY.nes": {
+      "hash": "8f4531c96b733794e6b2b1220a0c2811",
+      "path": "pext",
+      "size": 40976,
+      "tags": [
+        "fbasic",
+        "original",
+        "type-in"
+      ],
+      "url": "https://raw.githubusercontent.com/duhubz/MiSTer-TypeIn-Programs/main/games/fbasic/flyfly/original/FLYFLY.nes"
+    },
+    "games/NES/_Type-Ins/Original/Famicom Daisakusen Family Basic Hop Game.nes": {
+      "hash": "5a22ecc49ab957aaaeea7fc3ac67488a",
+      "path": "pext",
+      "size": 40976,
+      "tags": [
+        "fbasic",
+        "original",
+        "type-in"
+      ],
+      "url": "https://raw.githubusercontent.com/duhubz/MiSTer-TypeIn-Programs/main/games/fbasic/famicom-hop-game/original/Famicom%20Daisakusen%20Family%20Basic%20Hop%20Game.nes"
+    },
+    "games/NES/_Type-Ins/Original/Famicom Daisakusen Family Basic Step Game.nes": {
+      "hash": "82e93b26d121eac25a4d9c3bc94b326d",
+      "path": "pext",
+      "size": 40976,
+      "tags": [
+        "fbasic",
+        "original",
+        "type-in"
+      ],
+      "url": "https://raw.githubusercontent.com/duhubz/MiSTer-TypeIn-Programs/main/games/fbasic/famicom-step-game/original/Famicom%20Daisakusen%20Family%20Basic%20Step%20Game.nes"
+    },
+    "games/NES/_Type-Ins/Original/Fighter Fly Land.nes": {
+      "hash": "c562be7965b353b023a7379296b72294",
+      "path": "pext",
+      "size": 40976,
+      "tags": [
+        "fbasic",
+        "original",
+        "type-in"
+      ],
+      "url": "https://raw.githubusercontent.com/duhubz/MiSTer-TypeIn-Programs/main/games/fbasic/fighter-fly-land/original/Fighter%20Fly%20Land.nes"
+    },
+    "games/NES/_Type-Ins/Original/Flak Game.nes": {
+      "hash": "468a8718ff9cc315ef1c6552c761a6f9",
+      "path": "pext",
+      "size": 40976,
+      "tags": [
+        "fbasic",
+        "original",
+        "type-in"
+      ],
+      "url": "https://raw.githubusercontent.com/duhubz/MiSTer-TypeIn-Programs/main/games/fbasic/flak-game/original/Flak%20Game.nes"
+    },
+    "games/NES/_Type-Ins/Original/Fruit Panic.nes": {
+      "hash": "faf59e5123183175f805b6f844f826a8",
+      "path": "pext",
+      "size": 40976,
+      "tags": [
+        "fbasic",
+        "original",
+        "type-in"
+      ],
+      "url": "https://raw.githubusercontent.com/duhubz/MiSTer-TypeIn-Programs/main/games/fbasic/fruit-panic/original/Fruit%20Panic.nes"
+    },
+    "games/NES/_Type-Ins/Original/Full Power Olympic.nes": {
+      "hash": "d4d7c2652dd11c1673be6933c15358c0",
+      "path": "pext",
+      "size": 40976,
+      "tags": [
+        "fbasic",
+        "original",
+        "type-in"
+      ],
+      "url": "https://raw.githubusercontent.com/duhubz/MiSTer-TypeIn-Programs/main/games/fbasic/full-power-olympic/original/Full%20Power%20Olympic.nes"
+    },
+    "games/NES/_Type-Ins/Original/Goal Goal (Bugfixed).nes": {
+      "hash": "378828f86363ec6131abac3c1cac796d",
+      "path": "pext",
+      "size": 40976,
+      "tags": [
+        "fbasic",
+        "bugfixed",
+        "type-in"
+      ],
+      "url": "https://raw.githubusercontent.com/duhubz/MiSTer-TypeIn-Programs/main/games/fbasic/goal-goal/original/Goal%20Goal%20%28Bugfixed%29.nes"
+    },
+    "games/NES/_Type-Ins/Original/Goal Goal.nes": {
+      "hash": "bd35254cfa59e52beaaa73fc11ee90aa",
+      "path": "pext",
+      "size": 40976,
+      "tags": [
+        "fbasic",
+        "original",
+        "type-in"
+      ],
+      "url": "https://raw.githubusercontent.com/duhubz/MiSTer-TypeIn-Programs/main/games/fbasic/goal-goal/original/Goal%20Goal.nes"
+    },
+    "games/NES/_Type-Ins/Original/Heading Volley 2 (Bugfixed).nes": {
+      "hash": "5f649572deccfb9196d9e4ce82878e77",
+      "path": "pext",
+      "size": 40976,
+      "tags": [
+        "fbasic",
+        "bugfixed",
+        "type-in"
+      ],
+      "url": "https://raw.githubusercontent.com/duhubz/MiSTer-TypeIn-Programs/main/games/fbasic/heading-volley-2/original/Heading%20Volley%202%20%28Bugfixed%29.nes"
+    },
+    "games/NES/_Type-Ins/Original/Heading Volley 2.nes": {
+      "hash": "bc6bcd7a6eeacd473c1c741adce53ca5",
+      "path": "pext",
+      "size": 40976,
+      "tags": [
+        "fbasic",
+        "original",
+        "type-in"
+      ],
+      "url": "https://raw.githubusercontent.com/duhubz/MiSTer-TypeIn-Programs/main/games/fbasic/heading-volley-2/original/Heading%20Volley%202.nes"
+    },
+    "games/NES/_Type-Ins/Original/Heading Volley.nes": {
+      "hash": "f6bcd5944beb2ea09710b5a0f83c7c53",
+      "path": "pext",
+      "size": 40976,
+      "tags": [
+        "fbasic",
+        "original",
+        "type-in"
+      ],
+      "url": "https://raw.githubusercontent.com/duhubz/MiSTer-TypeIn-Programs/main/games/fbasic/heading-volley/original/Heading%20Volley.nes"
+    },
+    "games/NES/_Type-Ins/Original/High Speed.nes": {
+      "hash": "454a549a087642e94cfebf7df3ac4258",
+      "path": "pext",
+      "size": 40976,
+      "tags": [
+        "fbasic",
+        "original",
+        "type-in"
+      ],
+      "url": "https://raw.githubusercontent.com/duhubz/MiSTer-TypeIn-Programs/main/games/fbasic/high-speed/original/High%20Speed.nes"
+    },
+    "games/NES/_Type-Ins/Original/Jump Game (Bugfixed).nes": {
+      "hash": "15037aee6a6db7912ba131d148c82cff",
+      "path": "pext",
+      "size": 40976,
+      "tags": [
+        "fbasic",
+        "bugfixed",
+        "type-in"
+      ],
+      "url": "https://raw.githubusercontent.com/duhubz/MiSTer-TypeIn-Programs/main/games/fbasic/jump-game/original/Jump%20Game%20%28Bugfixed%29.nes"
+    },
+    "games/NES/_Type-Ins/Original/Jump Game.nes": {
+      "hash": "d87ae175fe6f984fb0933fb9943d8a82",
+      "path": "pext",
+      "size": 40976,
+      "tags": [
+        "fbasic",
+        "original",
+        "type-in"
+      ],
+      "url": "https://raw.githubusercontent.com/duhubz/MiSTer-TypeIn-Programs/main/games/fbasic/jump-game/original/Jump%20Game.nes"
+    },
+    "games/NES/_Type-Ins/Original/Jumping Mario.nes": {
+      "hash": "76f471a70be131c4e690df677ac402a8",
+      "path": "pext",
+      "size": 40976,
+      "tags": [
+        "fbasic",
+        "original",
+        "type-in"
+      ],
+      "url": "https://raw.githubusercontent.com/duhubz/MiSTer-TypeIn-Programs/main/games/fbasic/jumping-mario/original/Jumping%20Mario.nes"
+    },
+    "games/NES/_Type-Ins/Original/Jumpman.nes": {
+      "hash": "5f097bfa3e2d2e051e4a557ea3a8be8a",
+      "path": "pext",
+      "size": 40976,
+      "tags": [
+        "fbasic",
+        "original",
+        "type-in"
+      ],
+      "url": "https://raw.githubusercontent.com/duhubz/MiSTer-TypeIn-Programs/main/games/fbasic/jumpman/original/Jumpman.nes"
+    },
+    "games/NES/_Type-Ins/Original/Kamegon Buster.nes": {
+      "hash": "41f352fb68d48def0777bc04a6a2c8bb",
+      "path": "pext",
+      "size": 40976,
+      "tags": [
+        "fbasic",
+        "original",
+        "type-in"
+      ],
+      "url": "https://raw.githubusercontent.com/duhubz/MiSTer-TypeIn-Programs/main/games/fbasic/kamegon-buster/original/Kamegon%20Buster.nes"
+    },
+    "games/NES/_Type-Ins/Original/Kawagoe Panic III.nes": {
+      "hash": "5c24abbc7d12f2d54790d02bf7753495",
+      "path": "pext",
+      "size": 40976,
+      "tags": [
+        "fbasic",
+        "original",
+        "type-in"
+      ],
+      "url": "https://raw.githubusercontent.com/duhubz/MiSTer-TypeIn-Programs/main/games/fbasic/kawagoe-panic-iii/original/Kawagoe%20Panic%20III.nes"
+    },
+    "games/NES/_Type-Ins/Original/King of Hayaoshi.nes": {
+      "hash": "daee8d5b71d3302b1bfa58bbddaec671",
+      "path": "pext",
+      "size": 40976,
+      "tags": [
+        "fbasic",
+        "original",
+        "type-in"
+      ],
+      "url": "https://raw.githubusercontent.com/duhubz/MiSTer-TypeIn-Programs/main/games/fbasic/king-of-hayaoshi/original/King%20of%20Hayaoshi.nes"
+    },
+    "games/NES/_Type-Ins/Original/Kudzu Sankai 2.nes": {
+      "hash": "2217b6a9270f22d394ba0797385a45fb",
+      "path": "pext",
+      "size": 40976,
+      "tags": [
+        "fbasic",
+        "original",
+        "type-in"
+      ],
+      "url": "https://raw.githubusercontent.com/duhubz/MiSTer-TypeIn-Programs/main/games/fbasic/kudzu-sankai-2/original/Kudzu%20Sankai%202.nes"
+    },
+    "games/NES/_Type-Ins/Original/Ladys Aerial Swimming (Bugfixed).nes": {
+      "hash": "9cd72c7b839cea8f284f2c96d3a233e5",
+      "path": "pext",
+      "size": 40976,
+      "tags": [
+        "fbasic",
+        "bugfixed",
+        "type-in"
+      ],
+      "url": "https://raw.githubusercontent.com/duhubz/MiSTer-TypeIn-Programs/main/games/fbasic/ladys-aerial-swimming/original/Ladys%20Aerial%20Swimming%20%28Bugfixed%29.nes"
+    },
+    "games/NES/_Type-Ins/Original/Ladys Aerial Swimming.nes": {
+      "hash": "8ca309924d2aebaa05f19d03514373c8",
+      "path": "pext",
+      "size": 40976,
+      "tags": [
+        "fbasic",
+        "original",
+        "type-in"
+      ],
+      "url": "https://raw.githubusercontent.com/duhubz/MiSTer-TypeIn-Programs/main/games/fbasic/ladys-aerial-swimming/original/Ladys%20Aerial%20Swimming.nes"
+    },
+    "games/NES/_Type-Ins/Original/Last Fight.nes": {
+      "hash": "b044f57772f8231ae4570eec27cb8a88",
+      "path": "pext",
+      "size": 40976,
+      "tags": [
+        "fbasic",
+        "original",
+        "type-in"
+      ],
+      "url": "https://raw.githubusercontent.com/duhubz/MiSTer-TypeIn-Programs/main/games/fbasic/last-fight/original/Last%20Fight.nes"
+    },
+    "games/NES/_Type-Ins/Original/Let Out.nes": {
+      "hash": "c40b18ed4dfa51216633fe26af4569d2",
+      "path": "pext",
+      "size": 40976,
+      "tags": [
+        "fbasic",
+        "original",
+        "type-in"
+      ],
+      "url": "https://raw.githubusercontent.com/duhubz/MiSTer-TypeIn-Programs/main/games/fbasic/let-out/original/Let%20Out.nes"
+    },
+    "games/NES/_Type-Ins/Original/Marble Wars 2.nes": {
+      "hash": "f932e001679121983cc32e72837e560c",
+      "path": "pext",
+      "size": 40976,
+      "tags": [
+        "fbasic",
+        "original",
+        "type-in"
+      ],
+      "url": "https://raw.githubusercontent.com/duhubz/MiSTer-TypeIn-Programs/main/games/fbasic/marble-wars-2/original/Marble%20Wars%202.nes"
+    },
+    "games/NES/_Type-Ins/Original/Mario in China.nes": {
+      "hash": "6cbe87fc26434bc49b186b34779b5618",
+      "path": "pext",
+      "size": 40976,
+      "tags": [
+        "fbasic",
+        "original",
+        "type-in"
+      ],
+      "url": "https://raw.githubusercontent.com/duhubz/MiSTer-TypeIn-Programs/main/games/fbasic/mario-in-china/original/Mario%20in%20China.nes"
+    },
+    "games/NES/_Type-Ins/Original/Marios Transformation Panic.nes": {
+      "hash": "9a7a97490e68a68ffb456e70f1072e7e",
+      "path": "pext",
+      "size": 40976,
+      "tags": [
+        "fbasic",
+        "original",
+        "type-in"
+      ],
+      "url": "https://raw.githubusercontent.com/duhubz/MiSTer-TypeIn-Programs/main/games/fbasic/marios-transformation-panic/original/Marios%20Transformation%20Panic.nes"
+    },
+    "games/NES/_Type-Ins/Original/Maze Game (Bugfixed).nes": {
+      "hash": "c07341dbd0a71cdb005325e79fc8d0f5",
+      "path": "pext",
+      "size": 40976,
+      "tags": [
+        "fbasic",
+        "bugfixed",
+        "type-in"
+      ],
+      "url": "https://raw.githubusercontent.com/duhubz/MiSTer-TypeIn-Programs/main/games/fbasic/maze-game/original/Maze%20Game%20%28Bugfixed%29.nes"
+    },
+    "games/NES/_Type-Ins/Original/Maze Game.nes": {
+      "hash": "acd662547179f73bbdd11cd753d18810",
+      "path": "pext",
+      "size": 40976,
+      "tags": [
+        "fbasic",
+        "original",
+        "type-in"
+      ],
+      "url": "https://raw.githubusercontent.com/duhubz/MiSTer-TypeIn-Programs/main/games/fbasic/maze-game/original/Maze%20Game.nes"
+    },
+    "games/NES/_Type-Ins/Original/Mischievous Crow.nes": {
+      "hash": "d6813244330f03a458dee86729518d9c",
+      "path": "pext",
+      "size": 40976,
+      "tags": [
+        "fbasic",
+        "original",
+        "type-in"
+      ],
+      "url": "https://raw.githubusercontent.com/duhubz/MiSTer-TypeIn-Programs/main/games/fbasic/mischievous-crow/original/Mischievous%20Crow.nes"
+    },
+    "games/NES/_Type-Ins/Original/Moritas Mario.nes": {
+      "hash": "d7f5e5db4c3159695db58c2bdf1f0e11",
+      "path": "pext",
+      "size": 40976,
+      "tags": [
+        "fbasic",
+        "original",
+        "type-in"
+      ],
+      "url": "https://raw.githubusercontent.com/duhubz/MiSTer-TypeIn-Programs/main/games/fbasic/moritas-mario/original/Moritas%20Mario.nes"
+    },
+    "games/NES/_Type-Ins/Original/One and Only Human PART 2.nes": {
+      "hash": "cec06f0a931a7e33d3517efe12f8900f",
+      "path": "pext",
+      "size": 40976,
+      "tags": [
+        "fbasic",
+        "original",
+        "type-in"
+      ],
+      "url": "https://raw.githubusercontent.com/duhubz/MiSTer-TypeIn-Programs/main/games/fbasic/one-and-only-human-2/original/One%20and%20Only%20Human%20PART%202.nes"
+    },
+    "games/NES/_Type-Ins/Original/Othello Panel.nes": {
+      "hash": "d388039eb621177a0a4179bf36ee8875",
+      "path": "pext",
+      "size": 40976,
+      "tags": [
+        "fbasic",
+        "original",
+        "type-in"
+      ],
+      "url": "https://raw.githubusercontent.com/duhubz/MiSTer-TypeIn-Programs/main/games/fbasic/othello-panel/original/Othello%20Panel.nes"
+    },
+    "games/NES/_Type-Ins/Original/Otos.nes": {
+      "hash": "52b34080632709d44822637fdcc86ecd",
+      "path": "pext",
+      "size": 40976,
+      "tags": [
+        "fbasic",
+        "original",
+        "type-in"
+      ],
+      "url": "https://raw.githubusercontent.com/duhubz/MiSTer-TypeIn-Programs/main/games/fbasic/otos/original/Otos.nes"
+    },
+    "games/NES/_Type-Ins/Original/Penguin Fight (Bugfixed).nes": {
+      "hash": "68f7613e2e91be6d40028de6a225948d",
+      "path": "pext",
+      "size": 40976,
+      "tags": [
+        "fbasic",
+        "bugfixed",
+        "type-in"
+      ],
+      "url": "https://raw.githubusercontent.com/duhubz/MiSTer-TypeIn-Programs/main/games/fbasic/penguin-fight/original/Penguin%20Fight%20%28Bugfixed%29.nes"
+    },
+    "games/NES/_Type-Ins/Original/Penguin Fight.nes": {
+      "hash": "b09f92637695a66c6a4409ae699cc920",
+      "path": "pext",
+      "size": 40976,
+      "tags": [
+        "fbasic",
+        "original",
+        "type-in"
+      ],
+      "url": "https://raw.githubusercontent.com/duhubz/MiSTer-TypeIn-Programs/main/games/fbasic/penguin-fight/original/Penguin%20Fight.nes"
+    },
+    "games/NES/_Type-Ins/Original/Penguins Bar (Bugfixed).nes": {
+      "hash": "c9c91b1eea3f2af0d1d8fd67efbcfc10",
+      "path": "pext",
+      "size": 40976,
+      "tags": [
+        "fbasic",
+        "bugfixed",
+        "type-in"
+      ],
+      "url": "https://raw.githubusercontent.com/duhubz/MiSTer-TypeIn-Programs/main/games/fbasic/penguins-bar/original/Penguins%20Bar%20%28Bugfixed%29.nes"
+    },
+    "games/NES/_Type-Ins/Original/Penguins Bar.nes": {
+      "hash": "b67ae9f760d8085e9425819f1ada818a",
+      "path": "pext",
+      "size": 40976,
+      "tags": [
+        "fbasic",
+        "original",
+        "type-in"
+      ],
+      "url": "https://raw.githubusercontent.com/duhubz/MiSTer-TypeIn-Programs/main/games/fbasic/penguins-bar/original/Penguins%20Bar.nes"
+    },
+    "games/NES/_Type-Ins/Original/Penpens Great Adventure.nes": {
+      "hash": "d8483020d6e5d6c8bed8d09badf6e9ca",
+      "path": "pext",
+      "size": 40976,
+      "tags": [
+        "fbasic",
+        "original",
+        "type-in"
+      ],
+      "url": "https://raw.githubusercontent.com/duhubz/MiSTer-TypeIn-Programs/main/games/fbasic/penpens-great-adventure/original/Penpens%20Great%20Adventure.nes"
+    },
+    "games/NES/_Type-Ins/Original/Reverse.nes": {
+      "hash": "86213fbe25d6dd0f2bf8bbbc354ba2d2",
+      "path": "pext",
+      "size": 40976,
+      "tags": [
+        "fbasic",
+        "original",
+        "type-in"
+      ],
+      "url": "https://raw.githubusercontent.com/duhubz/MiSTer-TypeIn-Programs/main/games/fbasic/reverse/original/Reverse.nes"
+    },
+    "games/NES/_Type-Ins/Original/Soccer Shoot Game.nes": {
+      "hash": "b1321a81a7fd1603a74ebe3088aa210b",
+      "path": "pext",
+      "size": 40976,
+      "tags": [
+        "fbasic",
+        "original",
+        "type-in"
+      ],
+      "url": "https://raw.githubusercontent.com/duhubz/MiSTer-TypeIn-Programs/main/games/fbasic/soccer-shoot-game/original/Soccer%20Shoot%20Game.nes"
+    },
+    "games/NES/_Type-Ins/Original/Space Rocky II (Bugfixed).nes": {
+      "hash": "bf416d3514bfa39c6042d5d9fb203d7b",
+      "path": "pext",
+      "size": 40976,
+      "tags": [
+        "fbasic",
+        "bugfixed",
+        "type-in"
+      ],
+      "url": "https://raw.githubusercontent.com/duhubz/MiSTer-TypeIn-Programs/main/games/fbasic/space-rocky-ii/original/Space%20Rocky%20II%20%28Bugfixed%29.nes"
+    },
+    "games/NES/_Type-Ins/Original/Space Rocky II.nes": {
+      "hash": "afe6cbcce488fc037d9a977ac8ab2699",
+      "path": "pext",
+      "size": 40976,
+      "tags": [
+        "fbasic",
+        "original",
+        "type-in"
+      ],
+      "url": "https://raw.githubusercontent.com/duhubz/MiSTer-TypeIn-Programs/main/games/fbasic/space-rocky-ii/original/Space%20Rocky%20II.nes"
+    },
+    "games/NES/_Type-Ins/Original/Space War.nes": {
+      "hash": "8be3f0f145443d97907d6978dc77b44c",
+      "path": "pext",
+      "size": 40976,
+      "tags": [
+        "fbasic",
+        "original",
+        "type-in"
+      ],
+      "url": "https://raw.githubusercontent.com/duhubz/MiSTer-TypeIn-Programs/main/games/fbasic/space-war/original/Space%20War.nes"
+    },
+    "games/NES/_Type-Ins/Original/Star Dust II.nes": {
+      "hash": "372a0f4f8d50d1ea6051d3d47ad3a66b",
+      "path": "pext",
+      "size": 40976,
+      "tags": [
+        "fbasic",
+        "original",
+        "type-in"
+      ],
+      "url": "https://raw.githubusercontent.com/duhubz/MiSTer-TypeIn-Programs/main/games/fbasic/star-dust-ii/original/Star%20Dust%20II.nes"
+    },
+    "games/NES/_Type-Ins/Original/Star Dust.nes": {
+      "hash": "2e5f8d410b54135dd63256542c66c12f",
+      "path": "pext",
+      "size": 40976,
+      "tags": [
+        "fbasic",
+        "original",
+        "type-in"
+      ],
+      "url": "https://raw.githubusercontent.com/duhubz/MiSTer-TypeIn-Programs/main/games/fbasic/star-dust/original/Star%20Dust.nes"
+    },
+    "games/NES/_Type-Ins/Original/Star Ship Go.nes": {
+      "hash": "af318942212a90d7a663795b347a0454",
+      "path": "pext",
+      "size": 40976,
+      "tags": [
+        "fbasic",
+        "original",
+        "type-in"
+      ],
+      "url": "https://raw.githubusercontent.com/duhubz/MiSTer-TypeIn-Programs/main/games/fbasic/star-ship-go/original/Star%20Ship%20Go.nes"
+    },
+    "games/NES/_Type-Ins/Original/Starchaser.nes": {
+      "hash": "891daac38f4aeaf63f5d9b0da2455757",
+      "path": "pext",
+      "size": 40976,
+      "tags": [
+        "fbasic",
+        "original",
+        "type-in"
+      ],
+      "url": "https://raw.githubusercontent.com/duhubz/MiSTer-TypeIn-Programs/main/games/fbasic/starchaser/original/Starchaser.nes"
+    },
+    "games/NES/_Type-Ins/Original/Trampoline Mario.nes": {
+      "hash": "7fa91765bfc8ed917d6d789fa794dde7",
+      "path": "pext",
+      "size": 40976,
+      "tags": [
+        "fbasic",
+        "original",
+        "type-in"
+      ],
+      "url": "https://raw.githubusercontent.com/duhubz/MiSTer-TypeIn-Programs/main/games/fbasic/trampoline-mario/original/Trampoline%20Mario.nes"
+    },
+    "games/NES/_Type-Ins/Original/Turn.nes": {
+      "hash": "ea859517bd6490cb6df84e76d03b7ff4",
+      "path": "pext",
+      "size": 40976,
+      "tags": [
+        "fbasic",
+        "original",
+        "type-in"
+      ],
+      "url": "https://raw.githubusercontent.com/duhubz/MiSTer-TypeIn-Programs/main/games/fbasic/turn/original/Turn.nes"
+    },
+    "games/NES/_Type-Ins/Original/War Game (Bugfixed).nes": {
+      "hash": "8665795df204923a2faf5732783b4aa4",
+      "path": "pext",
+      "size": 40976,
+      "tags": [
+        "fbasic",
+        "bugfixed",
+        "type-in"
+      ],
+      "url": "https://raw.githubusercontent.com/duhubz/MiSTer-TypeIn-Programs/main/games/fbasic/war-game/original/War%20Game%20%28Bugfixed%29.nes"
+    },
+    "games/NES/_Type-Ins/Original/War Game.nes": {
+      "hash": "71b99f236ece2e712657cce79b496b57",
+      "path": "pext",
+      "size": 40976,
+      "tags": [
+        "fbasic",
+        "original",
+        "type-in"
+      ],
+      "url": "https://raw.githubusercontent.com/duhubz/MiSTer-TypeIn-Programs/main/games/fbasic/war-game/original/War%20Game.nes"
+    },
+    "games/NES/_Type-Ins/Original/Well of Alka.nes": {
+      "hash": "d498855d84245a485ce0de33cb93cc8f",
+      "path": "pext",
+      "size": 40976,
+      "tags": [
+        "fbasic",
+        "original",
+        "type-in"
+      ],
+      "url": "https://raw.githubusercontent.com/duhubz/MiSTer-TypeIn-Programs/main/games/fbasic/well-of-alka/original/Well%20of%20Alka.nes"
+    },
+    "games/NES/_Type-Ins/Original/Window Wiping Panic.nes": {
+      "hash": "f758e041a18a4418abbbc40395a4e2ce",
+      "path": "pext",
+      "size": 40976,
+      "tags": [
+        "fbasic",
+        "original",
+        "type-in"
+      ],
+      "url": "https://raw.githubusercontent.com/duhubz/MiSTer-TypeIn-Programs/main/games/fbasic/window-wiping-panic/original/Window%20Wiping%20Panic.nes"
+    },
+    "games/NES/_Type-Ins/Original/Zoku Kikaikaikai.nes": {
+      "hash": "6de64485dc3c7d801ec4b84b95a7afa8",
+      "path": "pext",
+      "size": 40976,
+      "tags": [
+        "fbasic",
+        "original",
+        "type-in"
+      ],
+      "url": "https://raw.githubusercontent.com/duhubz/MiSTer-TypeIn-Programs/main/games/fbasic/zoku-kikaikaikai/original/Zoku%20Kikaikaikai.nes"
+    },
+    "games/PC6001/_Type-Ins/MiSTer Edition/3-D Fighter.p6t": {
+      "hash": "659c9a2ef3718cfd8cfd945b82e8a83b",
+      "path": "pext",
+      "size": 3279,
+      "tags": [
+        "pc6001",
+        "mister",
+        "type-in"
+      ],
+      "url": "https://raw.githubusercontent.com/duhubz/MiSTer-TypeIn-Programs/main/games/pc6001/3d-fighter/mister/3-D%20Fighter.p6t"
+    },
+    "games/PC6001/_Type-Ins/MiSTer Edition/Bees.p6t": {
+      "hash": "023d0189da4b5381baa81a0800cdeb90",
+      "path": "pext",
+      "size": 1185,
+      "tags": [
+        "pc6001",
+        "mister",
+        "type-in"
+      ],
+      "url": "https://raw.githubusercontent.com/duhubz/MiSTer-TypeIn-Programs/main/games/pc6001/bees/mister/Bees.p6t"
+    },
+    "games/PC6001/_Type-Ins/MiSTer Edition/Crush Circles.p6t": {
+      "hash": "d23f6ee33aac9d3dbb3f0f416576a426",
+      "path": "pext",
+      "size": 4646,
+      "tags": [
+        "pc6001",
+        "mister",
+        "type-in"
+      ],
+      "url": "https://raw.githubusercontent.com/duhubz/MiSTer-TypeIn-Programs/main/games/pc6001/crush-circles/mister/Crush%20Circles.p6t"
+    },
+    "games/PC6001/_Type-Ins/MiSTer Edition/Galaxy Wars.p6t": {
+      "hash": "47348e8fed8dd21bb0853d69f4de92bf",
+      "path": "pext",
+      "size": 4089,
+      "tags": [
+        "pc6001",
+        "mister",
+        "type-in"
+      ],
+      "url": "https://raw.githubusercontent.com/duhubz/MiSTer-TypeIn-Programs/main/games/pc6001/galaxy-wars/mister/Galaxy%20Wars.p6t"
+    },
+    "games/PC6001/_Type-Ins/MiSTer Edition/Magic Hand.p6t": {
+      "hash": "e9c55914ba1e56013243c8ebe86664da",
+      "path": "pext",
+      "size": 866,
+      "tags": [
+        "pc6001",
+        "mister",
+        "type-in"
+      ],
+      "url": "https://raw.githubusercontent.com/duhubz/MiSTer-TypeIn-Programs/main/games/pc6001/magic-hand/mister/Magic%20Hand.p6t"
+    },
+    "games/PC6001/_Type-Ins/MiSTer Edition/Mosquito.p6t": {
+      "hash": "7dffd86cbd8bfbb78c48571ee590bbfd",
+      "path": "pext",
+      "size": 3153,
+      "tags": [
+        "pc6001",
+        "mister",
+        "type-in"
+      ],
+      "url": "https://raw.githubusercontent.com/duhubz/MiSTer-TypeIn-Programs/main/games/pc6001/mosquito/mister/Mosquito.p6t"
+    },
+    "games/PC6001/_Type-Ins/MiSTer Edition/Rocket Journey.p6t": {
+      "hash": "f1d97a3224fc6538b34abfa1692bb80a",
+      "path": "pext",
+      "size": 1674,
+      "tags": [
+        "pc6001",
+        "mister",
+        "type-in"
+      ],
+      "url": "https://raw.githubusercontent.com/duhubz/MiSTer-TypeIn-Programs/main/games/pc6001/rocket-journey/mister/Rocket%20Journey.p6t"
+    },
+    "games/PC6001/_Type-Ins/MiSTer Edition/Tom and Jerry.p6t": {
+      "hash": "2faf860ef88c9ce1cf1ef4eb1cf65fe2",
+      "path": "pext",
+      "size": 2758,
+      "tags": [
+        "pc6001",
+        "mister",
+        "type-in"
+      ],
+      "url": "https://raw.githubusercontent.com/duhubz/MiSTer-TypeIn-Programs/main/games/pc6001/tom-and-jerry/mister/Tom%20and%20Jerry.p6t"
+    },
+    "games/PC6001/_Type-Ins/Original/3-D Fighter.p6t": {
+      "hash": "3c42657e568f2e41bcc9aa79415f8545",
+      "path": "pext",
+      "size": 2740,
+      "tags": [
+        "pc6001",
+        "original",
+        "type-in"
+      ],
+      "url": "https://raw.githubusercontent.com/duhubz/MiSTer-TypeIn-Programs/main/games/pc6001/3d-fighter/original/3-D%20Fighter.p6t"
+    },
+    "games/PC6001/_Type-Ins/Original/Bees.p6t": {
+      "hash": "3d9c7bd80745caf2d6a00dd28d82a494",
+      "path": "pext",
+      "size": 503,
+      "tags": [
+        "pc6001",
+        "original",
+        "type-in"
+      ],
+      "url": "https://raw.githubusercontent.com/duhubz/MiSTer-TypeIn-Programs/main/games/pc6001/bees/original/Bees.p6t"
+    },
+    "games/PC6001/_Type-Ins/Original/Crush Circles.p6t": {
+      "hash": "438be1713af39e66e677456a950799d0",
+      "path": "pext",
+      "size": 4092,
+      "tags": [
+        "pc6001",
+        "original",
+        "type-in"
+      ],
+      "url": "https://raw.githubusercontent.com/duhubz/MiSTer-TypeIn-Programs/main/games/pc6001/crush-circles/original/Crush%20Circles.p6t"
+    },
+    "games/PC6001/_Type-Ins/Original/Galaxy Wars.p6t": {
+      "hash": "62e765638ed705f42ca3a0321738204e",
+      "path": "pext",
+      "size": 3597,
+      "tags": [
+        "pc6001",
+        "original",
+        "type-in"
+      ],
+      "url": "https://raw.githubusercontent.com/duhubz/MiSTer-TypeIn-Programs/main/games/pc6001/galaxy-wars/original/Galaxy%20Wars.p6t"
+    },
+    "games/PC6001/_Type-Ins/Original/Magic Hand.p6t": {
+      "hash": "39dacde1654b418ae6b2f7c7a82d3f69",
+      "path": "pext",
+      "size": 415,
+      "tags": [
+        "pc6001",
+        "original",
+        "type-in"
+      ],
+      "url": "https://raw.githubusercontent.com/duhubz/MiSTer-TypeIn-Programs/main/games/pc6001/magic-hand/original/Magic%20Hand.p6t"
+    },
+    "games/PC6001/_Type-Ins/Original/Mosquito (Bugfixed).p6t": {
+      "hash": "fe250c03895d281226742d8a614a02a8",
+      "path": "pext",
+      "size": 2383,
+      "tags": [
+        "pc6001",
+        "bugfixed",
+        "type-in"
+      ],
+      "url": "https://raw.githubusercontent.com/duhubz/MiSTer-TypeIn-Programs/main/games/pc6001/mosquito/original/Mosquito%20%28Bugfixed%29.p6t"
+    },
+    "games/PC6001/_Type-Ins/Original/Mosquito.p6t": {
+      "hash": "7b5bd1170ed3a066756a80fac7d96ea8",
+      "path": "pext",
+      "size": 2386,
+      "tags": [
+        "pc6001",
+        "original",
+        "type-in"
+      ],
+      "url": "https://raw.githubusercontent.com/duhubz/MiSTer-TypeIn-Programs/main/games/pc6001/mosquito/original/Mosquito.p6t"
+    },
+    "games/PC6001/_Type-Ins/Original/Rocket Journey.p6t": {
+      "hash": "309cb68ad58d1895df57cb5c0a086893",
+      "path": "pext",
+      "size": 509,
+      "tags": [
+        "pc6001",
+        "original",
+        "type-in"
+      ],
+      "url": "https://raw.githubusercontent.com/duhubz/MiSTer-TypeIn-Programs/main/games/pc6001/rocket-journey/original/Rocket%20Journey.p6t"
+    },
+    "games/PC6001/_Type-Ins/Original/Tom and Jerry.p6t": {
+      "hash": "0af0085c5760edbba663c9163d20f299",
+      "path": "pext",
+      "size": 2223,
+      "tags": [
+        "pc6001",
+        "original",
+        "type-in"
+      ],
+      "url": "https://raw.githubusercontent.com/duhubz/MiSTer-TypeIn-Programs/main/games/pc6001/tom-and-jerry/original/Tom%20and%20Jerry.p6t"
+    },
+    "games/PC8001/_Type-Ins/MiSTer Edition/2001 Car Race.t88": {
+      "hash": "bf2a1e65ceb210262114a1e2836f8557",
+      "path": "pext",
+      "size": 1382,
+      "tags": [
+        "pc8001",
+        "mister",
+        "type-in"
+      ],
+      "url": "https://raw.githubusercontent.com/duhubz/MiSTer-TypeIn-Programs/main/games/pc8001/2001-car-race/mister/2001%20Car%20Race.t88"
+    },
+    "games/PC8001/_Type-Ins/MiSTer Edition/Alien.t88": {
+      "hash": "5ea59f4983f2c36b468f08575b889f88",
+      "path": "pext",
+      "size": 3203,
+      "tags": [
+        "pc8001",
+        "mister",
+        "type-in"
+      ],
+      "url": "https://raw.githubusercontent.com/duhubz/MiSTer-TypeIn-Programs/main/games/pc8001/alien/mister/Alien.t88"
+    },
+    "games/PC8001/_Type-Ins/MiSTer Edition/Ball Point.t88": {
+      "hash": "a3053ec7e980e1265529383dc8866aca",
+      "path": "pext",
+      "size": 3170,
+      "tags": [
+        "pc8001",
+        "mister",
+        "type-in"
+      ],
+      "url": "https://raw.githubusercontent.com/duhubz/MiSTer-TypeIn-Programs/main/games/pc8001/ball-point/mister/Ball%20Point.t88"
+    },
+    "games/PC8001/_Type-Ins/MiSTer Edition/Donkey Command.t88": {
+      "hash": "12787ac4791663ac5a47faac3671711f",
+      "path": "pext",
+      "size": 22635,
+      "tags": [
+        "pc8001",
+        "mister",
+        "type-in"
+      ],
+      "url": "https://raw.githubusercontent.com/duhubz/MiSTer-TypeIn-Programs/main/games/pc8001/donkey-command/mister/Donkey%20Command.t88"
+    },
+    "games/PC8001/_Type-Ins/MiSTer Edition/Eat Eat.t88": {
+      "hash": "18e95f7b7255605de124a04934a1680e",
+      "path": "pext",
+      "size": 1457,
+      "tags": [
+        "pc8001",
+        "mister",
+        "type-in"
+      ],
+      "url": "https://raw.githubusercontent.com/duhubz/MiSTer-TypeIn-Programs/main/games/pc8001/eat-eat/mister/Eat%20Eat.t88"
+    },
+    "games/PC8001/_Type-Ins/MiSTer Edition/Fighter.t88": {
+      "hash": "08b7defd1ecf2191b7429c5151262a87",
+      "path": "pext",
+      "size": 1742,
+      "tags": [
+        "pc8001",
+        "mister",
+        "type-in"
+      ],
+      "url": "https://raw.githubusercontent.com/duhubz/MiSTer-TypeIn-Programs/main/games/pc8001/fighter/mister/Fighter.t88"
+    },
+    "games/PC8001/_Type-Ins/MiSTer Edition/Fire Bug.t88": {
+      "hash": "3d8631d30628b2c3245406dc0148f7a9",
+      "path": "pext",
+      "size": 9686,
+      "tags": [
+        "pc8001",
+        "mister",
+        "type-in"
+      ],
+      "url": "https://raw.githubusercontent.com/duhubz/MiSTer-TypeIn-Programs/main/games/pc8001/fire-bug/mister/Fire%20Bug.t88"
+    },
+    "games/PC8001/_Type-Ins/MiSTer Edition/Missile and Missile.t88": {
+      "hash": "4c1228a402a4d939d24c8b77b90f6be7",
+      "path": "pext",
+      "size": 3018,
+      "tags": [
+        "pc8001",
+        "mister",
+        "type-in"
+      ],
+      "url": "https://raw.githubusercontent.com/duhubz/MiSTer-TypeIn-Programs/main/games/pc8001/missile-and-missile/mister/Missile%20and%20Missile.t88"
+    },
+    "games/PC8001/_Type-Ins/MiSTer Edition/Right Right.t88": {
+      "hash": "042aad6be1b76d79e31485ac6ed21ad1",
+      "path": "pext",
+      "size": 2247,
+      "tags": [
+        "pc8001",
+        "mister",
+        "type-in"
+      ],
+      "url": "https://raw.githubusercontent.com/duhubz/MiSTer-TypeIn-Programs/main/games/pc8001/right-right/mister/Right%20Right.t88"
+    },
+    "games/PC8001/_Type-Ins/MiSTer Edition/Star Wars Fight.t88": {
+      "hash": "6efc2d7d5e9d1d9da3e3ffce9feedf0a",
+      "path": "pext",
+      "size": 3166,
+      "tags": [
+        "pc8001",
+        "mister",
+        "type-in"
+      ],
+      "url": "https://raw.githubusercontent.com/duhubz/MiSTer-TypeIn-Programs/main/games/pc8001/star-wars-fight/mister/Star%20Wars%20Fight.t88"
+    },
+    "games/PC8001/_Type-Ins/MiSTer Edition/Tesuto.t88": {
+      "hash": "c3f9c8586c3724455b0469d6b61bbeed",
+      "path": "pext",
+      "size": 2042,
+      "tags": [
+        "pc8001",
+        "mister",
+        "type-in"
+      ],
+      "url": "https://raw.githubusercontent.com/duhubz/MiSTer-TypeIn-Programs/main/games/pc8001/tesuto/mister/Tesuto.t88"
+    },
+    "games/PC8001/_Type-Ins/MiSTer Edition/The 29.t88": {
+      "hash": "a7b735a5c357ddaa222695bf41a6c062",
+      "path": "pext",
+      "size": 6020,
+      "tags": [
+        "pc8001",
+        "mister",
+        "type-in"
+      ],
+      "url": "https://raw.githubusercontent.com/duhubz/MiSTer-TypeIn-Programs/main/games/pc8001/the-29/mister/The%2029.t88"
+    },
+    "games/PC8001/_Type-Ins/MiSTer Edition/The Thunder.t88": {
+      "hash": "23c50771723e611348296c7ac923b4e1",
+      "path": "pext",
+      "size": 2618,
+      "tags": [
+        "pc8001",
+        "mister",
+        "type-in"
+      ],
+      "url": "https://raw.githubusercontent.com/duhubz/MiSTer-TypeIn-Programs/main/games/pc8001/the-thunder/mister/The%20Thunder.t88"
+    },
+    "games/PC8001/_Type-Ins/MiSTer Edition/Thief.t88": {
+      "hash": "260e853654616d9771b45dfcda0448c8",
+      "path": "pext",
+      "size": 4290,
+      "tags": [
+        "pc8001",
+        "mister",
+        "type-in"
+      ],
+      "url": "https://raw.githubusercontent.com/duhubz/MiSTer-TypeIn-Programs/main/games/pc8001/thief/mister/Thief.t88"
+    },
+    "games/PC8001/_Type-Ins/MiSTer Edition/Vixiv.t88": {
+      "hash": "089e10df59f20402b3f99d95742ac36d",
+      "path": "pext",
+      "size": 1571,
+      "tags": [
+        "pc8001",
+        "mister",
+        "type-in"
+      ],
+      "url": "https://raw.githubusercontent.com/duhubz/MiSTer-TypeIn-Programs/main/games/pc8001/vixiv/mister/Vixiv.t88"
+    },
+    "games/PC8001/_Type-Ins/MiSTer Edition/Warp Door.t88": {
+      "hash": "a74678d8dbe68ec87d9d25acb0287b39",
+      "path": "pext",
+      "size": 6230,
+      "tags": [
+        "pc8001",
+        "mister",
+        "type-in"
+      ],
+      "url": "https://raw.githubusercontent.com/duhubz/MiSTer-TypeIn-Programs/main/games/pc8001/warp-door/mister/Warp%20Door.t88"
+    },
+    "games/PC8001/_Type-Ins/MiSTer Edition/Wave.t88": {
+      "hash": "240c1dfb9ca2cefe35360e46836c5bb4",
+      "path": "pext",
+      "size": 2028,
+      "tags": [
+        "pc8001",
+        "mister",
+        "type-in"
+      ],
+      "url": "https://raw.githubusercontent.com/duhubz/MiSTer-TypeIn-Programs/main/games/pc8001/wave/mister/Wave.t88"
+    },
+    "games/PC8001/_Type-Ins/Original/2001 Car Race.t88": {
+      "hash": "e019d26b5e38d21867d9355a07383438",
+      "path": "pext",
+      "size": 705,
+      "tags": [
+        "pc8001",
+        "original",
+        "type-in"
+      ],
+      "url": "https://raw.githubusercontent.com/duhubz/MiSTer-TypeIn-Programs/main/games/pc8001/2001-car-race/original/2001%20Car%20Race.t88"
+    },
+    "games/PC8001/_Type-Ins/Original/Alien.t88": {
+      "hash": "27d0eda42dfd2de35de93eb49d36df92",
+      "path": "pext",
+      "size": 2704,
+      "tags": [
+        "pc8001",
+        "original",
+        "type-in"
+      ],
+      "url": "https://raw.githubusercontent.com/duhubz/MiSTer-TypeIn-Programs/main/games/pc8001/alien/original/Alien.t88"
+    },
+    "games/PC8001/_Type-Ins/Original/Ball Point.t88": {
+      "hash": "ee3a9dde02c5808d78e717b172725e2b",
+      "path": "pext",
+      "size": 2836,
+      "tags": [
+        "pc8001",
+        "original",
+        "type-in"
+      ],
+      "url": "https://raw.githubusercontent.com/duhubz/MiSTer-TypeIn-Programs/main/games/pc8001/ball-point/original/Ball%20Point.t88"
+    },
+    "games/PC8001/_Type-Ins/Original/Donkey Command (Bugfixed).t88": {
+      "hash": "ef81cd97e3e6b2a86e33fc952e0bf549",
+      "path": "pext",
+      "size": 22889,
+      "tags": [
+        "pc8001",
+        "bugfixed",
+        "type-in"
+      ],
+      "url": "https://raw.githubusercontent.com/duhubz/MiSTer-TypeIn-Programs/main/games/pc8001/donkey-command/original/Donkey%20Command%20%28Bugfixed%29.t88"
+    },
+    "games/PC8001/_Type-Ins/Original/Donkey Command.t88": {
+      "hash": "61b2c4feca0389cf03483f557bdae178",
+      "path": "pext",
+      "size": 22708,
+      "tags": [
+        "pc8001",
+        "original",
+        "type-in"
+      ],
+      "url": "https://raw.githubusercontent.com/duhubz/MiSTer-TypeIn-Programs/main/games/pc8001/donkey-command/original/Donkey%20Command.t88"
+    },
+    "games/PC8001/_Type-Ins/Original/Eat Eat (Bugfixed).t88": {
+      "hash": "001ba31368d4984c1eec294d2859208e",
+      "path": "pext",
+      "size": 724,
+      "tags": [
+        "pc8001",
+        "bugfixed",
+        "type-in"
+      ],
+      "url": "https://raw.githubusercontent.com/duhubz/MiSTer-TypeIn-Programs/main/games/pc8001/eat-eat/original/Eat%20Eat%20%28Bugfixed%29.t88"
+    },
+    "games/PC8001/_Type-Ins/Original/Eat Eat.t88": {
+      "hash": "d2990f3add0aae1f80370626bb8e5c97",
+      "path": "pext",
+      "size": 724,
+      "tags": [
+        "pc8001",
+        "original",
+        "type-in"
+      ],
+      "url": "https://raw.githubusercontent.com/duhubz/MiSTer-TypeIn-Programs/main/games/pc8001/eat-eat/original/Eat%20Eat.t88"
+    },
+    "games/PC8001/_Type-Ins/Original/Fighter (Bugfixed).t88": {
+      "hash": "3ad32bfb5f2c73c7103bd69d58154405",
+      "path": "pext",
+      "size": 1110,
+      "tags": [
+        "pc8001",
+        "bugfixed",
+        "type-in"
+      ],
+      "url": "https://raw.githubusercontent.com/duhubz/MiSTer-TypeIn-Programs/main/games/pc8001/fighter/original/Fighter%20%28Bugfixed%29.t88"
+    },
+    "games/PC8001/_Type-Ins/Original/Fighter.t88": {
+      "hash": "f90590d3206b63148d01ed0c9799d86b",
+      "path": "pext",
+      "size": 1057,
+      "tags": [
+        "pc8001",
+        "original",
+        "type-in"
+      ],
+      "url": "https://raw.githubusercontent.com/duhubz/MiSTer-TypeIn-Programs/main/games/pc8001/fighter/original/Fighter.t88"
+    },
+    "games/PC8001/_Type-Ins/Original/Fire Bug.t88": {
+      "hash": "7cefcedad316250a279ddc0a032fea27",
+      "path": "pext",
+      "size": 8971,
+      "tags": [
+        "pc8001",
+        "original",
+        "type-in"
+      ],
+      "url": "https://raw.githubusercontent.com/duhubz/MiSTer-TypeIn-Programs/main/games/pc8001/fire-bug/original/Fire%20Bug.t88"
+    },
+    "games/PC8001/_Type-Ins/Original/Missile and Missile.t88": {
+      "hash": "47db69b946dcae46bf7e40e619258ef8",
+      "path": "pext",
+      "size": 2678,
+      "tags": [
+        "pc8001",
+        "original",
+        "type-in"
+      ],
+      "url": "https://raw.githubusercontent.com/duhubz/MiSTer-TypeIn-Programs/main/games/pc8001/missile-and-missile/original/Missile%20and%20Missile.t88"
+    },
+    "games/PC8001/_Type-Ins/Original/Right Right.t88": {
+      "hash": "5202824fe4f2ea1e4bf1cbd6fcbf3fa3",
+      "path": "pext",
+      "size": 1515,
+      "tags": [
+        "pc8001",
+        "original",
+        "type-in"
+      ],
+      "url": "https://raw.githubusercontent.com/duhubz/MiSTer-TypeIn-Programs/main/games/pc8001/right-right/original/Right%20Right.t88"
+    },
+    "games/PC8001/_Type-Ins/Original/Star Wars Fight.t88": {
+      "hash": "448a3a829561752cb20861574582c7a1",
+      "path": "pext",
+      "size": 2705,
+      "tags": [
+        "pc8001",
+        "original",
+        "type-in"
+      ],
+      "url": "https://raw.githubusercontent.com/duhubz/MiSTer-TypeIn-Programs/main/games/pc8001/star-wars-fight/original/Star%20Wars%20Fight.t88"
+    },
+    "games/PC8001/_Type-Ins/Original/Tesuto.t88": {
+      "hash": "e13a3cec49f43825a8fe0fdd13ab7eac",
+      "path": "pext",
+      "size": 1673,
+      "tags": [
+        "pc8001",
+        "original",
+        "type-in"
+      ],
+      "url": "https://raw.githubusercontent.com/duhubz/MiSTer-TypeIn-Programs/main/games/pc8001/tesuto/original/Tesuto.t88"
+    },
+    "games/PC8001/_Type-Ins/Original/The 29 (Bugfixed).t88": {
+      "hash": "3d05357f99717b6cb71e57c9f3789c15",
+      "path": "pext",
+      "size": 5365,
+      "tags": [
+        "pc8001",
+        "bugfixed",
+        "type-in"
+      ],
+      "url": "https://raw.githubusercontent.com/duhubz/MiSTer-TypeIn-Programs/main/games/pc8001/the-29/original/The%2029%20%28Bugfixed%29.t88"
+    },
+    "games/PC8001/_Type-Ins/Original/The 29.t88": {
+      "hash": "e47cd6e030d5c7bd153d44371f6b78de",
+      "path": "pext",
+      "size": 5364,
+      "tags": [
+        "pc8001",
+        "original",
+        "type-in"
+      ],
+      "url": "https://raw.githubusercontent.com/duhubz/MiSTer-TypeIn-Programs/main/games/pc8001/the-29/original/The%2029.t88"
+    },
+    "games/PC8001/_Type-Ins/Original/The Thunder.t88": {
+      "hash": "57930e0a07c0905630ca79b23d01b79d",
+      "path": "pext",
+      "size": 2142,
+      "tags": [
+        "pc8001",
+        "original",
+        "type-in"
+      ],
+      "url": "https://raw.githubusercontent.com/duhubz/MiSTer-TypeIn-Programs/main/games/pc8001/the-thunder/original/The%20Thunder.t88"
+    },
+    "games/PC8001/_Type-Ins/Original/Thief.t88": {
+      "hash": "0b118c2c4041588d24b342a2cc82fa36",
+      "path": "pext",
+      "size": 3712,
+      "tags": [
+        "pc8001",
+        "original",
+        "type-in"
+      ],
+      "url": "https://raw.githubusercontent.com/duhubz/MiSTer-TypeIn-Programs/main/games/pc8001/thief/original/Thief.t88"
+    },
+    "games/PC8001/_Type-Ins/Original/Vixiv (Bugfixed).t88": {
+      "hash": "a541d8a90f6923ec86d67f87176a42d0",
+      "path": "pext",
+      "size": 981,
+      "tags": [
+        "pc8001",
+        "bugfixed",
+        "type-in"
+      ],
+      "url": "https://raw.githubusercontent.com/duhubz/MiSTer-TypeIn-Programs/main/games/pc8001/vixiv/original/Vixiv%20%28Bugfixed%29.t88"
+    },
+    "games/PC8001/_Type-Ins/Original/Vixiv.t88": {
+      "hash": "7a503b1e31277974dd5124ba5963c938",
+      "path": "pext",
+      "size": 984,
+      "tags": [
+        "pc8001",
+        "original",
+        "type-in"
+      ],
+      "url": "https://raw.githubusercontent.com/duhubz/MiSTer-TypeIn-Programs/main/games/pc8001/vixiv/original/Vixiv.t88"
+    },
+    "games/PC8001/_Type-Ins/Original/Warp Door (Bugfixed).t88": {
+      "hash": "7b0f9c5b641192afb1f9ca2b88187767",
+      "path": "pext",
+      "size": 5682,
+      "tags": [
+        "pc8001",
+        "bugfixed",
+        "type-in"
+      ],
+      "url": "https://raw.githubusercontent.com/duhubz/MiSTer-TypeIn-Programs/main/games/pc8001/warp-door/original/Warp%20Door%20%28Bugfixed%29.t88"
+    },
+    "games/PC8001/_Type-Ins/Original/Warp Door.t88": {
+      "hash": "956f3307a92cb6ff6c0e0b48a1336308",
+      "path": "pext",
+      "size": 5680,
+      "tags": [
+        "pc8001",
+        "original",
+        "type-in"
+      ],
+      "url": "https://raw.githubusercontent.com/duhubz/MiSTer-TypeIn-Programs/main/games/pc8001/warp-door/original/Warp%20Door.t88"
+    },
+    "games/PC8001/_Type-Ins/Original/Wave.t88": {
+      "hash": "56714ca690cb8e9b1807618104682717",
+      "path": "pext",
+      "size": 1231,
+      "tags": [
+        "pc8001",
+        "original",
+        "type-in"
+      ],
+      "url": "https://raw.githubusercontent.com/duhubz/MiSTer-TypeIn-Programs/main/games/pc8001/wave/original/Wave.t88"
+    }
+  },
+  "folders": {
+    "games": {
+      "path": "pext"
+    },
+    "games/FM-7": {
+      "path": "pext"
+    },
+    "games/FM-7/_Type-Ins": {
+      "path": "pext"
+    },
+    "games/FM-7/_Type-Ins/MiSTer Edition": {
+      "path": "pext"
+    },
+    "games/FM-7/_Type-Ins/Original": {
+      "path": "pext"
+    },
+    "games/NES": {
+      "path": "pext"
+    },
+    "games/NES/_Type-Ins": {
+      "path": "pext"
+    },
+    "games/NES/_Type-Ins/MiSTer Edition": {
+      "path": "pext"
+    },
+    "games/NES/_Type-Ins/Original": {
+      "path": "pext"
+    },
+    "games/PC6001": {
+      "path": "pext"
+    },
+    "games/PC6001/_Type-Ins": {
+      "path": "pext"
+    },
+    "games/PC6001/_Type-Ins/MiSTer Edition": {
+      "path": "pext"
+    },
+    "games/PC6001/_Type-Ins/Original": {
+      "path": "pext"
+    },
+    "games/PC8001": {
+      "path": "pext"
+    },
+    "games/PC8001/_Type-Ins": {
+      "path": "pext"
+    },
+    "games/PC8001/_Type-Ins/MiSTer Edition": {
+      "path": "pext"
+    },
+    "games/PC8001/_Type-Ins/Original": {
+      "path": "pext"
+    }
+  },
+  "timestamp": 1797352298,
+  "v": 1
+}
