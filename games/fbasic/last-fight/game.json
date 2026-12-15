@@ -1,0 +1,41 @@
+{
+  "id": "last-fight",
+  "system": "fbasic",
+  "title": "Last Fight",
+  "title_jp": "LAST FIGHT",
+  "author": "Noboru Izakaya",
+  "year": 1985,
+  "source": {
+    "publication": "Micom BASIC",
+    "issue": "August 1985",
+    "preserver": "ximwix",
+    "url": "https://www.gamingalexandria.com/wp/2024/03/last-fight-noboru-izakaya/"
+  },
+  "verification": {
+    "status": "dual-pass-verified",
+    "passes": 2,
+    "audit_clean": true,
+    "cscp_tested": true,
+    "notes": "Dual-pass scan reconstruction audited against Micom BASIC August 1985 listing and ximwix archive; both Original and MiSTer Edition verified in CSCP."
+  },
+  "controls": {
+    "dpad": "Left / Right to rotate ship (8 directions)",
+    "a": "Start Normal Mode (title) / Fire beam (in-game)",
+    "b": "Start Fog Mode (title)",
+    "start": "Replay after Game Over (MiSTer Edition)"
+  },
+  "variants": {
+    "original": {
+      "file": "Last Fight.nes",
+      "sha256": "0c56a03d86f1fd2e410a46481dc254dcafd4a43e0b4c4d6e8979c9581a5400ed",
+      "size": 40976,
+      "description": "Faithful reconstruction of Noboru Izakaya's Micom BASIC listing in self-booting NROM-256 Family BASIC V3 format."
+    },
+    "mister": {
+      "file": "Last Fight.nes",
+      "sha256": "7fc99b8f0f072dc86f008b08400233d9e88d190f75ee720add73fb39430607fa",
+      "size": 40976,
+      "description": "Adds a 2-page English intro screen, translates remaining enemy/mode banners to English, and replays cleanly on Start without re-showing the intro."
+    }
+  }
+}

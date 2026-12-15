@@ -1,0 +1,46 @@
+{
+  "id": "goal-goal",
+  "system": "fbasic",
+  "title": "Goal Goal!",
+  "title_jp": "ゴール・ゴール！",
+  "author": "Akira Terai",
+  "year": 1991,
+  "source": {
+    "publication": "Micom BASIC",
+    "issue": "August 1991",
+    "preserver": "ximwix",
+    "url": "https://www.gamingalexandria.com/wp/2023/12/goal-goal-akira-terai/"
+  },
+  "verification": {
+    "status": "dual-pass-verified",
+    "passes": 2,
+    "audit_clean": true,
+    "cscp_tested": true,
+    "notes": "Dual-pass scan reconstruction audited against Micom BASIC August 1991 listing. Bugfixed and MiSTer Edition patch line 210 diagonal GOSUB stack leak (655 RETURN); all three variants verified in CSCP."
+  },
+  "controls": {
+    "dpad": "Move crab up / down / left / right",
+    "a": "Hold when hitting ball for angled shot",
+    "start": "Replay after match ends"
+  },
+  "variants": {
+    "original": {
+      "file": "Goal Goal.nes",
+      "sha256": "faedc96289d0528d2ca3c415bbaf70efd39b77891863d70de29bad0af765473b",
+      "size": 40976,
+      "description": "Faithful reconstruction of Akira Terai's Micom BASIC listing as printed (including line 210 diagonal GOSUB to 220 without RETURN)."
+    },
+    "mister": {
+      "file": "Goal Goal.nes",
+      "sha256": "39e18b6ecec35803ccaa383f84b6b54fc24a7af02ccea9d1722332e60b2f4785",
+      "size": 40976,
+      "description": "Includes the line 210 GOSUB stack-leak fix, adds a 2-page English intro screen, and skips the intro after field initialization and replay."
+    },
+    "bugfixed": {
+      "file": "Goal Goal (Bugfixed).nes",
+      "sha256": "6f0caec06dfbe98314729f191d99fc6ff486321de025395340186cad028f3120",
+      "size": 40976,
+      "description": "Redirects diagonal ON STICK(0) GOSUB targets from 220 to 655 RETURN per archive notes so diagonal inputs do not leak stack frames into an ?OM ERROR."
+    }
+  }
+}

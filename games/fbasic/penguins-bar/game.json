@@ -1,0 +1,45 @@
+{
+  "id": "penguins-bar",
+  "system": "fbasic",
+  "title": "Penguin's Bar",
+  "title_jp": "PENGUIN'S BAR",
+  "author": "Kou Suzuki",
+  "year": 1985,
+  "source": {
+    "publication": "Micom BASIC",
+    "issue": "December 1985",
+    "preserver": "ximwix",
+    "url": "https://www.gamingalexandria.com/wp/2024/10/penguins-bar-kou-suzuki/"
+  },
+  "verification": {
+    "status": "dual-pass-verified",
+    "passes": 2,
+    "audit_clean": true,
+    "cscp_tested": true,
+    "notes": "Dual-pass scan reconstruction audited against Micom BASIC December 1985 listing. Original matches printed scan (blank unprinted box characters and line 6650 score wrap); Bugfixed restores missing GRAPH border/UI glyphs and fixes line 6650 spacing. All three variants verified in CSCP."
+  },
+  "controls": {
+    "dpad": "Left / Right to turn PenPen 90 degrees",
+    "start": "Begin game from title screen"
+  },
+  "variants": {
+    "original": {
+      "file": "Penguins Bar.nes",
+      "sha256": "fd5506978162dc39e05bd603936de45c6665900ff3a088e3234e832e2e611513",
+      "size": 40976,
+      "description": "Faithful reconstruction of Kou Suzuki's Micom BASIC listing as printed (with omitted non-ASCII box border characters and line 6650 spacing)."
+    },
+    "mister": {
+      "file": "Penguins Bar.nes",
+      "sha256": "cddc86204fa699d3d2b07fb4550fd3c3fb687235110bc13d8303c8c45dd3ea07",
+      "size": 40976,
+      "description": "Builds on the Bugfixed listing with a 2-page English intro screen and fixed BUTTON spelling, starting new rounds cleanly without re-showing the intro."
+    },
+    "bugfixed": {
+      "file": "Penguins Bar (Bugfixed).nes",
+      "sha256": "3f1200bb2a051356f9363a1e1ccbe9e94b0204e3204a879bbe9eff384f3d9839",
+      "size": 40976,
+      "description": "Restores the omitted GRAPH border and UI diagram characters (lines 6000/6300/10000) and fixes line 6650 score spacing to match magazine screenshots."
+    }
+  }
+}

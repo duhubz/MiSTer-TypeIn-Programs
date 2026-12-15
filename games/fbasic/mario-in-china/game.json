@@ -1,0 +1,40 @@
+{
+  "id": "mario-in-china",
+  "system": "fbasic",
+  "title": "Mario in China",
+  "title_jp": "マリオ・イン・チャイナ",
+  "author": "Dr. D",
+  "year": 1985,
+  "source": {
+    "publication": "Micom BASIC",
+    "issue": "June 1985",
+    "preserver": "ximwix",
+    "url": "https://www.gamingalexandria.com/wp/2024/03/mario-in-china-dr-d/"
+  },
+  "verification": {
+    "status": "dual-pass-verified",
+    "passes": 2,
+    "audit_clean": true,
+    "cscp_tested": true,
+    "notes": "Dual-pass scan reconstruction audited against Micom BASIC June 1985 listing and ximwix archive BG; both Original and MiSTer Edition verified in CSCP."
+  },
+  "controls": {
+    "dpad": "Move Mario in 4 directions",
+    "a": "Jump onto enemies",
+    "start": "Begin game / Replay after Game Over"
+  },
+  "variants": {
+    "original": {
+      "file": "Mario in China.nes",
+      "sha256": "4075875d58e11779aed8099cadf8c9b737363d45116954039b422f52075326af",
+      "size": 40976,
+      "description": "Faithful reconstruction of Dr. D's Micom BASIC listing in self-booting NROM-256 Family BASIC V3 format with BG screen."
+    },
+    "mister": {
+      "file": "Mario in China.nes",
+      "sha256": "9eb71163cfb33f90682079720ba0030c3a150b992e342aea3a67dca44f53f8e9",
+      "size": 40976,
+      "description": "Adds a 2-page English intro screen, uses >= checks on score enemy thresholds, and replays cleanly without re-showing the intro."
+    }
+  }
+}

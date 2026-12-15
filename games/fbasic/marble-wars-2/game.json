@@ -1,0 +1,39 @@
+{
+  "id": "marble-wars-2",
+  "system": "fbasic",
+  "title": "Marble Wars 2",
+  "title_jp": "マーブル・ウォーズ2",
+  "author": "LAP",
+  "year": 1986,
+  "source": {
+    "publication": "Micom BASIC",
+    "issue": "February 1986",
+    "preserver": "ximwix",
+    "url": "https://www.gamingalexandria.com/wp/2025/11/marble-wars-2/"
+  },
+  "verification": {
+    "status": "dual-pass-verified",
+    "passes": 2,
+    "audit_clean": true,
+    "cscp_tested": true,
+    "notes": "Dual-pass scan reconstruction audited against Micom BASIC February 1986 listing using the printed GRAPH key legend; both Original and MiSTer Edition verified in CSCP."
+  },
+  "controls": {
+    "dpad": "1P & 2P D-Pad accelerate marbles",
+    "start": "Begin game / Play again"
+  },
+  "variants": {
+    "original": {
+      "file": "Marble Wars 2.nes",
+      "sha256": "f26c3ea4179266bb247d9466615544c3732fe639b233b263879ad77e7544f44c",
+      "size": 40976,
+      "description": "Faithful reconstruction of LAP's Micom BASIC listing in self-booting NROM-256 Family BASIC V3 format."
+    },
+    "mister": {
+      "file": "Marble Wars 2.nes",
+      "sha256": "efaf27ebbb7ba6f6f66f910c366c41c1310373c2a1cddd95191a338d69bedbe1",
+      "size": 40976,
+      "description": "Adds a 2-page English intro screen, restores the starfield dot in line 20 (PRINT CHR$(205)), and replays via Start without re-showing the intro."
+    }
+  }
+}
