@@ -1,0 +1,40 @@
+{
+  "id": "kudzu-sankai-2",
+  "system": "fbasic",
+  "title": "Kudzu Sankai 2",
+  "title_jp": "くずさんかい2",
+  "author": "Mitochi",
+  "year": 1989,
+  "source": {
+    "publication": "Micom Basic",
+    "issue": "1989-01",
+    "preserver": "ozidual",
+    "url": "https://www.gamingalexandria.com/wp/2024/11/kudzu-sankai-2-mitochi/"
+  },
+  "verification": {
+    "status": "dual-pass-verified",
+    "passes": 2,
+    "audit_clean": true,
+    "cscp_tested": true,
+    "notes": "Dual-pass scan transcription verified against upright Micom Basic Jan 1989 listing (preserving complete line 430 string) and archive ROM; Original and MiSTer Edition verified in CSCP."
+  },
+  "controls": {
+    "dpad": "Move space fighter left/right with inertia",
+    "select": "Toggle START / CONTINUE on title screen",
+    "start": "Advance intro / Begin selected stage"
+  },
+  "variants": {
+    "original": {
+      "file": "Kudzu Sankai 2.nes",
+      "sha256": "f24d049914bf31ff07b51238288d0f74fc918111f3ef8cc157d324ad03d34f13",
+      "size": 40976,
+      "description": "Faithful reconstruction of the Micom Basic Jan 1989 12-stage inertial Arkanoid-style game with extracted border BG."
+    },
+    "mister": {
+      "file": "Kudzu Sankai 2.nes",
+      "sha256": "c7513c943328a0fe024371725922a66a415fda610aa047590110cc251ea8216e",
+      "size": 40976,
+      "description": "Adds a 2-page English intro, romanizes title and author text, and resets back to the title screen after clearing stage 12 without re-showing intro."
+    }
+  }
+}

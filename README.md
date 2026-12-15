@@ -131,6 +131,11 @@ folder, and it does not install anything unless you add the `db_url` above.
 | Family BASIC | [Heading Volley 2](games/fbasic/heading-volley-2/) | Motohiko Miyazaki | ✅ (+ Bugfixed) | ✅ |
 | Family BASIC | [Jump Game](games/fbasic/jump-game/) | Unknown | ✅ (+ Bugfixed) | ✅ |
 | Family BASIC | [Penpen's Great Adventure](games/fbasic/penpens-great-adventure/) | Unknown | ✅ | ✅ |
+| Family BASIC | [Battling](games/fbasic/battling/) | Keihiko Nakano | ✅ | ✅ |
+| Family BASIC | [Crisis Zone](games/fbasic/crisis-zone/) | Takahashi Tsukasa | ✅ | ✅ |
+| Family BASIC | [Kudzu Sankai 2](games/fbasic/kudzu-sankai-2/) | Mitochi | ✅ | ✅ |
+| Family BASIC | [Othello Panel](games/fbasic/othello-panel/) | Mabby | ✅ | ✅ |
+| Family BASIC | [Well of Alka](games/fbasic/well-of-alka/) | Takanori Ishii | ✅ | ✅ |
 
 Each game folder has a `README.md` with controls, loading notes, and exactly
 what the MiSTer Edition changes. The plain-text listing used to build each

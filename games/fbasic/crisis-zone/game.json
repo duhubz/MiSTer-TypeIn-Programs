@@ -1,0 +1,41 @@
+{
+  "id": "crisis-zone",
+  "system": "fbasic",
+  "title": "Crisis Zone",
+  "title_jp": "クライシスゾーン",
+  "author": "Takahashi Tsukasa",
+  "year": 1985,
+  "source": {
+    "publication": "Family Computer Magazine",
+    "issue": "1985-10 Issue 3",
+    "preserver": "Devan Wolf",
+    "url": "https://www.gamingalexandria.com/wp/2024/11/crisis-zone-takahashi-tsukasa/"
+  },
+  "verification": {
+    "status": "dual-pass-verified",
+    "passes": 2,
+    "audit_clean": true,
+    "cscp_tested": true,
+    "notes": "Dual-pass scan transcription verified across all 6 Family Computer Magazine listing pages (10..990) and archive ROM; Original and MiSTer Edition verified in CSCP."
+  },
+  "controls": {
+    "dpad": "Move constantly-jumping MEGA left and right",
+    "a": "Fire beam gun forward",
+    "b": "Kick enemies around you",
+    "start": "Advance intro / Start game"
+  },
+  "variants": {
+    "original": {
+      "file": "Crisis Zone.nes",
+      "sha256": "961c05e619a3825b39c76b13a2f35a207097cb416a8de724f275d2d863cbeeed",
+      "size": 40976,
+      "description": "Faithful reconstruction of the Family Computer Magazine Oct 1985 action shooter (preserves printed PARFECT spelling on line 540) with extracted BG."
+    },
+    "mister": {
+      "file": "Crisis Zone.nes",
+      "sha256": "a9658dc0cea5a431134b13aac020c7fc4384063e1d0ee54a3056ee02900f831e",
+      "size": 40976,
+      "description": "Adds a 2-page English intro and corrects the line 540 PARFECT typo to PERFECT while returning to the title screen cleanly."
+    }
+  }
+}

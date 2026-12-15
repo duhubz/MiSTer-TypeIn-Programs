@@ -1,0 +1,39 @@
+{
+  "id": "well-of-alka",
+  "system": "fbasic",
+  "title": "Well of Alka",
+  "title_jp": "アルカの井戸",
+  "author": "Takanori Ishii",
+  "year": 1987,
+  "source": {
+    "publication": "Micom Basic",
+    "issue": "1987-01",
+    "preserver": "ozidual",
+    "url": "https://www.gamingalexandria.com/wp/2024/11/well-of-alka-takanori-ishii/"
+  },
+  "verification": {
+    "status": "dual-pass-verified",
+    "passes": 2,
+    "audit_clean": true,
+    "cscp_tested": true,
+    "notes": "Dual-pass scan transcription verified against upright Micom Basic Jan 1987 listing and archive ROM; Original and MiSTer Edition verified in CSCP."
+  },
+  "controls": {
+    "dpad": "Move magic racket left/right (or continue from Game Over)",
+    "start": "Advance intro / Start game (MiSTer Edition: Start or A)"
+  },
+  "variants": {
+    "original": {
+      "file": "Well of Alka.nes",
+      "sha256": "7375005e92cdbb63ac22a49b65ec79bc7fc12153b4ae5615f23bebdb4261cf06",
+      "size": 40976,
+      "description": "Faithful reconstruction of the Micom Basic Jan 1987 10-stage Arkanoid-style boss block breaker with extracted BG."
+    },
+    "mister": {
+      "file": "Well of Alka.nes",
+      "sha256": "7d9459b9c1c84466c30c841e10972d7a1b2e6b869892a1901d610295647feb6f",
+      "size": 40976,
+      "description": "Adds a 2-page English intro, translates Continue and 10-stage victory text, removes stray L120 SCORE token, and loops back cleanly after ending."
+    }
+  }
+}

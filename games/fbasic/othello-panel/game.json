@@ -1,0 +1,41 @@
+{
+  "id": "othello-panel",
+  "system": "fbasic",
+  "title": "Othello Panel",
+  "title_jp": "オセロパネル",
+  "author": "Mabby",
+  "year": 1986,
+  "source": {
+    "publication": "Micom Basic",
+    "issue": "",
+    "preserver": "ozidual",
+    "url": "https://www.gamingalexandria.com/wp/2024/11/othello-panel-mabby/"
+  },
+  "verification": {
+    "status": "dual-pass-verified",
+    "passes": 2,
+    "audit_clean": true,
+    "cscp_tested": true,
+    "notes": "Dual-pass scan transcription verified against Micom Basic listing (recovering L480 1TOJX+1 and L290 i0i2) and archive ROM; Original and MiSTer Edition verified in CSCP."
+  },
+  "controls": {
+    "dpad": "Move penguin around the 12x12 board (P1 & P2)",
+    "a": "Place panel / Mash with B in Battle Mode",
+    "b": "Flip opponent panel (with Red C item) / Mash with A in Battle Mode",
+    "start": "Advance intro / Start game / Play again (MiSTer Edition)"
+  },
+  "variants": {
+    "original": {
+      "file": "Othello Panel.nes",
+      "sha256": "2fafe752d548fcffc8a6c64b1a76105dc8216488125828b0f77096220f086aad",
+      "size": 40976,
+      "description": "Faithful reconstruction of the printed Micom Basic 2-player 12x12 action Othello listing with extracted BG."
+    },
+    "mister": {
+      "file": "Othello Panel.nes",
+      "sha256": "73fa9339e86e4bff9a2e24b91343e67c60102144c234f7988f1f797a4c73a27c",
+      "size": 40976,
+      "description": "Adds a 2-page English intro and Start/A rematch prompt without dropping to BASIC END/RUN."
+    }
+  }
+}

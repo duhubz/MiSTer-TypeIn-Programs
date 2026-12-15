@@ -1,0 +1,41 @@
+{
+  "id": "battling",
+  "system": "fbasic",
+  "title": "Battling",
+  "title_jp": "バトリング",
+  "author": "Keihiko Nakano",
+  "year": 1985,
+  "source": {
+    "publication": "Micom Basic",
+    "issue": "1985-08",
+    "preserver": "ximwix",
+    "url": "https://www.gamingalexandria.com/wp/2024/11/battling-keihiko-nakano/"
+  },
+  "verification": {
+    "status": "dual-pass-verified",
+    "passes": 2,
+    "audit_clean": true,
+    "cscp_tested": true,
+    "notes": "Dual-pass scan transcription verified against Micom Basic Aug 1985 listing and archive ROM; Original and MiSTer Edition verified in CSCP."
+  },
+  "controls": {
+    "dpad": "Move invisible fighter around the dark arena (P1 & P2)",
+    "a": "Fire shot in last moved direction (P1 & P2)",
+    "b": "Fire flare to briefly reveal opponent (P1 & P2)",
+    "start": "Advance intro / Hold on title screen to start match"
+  },
+  "variants": {
+    "original": {
+      "file": "Battling.nes",
+      "sha256": "0a9eb0167527acf24ee708e86c21c9eaa8c0ccfe9e48c7b7234b9b8f8652f3d2",
+      "size": 40976,
+      "description": "Faithful reconstruction of the Micom Basic Aug 1985 2-player invisible arena shooter."
+    },
+    "mister": {
+      "file": "Battling.nes",
+      "sha256": "077ac98b3261599f0c654788d5b91fcac1122c1dba77e9ac8894f6d1b41d25bd",
+      "size": 40976,
+      "description": "Adds a 2-page English intro, translates title legend and victory/HUD labels, and resets sprites cleanly after victory without returning to BASIC."
+    }
+  }
+}
