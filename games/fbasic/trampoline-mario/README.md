@@ -27,4 +27,4 @@ Load the `.nes` directly in the stock MiSTer **NES** core. Each ROM is a self-bo
 
 ## Credits
 
-Program by Shintaro Tanimoto (谷本 伸太郎). Original archive preservation and BG graphic reconstruction by **ximwix** (Gaming Alexandria). Reconstructed, verified, and adapted for MiSTer by **Hubz**.
+Program by Shintaro Tanimoto (谷本 伸太郎). Archive preservation and BG graphic reconstruction by **ximwix** (Gaming Alexandria).

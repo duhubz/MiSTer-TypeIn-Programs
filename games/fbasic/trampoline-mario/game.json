@@ -25,7 +25,7 @@
     },
     "mister": {
       "file": "Trampoline Mario.nes",
-      "sha256": "53b957a52404b743397d0a0a56311654b8808e2371ba9f9863a00eb7c617cdc9",
+      "sha256": "1285f5e93b0dffdb942a3260f63edae0abd906b837ddab67023f4b9008e723b7",
       "size": 40976,
       "description": "MiSTer Edition: two-page English intro and instructions (skipped on replay), English ** PRESS START BUTTON ** title prompt, and clean sprite/variable-reset replay back to the title screen."
     }
