@@ -111,6 +111,11 @@ folder, and it does not install anything unless you add the `db_url` above.
 | Family BASIC | [Driving School -Basic Operations-](games/fbasic/driving-school/) | Akira Terai | ✅ | ✅ |
 | Family BASIC | [Kamegon Buster](games/fbasic/kamegon-buster/) | Hidetaka Nanbo | ✅ | ✅ |
 | Family BASIC | [Kawagoe Panic III](games/fbasic/kawagoe-panic-iii/) | Tenor Fukusuke | ✅ | ✅ |
+| Family BASIC | [Famicom Daisakusen Family Basic Step Game](games/fbasic/famicom-step-game/) | Shogakukan | ✅ | ✅ |
+| Family BASIC | [Full Power Olympic](games/fbasic/full-power-olympic/) | Hiroshi Araki | ✅ | ✅ |
+| Family BASIC | [Jumping Mario](games/fbasic/jumping-mario/) | Unknown | ✅ | ✅ |
+| Family BASIC | [Morita's Mario](games/fbasic/moritas-mario/) | Unknown | ✅ | ✅ |
+| Family BASIC | [Penguin Fight](games/fbasic/penguin-fight/) | Mr.X | ✅ (+ Bugfixed) | ✅ |
 
 Each game folder has a `README.md` with controls, loading notes, and exactly
 what the MiSTer Edition changes. The plain-text listing used to build each

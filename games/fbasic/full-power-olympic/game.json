@@ -1,0 +1,40 @@
+{
+  "id": "full-power-olympic",
+  "system": "fbasic",
+  "title": "Full Power Olympic",
+  "title_jp": "フルパワーオリンピック",
+  "author": "Hiroshi Araki",
+  "year": 1985,
+  "source": {
+    "publication": "Family Computer Magazine",
+    "issue": "August 1985",
+    "preserver": "ozidual",
+    "url": "https://www.gamingalexandria.com/wp/2024/11/full-power-olympic-hiroshi-araki/"
+  },
+  "verification": {
+    "status": "dual-pass-verified",
+    "passes": 2,
+    "audit_clean": true,
+    "cscp_tested": true,
+    "notes": "Dual-pass 24/24 scan transcription matched archive listing; Original and MiSTer Edition verified in headless CSCP."
+  },
+  "controls": {
+    "a": "Alternate A and B rapidly to sprint",
+    "b": "Alternate A and B rapidly to sprint",
+    "start": "Begin game / Replay after Game Over"
+  },
+  "variants": {
+    "original": {
+      "file": "Full Power Olympic.nes",
+      "sha256": "2587c14bebf7aac735a399f3fa2dc62a28eb107fa925785ced427de8b45d662d",
+      "size": 40976,
+      "description": "Faithful reconstruction of Hiroshi Araki's Family Computer Magazine August 1985 track sprint listing with extracted pyramid BG."
+    },
+    "mister": {
+      "file": "Full Power Olympic.nes",
+      "sha256": "3bfb2e0c82df8f04a0d9b392513adc0d29f3a381ed2f8778366882422b3ff10f",
+      "size": 40976,
+      "description": "Adds a 2-page English intro, translates title/race/victory/Game Over messages, and restarts cleanly without re-showing the intro."
+    }
+  }
+}

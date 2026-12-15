@@ -1,0 +1,39 @@
+{
+  "id": "moritas-mario",
+  "system": "fbasic",
+  "title": "Morita's Mario",
+  "title_jp": "森田さんちのマリオ",
+  "author": "Unknown",
+  "year": 1985,
+  "source": {
+    "publication": "Nintendo Family Computer and Family Basic Perfect Book",
+    "issue": "",
+    "preserver": "ozidual",
+    "url": "https://www.gamingalexandria.com/wp/2025/10/moritas-mario/"
+  },
+  "verification": {
+    "status": "dual-pass-verified",
+    "passes": 2,
+    "audit_clean": true,
+    "cscp_tested": true,
+    "notes": "Dual-pass scan transcription audited against Perfect Book listing and archive BG/NES ROM; Original preserves `320 INPUT` and `410 CHALENGE`, while MiSTer Edition converts retry to Start button and fixes spelling."
+  },
+  "controls": {
+    "dpad": "Left/Right walk (with screen-edge warps); Up climbs ladders",
+    "start": "Advance intro / Retry after Game Over (MiSTer Edition)"
+  },
+  "variants": {
+    "original": {
+      "file": "Moritas Mario.nes",
+      "sha256": "8cd08dfd03fe1c8393f77df143b3431b3d9e6b3568a2dc12492b8e645f0160c4",
+      "size": 40976,
+      "description": "Faithful reconstruction of the printed Perfect Book listing with ladder/apple BG (preserves line 320 `INPUT` retry prompt and `CHALENGE` spelling)."
+    },
+    "mister": {
+      "file": "Moritas Mario.nes",
+      "sha256": "267f6b43821216b6034c78a59ed2f85ab6135a35adabcd825eb90752a3007073",
+      "size": 40976,
+      "description": "Adds a 2-page English intro, replaces the Game Over `INPUT` retry prompt with `PRESS START`, resets sprite slots cleanly, and fixes `CHALLENGE` spelling."
+    }
+  }
+}

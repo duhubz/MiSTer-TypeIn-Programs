@@ -1,0 +1,40 @@
+{
+  "id": "jumping-mario",
+  "system": "fbasic",
+  "title": "Jumping Mario",
+  "title_jp": "ジャンプング マリオ",
+  "author": "Unknown",
+  "year": 1985,
+  "source": {
+    "publication": "Nintendo Family Computer and Family Basic Perfect Book",
+    "issue": "",
+    "preserver": "ozidual",
+    "url": "https://www.gamingalexandria.com/wp/2025/09/jumping-mario/"
+  },
+  "verification": {
+    "status": "dual-pass-verified",
+    "passes": 2,
+    "audit_clean": true,
+    "cscp_tested": true,
+    "notes": "Dual-pass scan reconstruction audited against Nintendo Family Basic Perfect Book listing (`FOR I=0 TO 2` loop); Original and MiSTer Edition verified in CSCP."
+  },
+  "controls": {
+    "a": "Start run, then alternate A and B to build jump speed",
+    "b": "Alternate A and B rapidly to accelerate",
+    "start": "Advance intro / Replay after 3 tries"
+  },
+  "variants": {
+    "original": {
+      "file": "Jumping Mario.nes",
+      "sha256": "51500e8d56c8112fe67153a2922ba132ae3e6327e84f3f5e0d9474799aa5d597",
+      "size": 40976,
+      "description": "Faithful reconstruction of the Nintendo Family Computer and Family Basic Perfect Book long-jump listing with cliff BG."
+    },
+    "mister": {
+      "file": "Jumping Mario.nes",
+      "sha256": "3040d0efd531c5f66811cdd4a36a319396168eec985c7dba9c1d9c445d77e272",
+      "size": 40976,
+      "description": "Adds a 2-page English intro and formats try labels as `1ST TRY`, `2ND TRY`, and `3RD TRY`."
+    }
+  }
+}

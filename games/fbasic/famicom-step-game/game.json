@@ -1,0 +1,39 @@
+{
+  "id": "famicom-step-game",
+  "system": "fbasic",
+  "title": "Famicom Daisakusen Family Basic Step Game",
+  "title_jp": "ファミコン大作戦 ファミリーベーシック ステップ",
+  "author": "Shogakukan",
+  "year": 1985,
+  "source": {
+    "publication": "Famicom Daisakusen Family Basic Step (Shogakukan)",
+    "issue": "Vol. 2",
+    "preserver": "ozidual",
+    "url": "https://www.gamingalexandria.com/wp/2025/09/famicom-daisakusen-family-basic-step-game/"
+  },
+  "verification": {
+    "status": "dual-pass-verified",
+    "passes": 2,
+    "audit_clean": true,
+    "cscp_tested": true,
+    "notes": "Dual-pass 52/52 scan transcription matched Step Game.nes archive token-for-token; Original preserves `3030 PAUSE` and MiSTer Edition adds gamepad Start replay."
+  },
+  "controls": {
+    "dpad": "Move Penpen across empty floor tiles while avoiding the fly",
+    "start": "Advance intro / Replay after Game Over (MiSTer Edition)"
+  },
+  "variants": {
+    "original": {
+      "file": "Famicom Daisakusen Family Basic Step Game.nes",
+      "sha256": "2a213bbf4ffbc488f862d99ad98ec180fee5cbc1c6a3b14ea6ee3c4329398a33",
+      "size": 40976,
+      "description": "Faithful reconstruction of the Famicom Daisakusen Step book maze-painting game with extracted BG walls."
+    },
+    "mister": {
+      "file": "Famicom Daisakusen Family Basic Step Game.nes",
+      "sha256": "7aa4ac3b20af58e1c6b225b53e0a2fe3c2d4b78b0f48e14773426fbe7b75784a",
+      "size": 40976,
+      "description": "Adds a 2-page English intro and replaces the Game Over `PAUSE`/`RUN` prompt with Start-to-replay without re-showing the intro."
+    }
+  }
+}

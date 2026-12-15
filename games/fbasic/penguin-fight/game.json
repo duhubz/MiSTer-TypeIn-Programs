@@ -1,0 +1,47 @@
+{
+  "id": "penguin-fight",
+  "system": "fbasic",
+  "title": "Penguin Fight",
+  "title_jp": "PENGUIN FIGHT",
+  "author": "Mr.X",
+  "year": 1988,
+  "source": {
+    "publication": "Micom BASIC",
+    "issue": "January 1988",
+    "preserver": "ozidual",
+    "url": "https://www.gamingalexandria.com/wp/2024/11/penguin-fight-mr-x/"
+  },
+  "verification": {
+    "status": "dual-pass-verified",
+    "passes": 2,
+    "audit_clean": true,
+    "cscp_tested": true,
+    "notes": "Dual-pass scan transcription exposed printed letter `O` vs zero `0` typo in `PLAY` MML strings on lines 30 (`O4COEG`) and 150 (`OCO#CD...`). Original preserves scan; Bugfixed and MiSTer Edition fix both MML strings and verify in live CSCP."
+  },
+  "controls": {
+    "dpad": "Move penguin / Aim spinning shot (P1 & P2)",
+    "b": "Spawn shot projectile, aim with D-Pad, then move to launch",
+    "a": "Hold A + D-Pad for stealth movement",
+    "start": "Advance intro / Rematch after victory"
+  },
+  "variants": {
+    "original": {
+      "file": "Penguin Fight.nes",
+      "sha256": "af075cc6a83e74d7237f6e895d11416b6f89dbe157d3d619d7e2f8dc09e66c4d",
+      "size": 40976,
+      "description": "Faithful reconstruction of Mr.X's Micom BASIC January 1988 listing (preserves printed `O4COEG` MML typo which triggers `?SN ERROR IN 30`)."
+    },
+    "mister": {
+      "file": "Penguin Fight.nes",
+      "sha256": "3c461222fa4f6e0e9310b48c0d080a38040dd879bb9137b99dd86708645faf66",
+      "size": 40976,
+      "description": "Adds a 2-page English intro, fixes both `O`->`0` MML typos, translates victory banner, and restarts cleanly via Start without re-showing the intro."
+    },
+    "bugfixed": {
+      "file": "Penguin Fight (Bugfixed).nes",
+      "sha256": "66b9044f8a51f9879c03fc5850e0f83c37825dd3896ef25aa36d5c2621e07c11",
+      "size": 40976,
+      "description": "Fixes printed `O` instead of `0` inside MML `PLAY` strings on lines 30 (`O4C0EG`) and 150 (`0C0#CD...`), which caused `?SN ERROR IN 30`."
+    }
+  }
+}
