@@ -11,8 +11,8 @@ Launch your rocket from the lunar surface and dodge horizontal asteroid streams 
 
 ## Editions
 
-- **Original** (`original/Star Dust.nes`): Rebuilt from the preserved archive listing and 1 KB background screen.
-- **MiSTer Edition** (`mister/Star Dust.nes`): Adds a 2-page English intro screen and a Start-to-replay prompt on Game Over.
+- **Original** (`original/Star Dust.nes`): Scan-faithful rebuild of the Micom BASIC January 1985 listing and 1 KB background screen (restoring line 320 `Y2=41` and line 480 Enemy 4 collision omitted in the archive `.nes`).
+- **MiSTer Edition** (`mister/Star Dust.nes`): Adds a 2-page English intro screen and a Start-to-replay prompt on Game Over (with the scan-verified line 320 and 480 fixes).
 
 ## Controls
 

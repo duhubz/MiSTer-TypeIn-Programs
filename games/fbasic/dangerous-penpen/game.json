@@ -12,11 +12,11 @@
     "url": "https://www.gamingalexandria.com/wp/2022/09/dangerous-penpen-tomokazu-taniyama/"
   },
   "verification": {
-    "status": "archive-match",
-    "passes": 1,
+    "status": "dual-pass-verified",
+    "passes": 2,
     "audit_clean": true,
     "cscp_tested": true,
-    "notes": "No magazine scans were included in the archive; detokenized from Ozidual's .nes archive, round-trip rebuilt with 1 KB BG screen, and smoke-tested in CSCP."
+    "notes": "Dual-pass scan transcription verified against Micom BASIC February 1985 page scan (restoring line 1 A$=\"O\" and line 40 colon before INPUT vs archive .nes); rebuilt with 1 KB BG screen and verified in CSCP."
   },
   "controls": {
     "dpad": "Move Left / Right",
@@ -25,13 +25,13 @@
   "variants": {
     "original": {
       "file": "Dangerous PENPEN.nes",
-      "sha256": "10939ab2b6bca976495459019b0c1d16dcd46e5e34f0d23cf9bf0513d952ac57",
+      "sha256": "08fcaf7f12595b2bfc0829b42d2a017a5f9226b66cdf3a91941b8973219383a6",
       "size": 40976,
-      "description": "Faithful NROM-256 rebuild of Tomokazu Taniyama's Micom BASIC listing and 1 KB BG screen."
+      "description": "Scan-faithful rebuild of Tomokazu Taniyama's Micom BASIC listing and 1 KB BG screen."
     },
     "mister": {
       "file": "Dangerous PENPEN.nes",
-      "sha256": "cf7e8d4240f6be70a9245a2920d7184ec650183983159b16d774cde76f0d3e0c",
+      "sha256": "d660de2bbe62552f6e80ede4e8cf7e582b54933838d1ef78e696134317e40466",
       "size": 40976,
       "description": "Adds a 2-page English intro screen and replaces the Game Over keyboard INPUT prompt with a Start button replay loop."
     }

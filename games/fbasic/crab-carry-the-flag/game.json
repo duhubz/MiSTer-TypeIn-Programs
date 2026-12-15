@@ -12,11 +12,11 @@
     "url": "https://www.gamingalexandria.com/wp/2022/09/crab-carry-the-flag-kazuyuki-nishiyama/"
   },
   "verification": {
-    "status": "archive-match",
-    "passes": 1,
+    "status": "dual-pass-verified",
+    "passes": 2,
     "audit_clean": true,
     "cscp_tested": true,
-    "notes": "No magazine scans were included in the archive; detokenized directly from Ozidual's preserved .nes archive, round-trip rebuilt with extracted 1 KB BG screen, and smoke-tested in CSCP."
+    "notes": "Dual-pass scan transcription verified against Micom BASIC December 1984 page scan (restoring colon on line 670 and spacing on lines 630 and 680 vs archive .nes); rebuilt with 1 KB BG screen and verified in CSCP."
   },
   "controls": {
     "dpad": "Move crab in 4 directions",
@@ -26,9 +26,9 @@
   "variants": {
     "original": {
       "file": "Crab Carry the Flag.nes",
-      "sha256": "cde2cddd8091e01632132f178a31915ffdb90ee4226785b067cc796ab2d7fea2",
+      "sha256": "396a386708445bc964f8c9551517af07ee08a7d241f99c1a09ac741d9e90c9e6",
       "size": 40976,
-      "description": "Faithful NROM-256 rebuild of Kazuyuki Nishiyama's Micom BASIC listing and 1 KB BG screen."
+      "description": "Scan-faithful rebuild of Kazuyuki Nishiyama's Micom BASIC listing and 1 KB BG screen."
     },
     "mister": {
       "file": "Crab Carry the Flag.nes",

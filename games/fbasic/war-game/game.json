@@ -12,11 +12,11 @@
     "url": "https://www.gamingalexandria.com/wp/2022/09/war-game-junichi-kato/"
   },
   "verification": {
-    "status": "archive-match",
-    "passes": 1,
+    "status": "dual-pass-verified",
+    "passes": 2,
     "audit_clean": true,
     "cscp_tested": true,
-    "notes": "No magazine scans were included in the archive; detokenized from Ozidual's .nes archive, round-trip rebuilt with 1 KB BG screen, and smoke-tested in CSCP."
+    "notes": "Dual-pass scan transcription verified against Micom BASIC May 1985 page scan: Original preserves the printed line 250 IFY2<50 typo and [START] brackets; Bugfixed and MiSTer Edition apply the line 250 IFY3<50 fix; all variants rebuilt with 1 KB BG and verified in CSCP."
   },
   "controls": {
     "dpad": "Fly (4-way)",
@@ -26,9 +26,15 @@
   "variants": {
     "original": {
       "file": "War Game.nes",
-      "sha256": "8f8e3df0562c55aa0c28b62d49b4f68a8b0b4d7afbc162288e29e1cdbd8c5b25",
+      "sha256": "8294cfb40b2d8c99381b49e34e1a696e978cad7c912c8d0aa5be47bc6d7f1d8d",
       "size": 40976,
-      "description": "Faithful NROM-256 rebuild of Junichi Kato's Micom BASIC listing and 1 KB BG screen."
+      "description": "Scan-faithful rebuild of Junichi Kato's printed Micom BASIC listing (preserving printed line 250 IFY2<50 typo) and 1 KB BG screen."
+    },
+    "bugfixed": {
+      "file": "War Game (Bugfixed).nes",
+      "sha256": "f5e558ddce1f0547b65b28490f444353d73510c600d19d1e5a527c3aea4768ad",
+      "size": 40976,
+      "description": "Fixes printed line 250 IFY2<50 typo to IFY3<50 so enemy 3 pulls up cleanly on its own Y coordinate."
     },
     "mister": {
       "file": "War Game.nes",

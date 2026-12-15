@@ -12,11 +12,11 @@
     "url": "https://www.gamingalexandria.com/wp/2022/09/star-ship-go-gokudon/"
   },
   "verification": {
-    "status": "archive-match",
-    "passes": 1,
+    "status": "dual-pass-verified",
+    "passes": 2,
     "audit_clean": true,
     "cscp_tested": true,
-    "notes": "No magazine scans were included in the archive; detokenized from Ozidual's .nes archive, round-trip rebuilt with 1 KB BG screen, and smoke-tested in CSCP."
+    "notes": "Dual-pass scan transcription verified against Micom BASIC April 1985 page scan, restoring line 300 <5 threshold, omitted 1UP flag erase on line 362, and line 390 O4EA MML vs archive .nes; rebuilt with 1 KB BG and verified in CSCP."
   },
   "controls": {
     "dpad": "Fly (4-way)",
@@ -26,13 +26,13 @@
   "variants": {
     "original": {
       "file": "Star Ship Go.nes",
-      "sha256": "94f10c0cf25f16936f2579e5ce6ab29e7d4e98906a899a4d76b758a34f0d5303",
+      "sha256": "319da1953dcc67338002c6e2f8ea48b7096c35b1ed96d00f6e391648b7d23e22",
       "size": 40976,
-      "description": "Faithful NROM-256 rebuild of Gokudon's Micom BASIC listing and 1 KB BG screen."
+      "description": "Scan-faithful rebuild of Gokudon's Micom BASIC listing and 1 KB BG screen."
     },
     "mister": {
       "file": "Star Ship Go.nes",
-      "sha256": "620f3453cb68540c6da97fea63c573d3bb1fdeabcb5fea284f2e4dd7edaefa07",
+      "sha256": "42968bb4a2a146a7873bebaa3909c6d1149d035f919152f5bc97e145f663f883",
       "size": 40976,
       "description": "Adds a 2-page English intro screen and adds a Game Over / Start replay loop that skips the intro."
     }

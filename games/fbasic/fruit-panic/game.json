@@ -12,11 +12,11 @@
     "url": "https://www.gamingalexandria.com/wp/2022/09/fruit-panic-kimura-kun/"
   },
   "verification": {
-    "status": "archive-match",
-    "passes": 1,
+    "status": "dual-pass-verified",
+    "passes": 2,
     "audit_clean": true,
     "cscp_tested": true,
-    "notes": "No magazine scans were included in the archive; detokenized directly from Ozidual's preserved .nes archive, round-trip rebuilt with extracted 1 KB BG screen, and smoke-tested in CSCP."
+    "notes": "Dual-pass scan transcription verified against Micom BASIC September 1984 page scan (23/23 lines exact match to Ozidual's preserved .nes archive), rebuilt with extracted 1 KB BG screen, and smoke-tested in CSCP."
   },
   "controls": {
     "dpad": "Move Left / Right",

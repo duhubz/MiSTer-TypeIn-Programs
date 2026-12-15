@@ -12,11 +12,11 @@
     "url": "https://www.gamingalexandria.com/wp/2022/09/star-dust-hisanori-takeuchi/"
   },
   "verification": {
-    "status": "archive-match",
-    "passes": 1,
+    "status": "dual-pass-verified",
+    "passes": 2,
     "audit_clean": true,
     "cscp_tested": true,
-    "notes": "No magazine scans were included in the archive; detokenized from Ozidual's .nes archive, round-trip rebuilt with 1 KB BG screen, and smoke-tested in CSCP."
+    "notes": "Dual-pass scan transcription verified against Micom BASIC January 1985 page scan, fixing archive .nes errors on line 320 (T2=4 -> Y2=41) and omitted line 480 (Enemy 4 collision); rebuilt with 1 KB BG screen and verified in CSCP."
   },
   "controls": {
     "a": "Hold to thrust upward",
@@ -26,13 +26,13 @@
   "variants": {
     "original": {
       "file": "Star Dust.nes",
-      "sha256": "4fcd23d04d5f3746f4810adafad8873ef71b9664dea1dd7c45d07a10a64b7fd1",
+      "sha256": "101dc65f4fcaabb86b6a6eff33b78858fa21ef1ea0b00c5b51527ae007f616c7",
       "size": 40976,
-      "description": "Faithful NROM-256 rebuild of Hisanori Takeuchi's Micom BASIC listing and 1 KB BG screen."
+      "description": "Scan-faithful rebuild of Hisanori Takeuchi's Micom BASIC listing and 1 KB BG screen (restoring line 320 Y2=41 and omitted line 480)."
     },
     "mister": {
       "file": "Star Dust.nes",
-      "sha256": "bc77995e4a789b2445fa5d3cf5bb86d4d2c86c7c5d0f039ecb57a91b8c165233",
+      "sha256": "2911508a95e4982eced99c9f0d446e81fb8c6f1bc8d88d0dd491f2c55837cd0c",
       "size": 40976,
       "description": "Adds a 2-page English intro screen and adds a clean Start replay prompt after Game Over."
     }

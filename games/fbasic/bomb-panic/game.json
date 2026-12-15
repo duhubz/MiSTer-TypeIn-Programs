@@ -12,11 +12,11 @@
     "url": "https://www.gamingalexandria.com/wp/2022/10/bomb-panic-kenji-hosimoto/"
   },
   "verification": {
-    "status": "archive-match",
-    "passes": 1,
+    "status": "dual-pass-verified",
+    "passes": 2,
     "audit_clean": true,
     "cscp_tested": true,
-    "notes": "No magazine scans were included in the archive; detokenized from ozidual's .nes archive, round-trip rebuilt with 1 KB BG screen, and smoke-tested in CSCP."
+    "notes": "Dual-pass scan transcription verified against Micom BASIC February 1996 List 2 pages; all executable lines matched ozidual's .nes archive and restored 5-space RIGHT$ HUD alignment on lines 590-620; rebuilt with 1 KB BG and verified in CSCP."
   },
   "controls": {
     "dpad": "Select & place bomb/fuse/starter",
@@ -26,13 +26,13 @@
   "variants": {
     "original": {
       "file": "Bomb Panic.nes",
-      "sha256": "4418b993865c6f93b361ebcd79d20ebb6c7750e6834be4486a1fe151b5f5fa9e",
+      "sha256": "51cb0fa1460c956b5ed62a36fa4953b0e0a74d5ecceb0ef79f839bc9b5cbb73c",
       "size": 40976,
-      "description": "Faithful NROM-256 rebuild of Kenji Hosimoto's Micom BASIC listing and 1 KB BG screen."
+      "description": "Scan-faithful rebuild of Kenji Hosimoto's Micom BASIC listing and 1 KB BG screen."
     },
     "mister": {
       "file": "Bomb Panic.nes",
-      "sha256": "f7a6116417fd996063cefbcd954e8f48e43a3235e599e5c907c248bc7ee9ca9a",
+      "sha256": "b925ac35671c3ecfbbb3aa9e74fe3415c3110b8b33f8fcacae6aa50f3549c3bc",
       "size": 40976,
       "description": "Adds a 2-page English intro screen and trims comment-only REM headers so the program fits comfortably in V3 SRAM."
     }

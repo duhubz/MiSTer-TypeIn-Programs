@@ -86,7 +86,7 @@ folder, and it does not install anything unless you add the `db_url` above.
 | Family BASIC | [Diving NitaNita](games/fbasic/diving-nitanita/) | Norio Yaguchi | ✅ | ✅ |
 | Family BASIC | [Docking](games/fbasic/docking/) | Goro Takahashi | ✅ | ✅ |
 | Family BASIC | [Famicom Daisakusen Family Basic Hop Game](games/fbasic/famicom-hop-game/) | Shogakukan | ✅ | ✅ |
-| Family BASIC | [War Game](games/fbasic/war-game/) | Junichi Kato | ✅ | ✅ |
+| Family BASIC | [War Game](games/fbasic/war-game/) | Junichi Kato | ✅ (+ Bugfixed) | ✅ |
 | Family BASIC | [Crab's Love Story](games/fbasic/crabs-love-story/) | Kazuma Furukawa | ✅ | ✅ |
 | Family BASIC | [Fighter Fly Land](games/fbasic/fighter-fly-land/) | Toshiaki Muramoto | ✅ | ✅ |
 | Family BASIC | [Heading Volley](games/fbasic/heading-volley/) | Motohiko Miyazaki | ✅ | ✅ |

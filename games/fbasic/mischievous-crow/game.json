@@ -12,11 +12,11 @@
     "url": "https://www.gamingalexandria.com/wp/2022/09/mischievous-crow-aoba/"
   },
   "verification": {
-    "status": "archive-match",
-    "passes": 1,
+    "status": "dual-pass-verified",
+    "passes": 2,
     "audit_clean": true,
     "cscp_tested": true,
-    "notes": "No magazine scans were included in the archive; detokenized from Ozidual's .nes archive, round-trip rebuilt with 1 KB BG screen, and smoke-tested in CSCP."
+    "notes": "Dual-pass scan transcription verified against Micom BASIC March 1985 page scans (matching ASCII [START] brackets on line 50); rebuilt with 1 KB BG screen and verified in CSCP."
   },
   "controls": {
     "dpad": "Steer crow Left / Right",
@@ -26,9 +26,9 @@
   "variants": {
     "original": {
       "file": "Mischievous Crow.nes",
-      "sha256": "3006b608d0265238845d72ef4d4c005890c3e21aa3fc1c6be33d17892321fcbd",
+      "sha256": "af9a4d7b903d3c41a4eddf13367433d117c14223fee413a58dfc223ad5bb9213",
       "size": 40976,
-      "description": "Faithful NROM-256 rebuild of AOBA's Micom BASIC listing and 1 KB BG screen."
+      "description": "Scan-faithful rebuild of AOBA's Micom BASIC listing and 1 KB BG screen."
     },
     "mister": {
       "file": "Mischievous Crow.nes",

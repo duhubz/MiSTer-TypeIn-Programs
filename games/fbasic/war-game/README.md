@@ -11,8 +11,9 @@ Pilot your starfighter against 3 endlessly respawning enemy ships in deep space.
 
 ## Editions
 
-- **Original** (`original/War Game.nes`): Rebuilt from the preserved archive listing and 1 KB background screen.
-- **MiSTer Edition** (`mister/War Game.nes`): Adds a 2-page English intro screen and updates the Game Over prompt cleanly for gamepad replay.
+- **Original** (`original/War Game.nes`): Exact printed Micom BASIC May 1985 listing (preserving the printed line 250 `IFY2<50` typo) and 1 KB background screen.
+- **Original (Bugfixed)** (`original/War Game (Bugfixed).nes`): Fixes printed line 250 `IFY2<50` to `IFY3<50` so enemy 3 climbs cleanly.
+- **MiSTer Edition** (`mister/War Game.nes`): Adds a 2-page English intro screen, applies the line 250 fix, and updates the Game Over prompt cleanly for gamepad replay.
 
 ## Controls
 
