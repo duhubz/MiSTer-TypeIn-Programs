@@ -1,0 +1,41 @@
+{
+  "id": "let-out",
+  "system": "fbasic",
+  "title": "Let Out",
+  "title_jp": "LET OUT",
+  "author": "Shigenori Hayase",
+  "year": 1989,
+  "source": {
+    "publication": "Micom BASIC",
+    "issue": "January 1989",
+    "preserver": "ozidual",
+    "url": "https://www.gamingalexandria.com/wp/2024/11/let-out-shigenori-hayase/"
+  },
+  "verification": {
+    "status": "dual-pass-verified",
+    "passes": 2,
+    "audit_clean": true,
+    "cscp_tested": true,
+    "notes": "Dual-pass scan transcription expanded function-key macros and verified all 8 stage DATA checksums in CSCP; Original and MiSTer Edition verified."
+  },
+  "controls": {
+    "dpad": "Choose slide direction (`RIGHT`, `LEFT`, `DOWN`, `UP`)",
+    "a": "Slide or push adjacent ink bottle",
+    "b": "Slide or push adjacent ink bottle",
+    "start": "Advance intro pages"
+  },
+  "variants": {
+    "original": {
+      "file": "Let Out.nes",
+      "sha256": "9af5fbf84d6881e314611a29370d8e446d9e82f19425127fe09fe5dcc7200f97",
+      "size": 40976,
+      "description": "Faithful reconstruction of Shigenori Hayase's Micom BASIC January 1989 sliding-block puzzle with extracted BG."
+    },
+    "mister": {
+      "file": "Let Out.nes",
+      "sha256": "54401e2b23d7fd36a85052221d6eb698af4f34551e0e83b78cee2b9f588fced0",
+      "size": 40976,
+      "description": "Adds a 2-page English intro and translates the bottom-right direction indicator (`RIGHT`/`LEFT`/`DOWN`/`UP`) and error prompt to ASCII."
+    }
+  }
+}

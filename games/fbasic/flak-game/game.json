@@ -1,0 +1,40 @@
+{
+  "id": "flak-game",
+  "system": "fbasic",
+  "title": "Flak Game",
+  "title_jp": "高射砲ゲーム",
+  "author": "Unknown",
+  "year": 1985,
+  "source": {
+    "publication": "Shogakukan Introductory Encyclopedia Series 191: You Can Make It Too!! Family Computer Games",
+    "issue": "",
+    "preserver": "ozidual",
+    "url": "https://www.gamingalexandria.com/wp/2025/09/flak-game/"
+  },
+  "verification": {
+    "status": "dual-pass-verified",
+    "passes": 2,
+    "audit_clean": true,
+    "cscp_tested": true,
+    "notes": "Dual-pass 70/70 scan transcription verified directly against printed Shogakukan listing; Original and MiSTer Edition verified in live shooting CSCP."
+  },
+  "controls": {
+    "dpad": "Move anti-aircraft gun Left / Right",
+    "a": "Fire Achilles bullet",
+    "start": "Advance intro / Replay after Game Over"
+  },
+  "variants": {
+    "original": {
+      "file": "Flak Game.nes",
+      "sha256": "2abdf78ea1be37607aa667d56e7c122988134c83f4ec0f4cda4d96eec0ecdc77",
+      "size": 40976,
+      "description": "Faithful reconstruction of the Shogakukan Encyclopedia 191 anti-aircraft shooter listing with mountain/starfield BG."
+    },
+    "mister": {
+      "file": "Flak Game.nes",
+      "sha256": "d3d0e3332e38c4bf7b1bbf21a774e4b7f7cf73db7666539d185085c9df3f1ca6",
+      "size": 40976,
+      "description": "Adds a 2-page English intro and controls guide; Start-to-replay already skips the intro cleanly."
+    }
+  }
+}

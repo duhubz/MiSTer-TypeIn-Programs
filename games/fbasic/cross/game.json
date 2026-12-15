@@ -1,0 +1,45 @@
+{
+  "id": "cross",
+  "system": "fbasic",
+  "title": "Cross",
+  "title_jp": "CROSS",
+  "author": "Kazunori",
+  "year": 1987,
+  "source": {
+    "publication": "Micom BASIC",
+    "issue": "January 1987",
+    "preserver": "ozidual",
+    "url": "https://www.gamingalexandria.com/wp/2024/11/cross-kazunori/"
+  },
+  "verification": {
+    "status": "dual-pass-verified",
+    "passes": 2,
+    "audit_clean": true,
+    "cscp_tested": true,
+    "notes": "Dual-pass scan transcription confirmed printed line 110 `1-3*(I>3)` triggers `?IL ERROR` on boot; Bugfixed and MiSTer Edition apply the `1-2*(I>3)` fix and verify in live CSCP."
+  },
+  "controls": {
+    "dpad": "Dodge traffic, ride turtles across the river, grab airplane parts, and return top-center",
+    "start": "Advance intro / Restart after Game Over or Victory"
+  },
+  "variants": {
+    "original": {
+      "file": "Cross.nes",
+      "sha256": "fb72757507199cc19ba3055dbf0c88dcb6f28bedc503b09757dfa1c84fcaa015",
+      "size": 40976,
+      "description": "Faithful reconstruction of Kazunori's Micom BASIC January 1987 Frogger-style action game (preserves printed `1-3*(I>3)` bug on line 110 causing `?IL ERROR`)."
+    },
+    "mister": {
+      "file": "Cross.nes",
+      "sha256": "53f72d5a5672a99ce2992970285d0864375fa8835d34e5a75e6b5811146f3a13",
+      "size": 40976,
+      "description": "Adds a 2-page English intro, applies the line 110 `1-2*(I>3)` palette fix, and restarts cleanly on Start without re-showing the intro."
+    },
+    "bugfixed": {
+      "file": "Cross (Bugfixed).nes",
+      "sha256": "19f0b2e3ea1cf86e944d1d1a6807b566c5726ac91afb6f20a670b7c0bc46221e",
+      "size": 40976,
+      "description": "Fixes printed line 110 palette bug `1-3*(I>3)` -> `1-2*(I>3)` per Gaming Alexandria correction notes (which otherwise caused `?IL ERROR`)."
+    }
+  }
+}

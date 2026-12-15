@@ -116,6 +116,11 @@ folder, and it does not install anything unless you add the `db_url` above.
 | Family BASIC | [Jumping Mario](games/fbasic/jumping-mario/) | Unknown | ✅ | ✅ |
 | Family BASIC | [Morita's Mario](games/fbasic/moritas-mario/) | Unknown | ✅ | ✅ |
 | Family BASIC | [Penguin Fight](games/fbasic/penguin-fight/) | Mr.X | ✅ (+ Bugfixed) | ✅ |
+| Family BASIC | [Cross](games/fbasic/cross/) | Kazunori | ✅ (+ Bugfixed) | ✅ |
+| Family BASIC | [Flak Game](games/fbasic/flak-game/) | Unknown | ✅ | ✅ |
+| Family BASIC | [Let Out](games/fbasic/let-out/) | Shigenori Hayase | ✅ | ✅ |
+| Family BASIC | [Maze Game](games/fbasic/maze-game/) | Unknown | ✅ (+ Bugfixed) | ✅ |
+| Family BASIC | [One and Only Human PART 2](games/fbasic/one-and-only-human-2/) | Goro-Chin | ✅ | ✅ |
 
 Each game folder has a `README.md` with controls, loading notes, and exactly
 what the MiSTer Edition changes. The plain-text listing used to build each

@@ -1,0 +1,45 @@
+{
+  "id": "maze-game",
+  "system": "fbasic",
+  "title": "Maze Game",
+  "title_jp": "迷路ゲーム",
+  "author": "Unknown",
+  "year": 1985,
+  "source": {
+    "publication": "Nintendo Family Computer and Family Basic Perfect Book",
+    "issue": "",
+    "preserver": "ozidual",
+    "url": "https://www.gamingalexandria.com/wp/2025/10/maze-game/"
+  },
+  "verification": {
+    "status": "dual-pass-verified",
+    "passes": 2,
+    "audit_clean": true,
+    "cscp_tested": true,
+    "notes": "Dual-pass scan transcription confirmed printed line 56 extra `*` (15 stars causing row-23 scroll) and line 810 `LOCATE /7,9` typo; Original preserves printed listing, Bugfixed and MiSTer Edition fix both and verify in CSCP."
+  },
+  "controls": {
+    "dpad": "Drive car through maze from START to GOAL",
+    "start": "Advance intro / Retry after Game Over (MiSTer Edition)"
+  },
+  "variants": {
+    "original": {
+      "file": "Maze Game.nes",
+      "sha256": "b1d640910ccde7b92d3b72a078aeb2a2daa9bfe95d03a60c7b761d99dd95582c",
+      "size": 40976,
+      "description": "Faithful reconstruction of the Nintendo Family Basic Perfect Book maze racer listing (preserves printed 15-star scroll on line 56 and `LOCATE /7,9` typo on line 810)."
+    },
+    "mister": {
+      "file": "Maze Game.nes",
+      "sha256": "53e7d203f9ce58d2ff5a5a99b545db926dbd720ad1742ff6d0a5e64d3655ee2d",
+      "size": 40976,
+      "description": "Adds a 2-page English intro, trims line 56 to 14 stars to prevent top-row scrolling, and replaces Game Over `INPUT` with Start-to-retry without re-showing the intro."
+    },
+    "bugfixed": {
+      "file": "Maze Game (Bugfixed).nes",
+      "sha256": "6f531985a16375727f4793e49f388c595030a2b1d2b40f91f09083037681caac",
+      "size": 40976,
+      "description": "Fixes line 56 extra star character that caused bottom-row screen scroll and fixes line 810 `LOCATE /7,9` / `TR$` syntax errors."
+    }
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "id": "one-and-only-human-2",
+  "system": "fbasic",
+  "title": "One and Only Human PART 2",
+  "title_jp": "と一め一人間 PART2",
+  "author": "Goro-Chin",
+  "year": 1985,
+  "source": {
+    "publication": "Program Pochette",
+    "issue": "Vol. 11",
+    "preserver": "ozidual",
+    "url": "https://www.gamingalexandria.com/wp/2025/11/one-and-only-human-part-2-%e3%81%a8%e4%b8%80%e3%82%81%e4%b8%80%e4%ba%ba%e9%96%93/"
+  },
+  "verification": {
+    "status": "dual-pass-verified",
+    "passes": 2,
+    "audit_clean": true,
+    "cscp_tested": true,
+    "notes": "Dual-pass scan transcription matched archive `.nes` oracle; Original and MiSTer Edition verified through title and live gameplay in headless CSCP."
+  },
+  "controls": {
+    "dpad": "Move around the grid collecting items while avoiding walls and the pursuing enemy",
+    "select": "Retry after Game Over (Original)",
+    "start": "Start game / Retry after Game Over (MiSTer Edition)"
+  },
+  "variants": {
+    "original": {
+      "file": "One and Only Human PART 2.nes",
+      "sha256": "8083e24ae3eab593e83be9fbbd1ecd211afb53a2d19f9a04f09c2cce1d7cb537",
+      "size": 40976,
+      "description": "Faithful reconstruction of Goro-Chin's Program Pochette Vol. 11 maze/stealth chase game."
+    },
+    "mister": {
+      "file": "One and Only Human PART 2.nes",
+      "sha256": "038a60fd025d02e1f182ccf59c1137be37227341b4ff9d758384561499c2aa99",
+      "size": 40976,
+      "description": "Adds a 2-page English intro/item guide, translates title/credit to ASCII, and changes Game Over retry from Select+`RUN` to Start without re-showing the intro."
+    }
+  }
+}
