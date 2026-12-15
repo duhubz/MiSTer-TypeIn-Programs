@@ -1,0 +1,40 @@
+{
+  "id": "soccer-shoot-game",
+  "system": "fbasic",
+  "title": "Soccer Shoot Game",
+  "title_jp": "サッカーシュートゲーム",
+  "author": "Unknown",
+  "year": 1985,
+  "source": {
+    "publication": "Shogakukan Introductory Encyclopedia Series 191: You Can Make It Too!! Family Computer Games",
+    "issue": "",
+    "preserver": "ozidual",
+    "url": "https://www.gamingalexandria.com/wp/2025/11/soccer-shoot-%e3%82%b5%e3%83%83%e3%82%ab%e3%83%bc%e3%82%b7%e3%83%a5%e3%83%bc%e3%83%88%e3%82%b2%e3%83%bc%e3%83%a0/"
+  },
+  "verification": {
+    "status": "dual-pass-verified",
+    "passes": 2,
+    "audit_clean": true,
+    "cscp_tested": true,
+    "notes": "Dual-pass 101/101 scan transcription caught two typos in the Gaming Alexandria `.nes` archive (`180 ヒキクケ` and `2620 KY=1` vs printed `ヒキワケ` and `KY=14`). Original built from verified print listing; MiSTer Edition verified in CSCP."
+  },
+  "controls": {
+    "b": "Start Lady running toward the ball",
+    "a": "Kick at the right moment (curved spinner shot past Mario)",
+    "start": "Advance intro / Play again after 4 kicks"
+  },
+  "variants": {
+    "original": {
+      "file": "Soccer Shoot Game.nes",
+      "sha256": "c3d2df2727b26b3e38c8397acf0f10db9c7d9ce8011298c31c00ec8eeab31952",
+      "size": 40976,
+      "description": "Faithful reconstruction of the printed Shogakukan Encyclopedia 191 soccer timing listing (fixing two typos in the earlier tape/NES archive) with extracted scoreboard/goal BG."
+    },
+    "mister": {
+      "file": "Soccer Shoot Game.nes",
+      "sha256": "645132bc9f48cc3b5ee6a7a4f5b709ec64f99ae35d4120d51f1562f1de90a35e",
+      "size": 40976,
+      "description": "Adds a 2-page English intro/controls guide, translates match results (`YOU LOSE!`/`DRAW!`/`YOU WIN!`), removes `SELECT -> END`, and replays cleanly without re-showing the intro."
+    }
+  }
+}

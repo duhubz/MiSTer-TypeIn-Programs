@@ -1,0 +1,40 @@
+{
+  "id": "starchaser",
+  "system": "fbasic",
+  "title": "Starchaser",
+  "title_jp": "スターチェイサー",
+  "author": "Unknown",
+  "year": 1985,
+  "source": {
+    "publication": "Family Computer Game Strategy Secret Techniques (Login)",
+    "issue": "",
+    "preserver": "ozidual",
+    "url": "https://www.gamingalexandria.com/wp/2025/11/starchaser-%e3%82%b9%e3%82%bf%e3%83%bc%e3%83%81%e3%82%a7%e3%82%a4%e3%82%b5%e3%83%bc/"
+  },
+  "verification": {
+    "status": "dual-pass-verified",
+    "passes": 2,
+    "audit_clean": true,
+    "cscp_tested": true,
+    "notes": "Dual-pass scan transcription verified against Login Original Game Collection listing and archive ROM; Original and MiSTer Edition verified in CSCP."
+  },
+  "controls": {
+    "dpad": "Pilot starship in 4 directions",
+    "a": "Fire close-range beam while flying directly over the cloaked enemy ship",
+    "start": "Advance intro / Retry after Game Over"
+  },
+  "variants": {
+    "original": {
+      "file": "Starchaser.nes",
+      "sha256": "f477613ad41843ce67c16b3eaa9eb98bc9910ea2a43920a7063b72c063506a41",
+      "size": 40976,
+      "description": "Faithful reconstruction of the Login Original Game Collection sonar/stealth dogfight listing with palette-cycling starfield BG."
+    },
+    "mister": {
+      "file": "Starchaser.nes",
+      "sha256": "7c78d7b647608bccbadd626110e5cbe7fc476a4909e82665edcb0a9d814c4138",
+      "size": 40976,
+      "description": "Adds a 2-page English intro/sonar guide and clears stray enemy/projectile sprites on Game Over retry."
+    }
+  }
+}

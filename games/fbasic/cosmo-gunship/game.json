@@ -1,0 +1,40 @@
+{
+  "id": "cosmo-gunship",
+  "system": "fbasic",
+  "title": "Cosmo Gunship",
+  "title_jp": "コスモガンシップ",
+  "author": "Unknown",
+  "year": 1985,
+  "source": {
+    "publication": "Family Computer Game Strategy Secret Techniques (Login)",
+    "issue": "",
+    "preserver": "ozidual",
+    "url": "https://www.gamingalexandria.com/wp/2025/09/cosmo-gunship/"
+  },
+  "verification": {
+    "status": "dual-pass-verified",
+    "passes": 2,
+    "audit_clean": true,
+    "cscp_tested": true,
+    "notes": "Dual-pass scan transcription verified against Login Original Game Collection listing and archive ROM; Original and MiSTer Edition verified in CSCP."
+  },
+  "controls": {
+    "dpad": "Pilot Gunship in 8 directions (P1 & P2)",
+    "a": "Fire laser in facing direction (P1 & P2)",
+    "start": "Advance intro / Play again after 3-point victory (MiSTer Edition)"
+  },
+  "variants": {
+    "original": {
+      "file": "Cosmo Gunship.nes",
+      "sha256": "a4ea550d07e42c8ddccb7f948b3a1f8a5ec61913d7f39a9aa4be3a36dcda8be6",
+      "size": 40976,
+      "description": "Faithful reconstruction of the Login Original Game Collection 2-player gunship arena shooter with extracted border BG."
+    },
+    "mister": {
+      "file": "Cosmo Gunship.nes",
+      "sha256": "754fa9dcf5cdb8f614c203783368131d80d7d649ffd02f105823c64f29993acb",
+      "size": 40976,
+      "description": "Adds a 2-page English intro, keeps the row-22 score HUD inside 28 columns, and uses Start + full sprite reset to start a rematch cleanly."
+    }
+  }
+}

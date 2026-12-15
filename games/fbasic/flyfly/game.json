@@ -1,0 +1,40 @@
+{
+  "id": "flyfly",
+  "system": "fbasic",
+  "title": "FLYFLY",
+  "title_jp": "FLYFLY",
+  "author": "Unknown",
+  "year": 1985,
+  "source": {
+    "publication": "Famicom Software Collection 001: Famicom Strategy",
+    "issue": "Vol. 1",
+    "preserver": "ozidual",
+    "url": "https://www.gamingalexandria.com/wp/2025/09/flyfly/"
+  },
+  "verification": {
+    "status": "dual-pass-verified",
+    "passes": 2,
+    "audit_clean": true,
+    "cscp_tested": true,
+    "notes": "Dual-pass scan transcription verified against Famicom Software Collection 001 listing and archive ROM; Original and MiSTer Edition verified in CSCP."
+  },
+  "controls": {
+    "dpad": "Thrust Starship Left / Right (uses fuel; frictionless momentum)",
+    "a": "Fire shot upward",
+    "start": "Advance intro / Start game / Replay after Game Over"
+  },
+  "variants": {
+    "original": {
+      "file": "FLYFLY.nes",
+      "sha256": "a95b22372a027fce80efeeb283f632989facbece25d599967cbb5fc5b737eb19",
+      "size": 40976,
+      "description": "Faithful reconstruction of the Famicom Software Collection 001 inertial space shooter listing with starfield/HUD BG."
+    },
+    "mister": {
+      "file": "FLYFLY.nes",
+      "sha256": "89e520079fd48e8aff94263e01b211970aececacfc64b2c0ea9d441e423f8f4d",
+      "size": 40976,
+      "description": "Adds a 2-page English intro and controls guide; Start-to-replay already skips the intro cleanly."
+    }
+  }
+}

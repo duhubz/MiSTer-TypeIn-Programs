@@ -121,6 +121,11 @@ folder, and it does not install anything unless you add the `db_url` above.
 | Family BASIC | [Let Out](games/fbasic/let-out/) | Shigenori Hayase | ✅ | ✅ |
 | Family BASIC | [Maze Game](games/fbasic/maze-game/) | Unknown | ✅ (+ Bugfixed) | ✅ |
 | Family BASIC | [One and Only Human PART 2](games/fbasic/one-and-only-human-2/) | Goro-Chin | ✅ | ✅ |
+| Family BASIC | [Cosmo Gunship](games/fbasic/cosmo-gunship/) | Unknown | ✅ | ✅ |
+| Family BASIC | [Dungeon & Mario](games/fbasic/dungeon-and-mario/) | Unknown | ✅ | ✅ |
+| Family BASIC | [FLYFLY](games/fbasic/flyfly/) | Unknown | ✅ | ✅ |
+| Family BASIC | [Soccer Shoot Game](games/fbasic/soccer-shoot-game/) | Unknown | ✅ | ✅ |
+| Family BASIC | [Starchaser](games/fbasic/starchaser/) | Unknown | ✅ | ✅ |
 
 Each game folder has a `README.md` with controls, loading notes, and exactly
 what the MiSTer Edition changes. The plain-text listing used to build each

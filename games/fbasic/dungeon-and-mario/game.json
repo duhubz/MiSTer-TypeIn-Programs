@@ -1,0 +1,39 @@
+{
+  "id": "dungeon-and-mario",
+  "system": "fbasic",
+  "title": "Dungeon & Mario",
+  "title_jp": "ダンジョン＆マリオ",
+  "author": "Unknown",
+  "year": 1985,
+  "source": {
+    "publication": "Family Computer Game Strategy Secret Techniques (Login)",
+    "issue": "",
+    "preserver": "ozidual",
+    "url": "https://www.gamingalexandria.com/wp/2025/09/dungeon-and-mario/"
+  },
+  "verification": {
+    "status": "dual-pass-verified",
+    "passes": 2,
+    "audit_clean": true,
+    "cscp_tested": true,
+    "notes": "Dual-pass scan transcription verified against Login Original Game Collection listing and archive ROM; Original and MiSTer Edition verified in CSCP."
+  },
+  "controls": {
+    "dpad": "Explore 11 dungeon rooms, eat apples (+HP), fight monsters by colliding",
+    "start": "Advance intro / Retry after victory or death (MiSTer Edition)"
+  },
+  "variants": {
+    "original": {
+      "file": "Dungeon and Mario.nes",
+      "sha256": "40de47f58a02297f478a7b66987a7f6a200e5d9c248f6aab4320f01bb1dd3a2d",
+      "size": 40976,
+      "description": "Faithful reconstruction of the Login Original Game Collection 11-room dungeon action-RPG with brick chamber BG."
+    },
+    "mister": {
+      "file": "Dungeon and Mario.nes",
+      "sha256": "98b99b62783c3676c1d7d9f790af638822d1f46e06fc7e0fb9b67f15717cb4e1",
+      "size": 40976,
+      "description": "Adds a 2-page English intro and replaces Game Over/Victory `END` statements with Start-to-retry without re-showing the intro."
+    }
+  }
+}
