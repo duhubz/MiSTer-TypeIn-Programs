@@ -26,7 +26,7 @@
   "variants": {
     "original": {
       "file": "Kawagoe Panic III.nes",
-      "sha256": "cbfa2d5517ec7b7b1212ba3804e745325cadf9414bc49c36b062a0071f8982c4",
+      "sha256": "893a30b353aca2429b131d22ffe40c0d093fe2f651146ef635e86d462c062c89",
       "size": 40976,
       "description": "Faithful reconstruction of Tenor Fukusuke's Micom BASIC January 1995 river-catching listing with extracted BG."
     },

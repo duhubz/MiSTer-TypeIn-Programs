@@ -27,13 +27,13 @@
   "variants": {
     "original": {
       "file": "Zoku Kikaikaikai.nes",
-      "sha256": "c6368d021b81a886936007a211cab4517e30575f9a75a494085eabc4614c8592",
+      "sha256": "18c24a5feba9fc01a15478691e84004a7ffc6455e41b82d9b4f78ccbcecb72eb",
       "size": 40976,
       "description": "Faithful reconstruction of Takashi Endo's Micom BASIC October 1987 action listing with extracted shrine BG."
     },
     "mister": {
       "file": "Zoku Kikaikaikai.nes",
-      "sha256": "dfd4ecc82b6bca46aa643edd5bdee2a5d1915c5883742df25033462ce84c37cd",
+      "sha256": "0cd6939f96c6dee27d813e953fd653187185b9c7f585a650ee690c617a5d27ae",
       "size": 40976,
       "description": "Adds a 2-page English intro/how-to screen and translates Japanese title/stage messages without overflowing screen margins."
     }

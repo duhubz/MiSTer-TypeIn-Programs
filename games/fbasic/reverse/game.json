@@ -25,13 +25,13 @@
   "variants": {
     "original": {
       "file": "Reverse.nes",
-      "sha256": "159e2c6aa7d901175e38b57769d698a6ee5338d6b48ef451463e376b94439f0b",
+      "sha256": "fc53bc33a535a6fc7dd4de32df9597e3133952c343748bd6928f9a744d843226",
       "size": 40976,
       "description": "Faithful reconstruction of Satoshi Tateoka's Micom BASIC February 1986 listing with extracted brick-maze BG."
     },
     "mister": {
       "file": "Reverse.nes",
-      "sha256": "073929d28735d10cc6754e2762f164e428c2f196453f484f11ce05ff438d6fe1",
+      "sha256": "f75f463ecb3c7845c4196ce4fe4dcbb36b5393b3ef3e066dc88cccfdb6d65b1f",
       "size": 40976,
       "description": "Includes 2-page English intro and Start/A replay after Game Over that cleanly restores stage data without re-showing the intro."
     }

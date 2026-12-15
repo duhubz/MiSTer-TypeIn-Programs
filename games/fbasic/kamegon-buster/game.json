@@ -27,13 +27,13 @@
   "variants": {
     "original": {
       "file": "Kamegon Buster.nes",
-      "sha256": "16ee240165ec149f80b169b463f3dc23f5308b0f351c6bf574c7a366c7991464",
+      "sha256": "d30ad84586bf265f9fbdda16cc4f4faec4e49c8caf34ac7c235a4a7b26c65318",
       "size": 40976,
       "description": "Faithful reconstruction of Hidetaka Nanbo's Micom BASIC February 1986 action RPG listing with extracted BG."
     },
     "mister": {
       "file": "Kamegon Buster.nes",
-      "sha256": "9b2302e4146f7fa55b043c938131d180678ef6ce30497d8579b973b76d4abf6b",
+      "sha256": "a869705958c81df35bf29a5a2ea087339440e1af175ed0992461a5b2ee9335a9",
       "size": 40976,
       "description": "Adds a 2-page English intro/how-to screen, fixes printed spelling typos, and trims comments/labels for Family BASIC V3 RAM headroom."
     }
