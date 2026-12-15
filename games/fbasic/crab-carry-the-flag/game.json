@@ -1,0 +1,40 @@
+{
+  "id": "crab-carry-the-flag",
+  "system": "fbasic",
+  "title": "Crab Carry the Flag",
+  "title_jp": "かにさんのはたはこび",
+  "author": "Kazuyuki Nishiyama",
+  "year": 1984,
+  "source": {
+    "publication": "Micom BASIC",
+    "issue": "December 1984",
+    "preserver": "Ozidual",
+    "url": "https://www.gamingalexandria.com/wp/2022/09/crab-carry-the-flag-kazuyuki-nishiyama/"
+  },
+  "verification": {
+    "status": "archive-match",
+    "passes": 1,
+    "audit_clean": true,
+    "cscp_tested": true,
+    "notes": "No magazine scans were included in the archive; detokenized directly from Ozidual's preserved .nes archive, round-trip rebuilt with extracted 1 KB BG screen, and smoke-tested in CSCP."
+  },
+  "controls": {
+    "dpad": "Move crab in 4 directions",
+    "a": "Start game / Replay after Game Over",
+    "start": "Replay after Game Over (MiSTer Edition)"
+  },
+  "variants": {
+    "original": {
+      "file": "Crab Carry the Flag.nes",
+      "sha256": "cde2cddd8091e01632132f178a31915ffdb90ee4226785b067cc796ab2d7fea2",
+      "size": 40976,
+      "description": "Faithful NROM-256 rebuild of Kazuyuki Nishiyama's Micom BASIC listing and 1 KB BG screen."
+    },
+    "mister": {
+      "file": "Crab Carry the Flag.nes",
+      "sha256": "4701104e3fba5040f1bd5e3108df9a55ed13a8040fc1c195271159c2af45506d",
+      "size": 40976,
+      "description": "Adds a 2-page English intro screen, translates the title header to English, and allows instant replay with Start or A after Game Over."
+    }
+  }
+}

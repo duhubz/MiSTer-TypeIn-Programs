@@ -1,0 +1,39 @@
+{
+  "id": "fruit-panic",
+  "system": "fbasic",
+  "title": "Fruit Panic",
+  "title_jp": "フルーツパニック",
+  "author": "Kimura-kun",
+  "year": 1984,
+  "source": {
+    "publication": "Micom BASIC",
+    "issue": "September 1984",
+    "preserver": "Ozidual",
+    "url": "https://www.gamingalexandria.com/wp/2022/09/fruit-panic-kimura-kun/"
+  },
+  "verification": {
+    "status": "archive-match",
+    "passes": 1,
+    "audit_clean": true,
+    "cscp_tested": true,
+    "notes": "No magazine scans were included in the archive; detokenized directly from Ozidual's preserved .nes archive, round-trip rebuilt with extracted 1 KB BG screen, and smoke-tested in CSCP."
+  },
+  "controls": {
+    "dpad": "Move Left / Right",
+    "a_b": "Blast birds directly above Mario"
+  },
+  "variants": {
+    "original": {
+      "file": "Fruit Panic.nes",
+      "sha256": "2e9bbfd3f4794bbd14eacc5eb7035cb4c534b8361023e0d742e192db692e6116",
+      "size": 40976,
+      "description": "Faithful NROM-256 rebuild of Kimura-kun's Micom BASIC listing and 1 KB BG screen."
+    },
+    "mister": {
+      "file": "Fruit Panic.nes",
+      "sha256": "657e8500bfe8ab422b5e0968c64be98b15bb3c2d035412758462b84826f58b5a",
+      "size": 40976,
+      "description": "Adds a 2-page English intro screen, translates the shot shout prompt to English, and adds a clean Start-to-replay Game Over loop."
+    }
+  }
+}

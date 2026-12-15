@@ -73,6 +73,10 @@ folder, and it does not install anything unless you add the `db_url` above.
 | FM-7 | [Popping Crusher](games/fm7/popping-crusher/) | 中越 靖行 | ✅ | ✅ |
 | FM-7 | [Planet Miners](games/fm7/planet-miners/) | Kiya Overseas / Avalon Hill | ✅ (+ Bugfixed) | ✅ |
 | Family BASIC | [Trampoline Mario](games/fbasic/trampoline-mario/) | 谷本 伸太郎 | ✅ | ✅ |
+| Family BASIC | [Asteroid](games/fbasic/asteroid/) | Nakanishi Akifumi | ✅ | ✅ |
+| Family BASIC | [BLOCK HIT](games/fbasic/block-hit/) | Katsuhisa Tagaki | ✅ | ✅ |
+| Family BASIC | [Crab Carry the Flag](games/fbasic/crab-carry-the-flag/) | Kazuyuki Nishiyama | ✅ | ✅ |
+| Family BASIC | [Fruit Panic](games/fbasic/fruit-panic/) | Kimura-kun | ✅ | ✅ |
 
 Each game folder has a `README.md` with controls, loading notes, and exactly
 what the MiSTer Edition changes. The plain-text listing used to build each

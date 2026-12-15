@@ -1,0 +1,33 @@
+{
+  "id": "block-hit",
+  "system": "fbasic",
+  "title": "BLOCK HIT",
+  "title_jp": "ブロック ヒット",
+  "author": "Katsuhisa Tagaki (田垣 勝久)",
+  "year": 1985,
+  "source": {
+    "publication": "Program Pochette No. 11 (プログラムポシェット No. 11) July 1985",
+    "printed_pages": "65",
+    "note": "Sharp C1 / Nintendo Family Computer (Family BASIC, 8-line BASIC listing). Archive preservation by ozidual (Gaming Alexandria)."
+  },
+  "verification": {
+    "status": "verified",
+    "summary": "8/8 lines verified by blind dual-pass scan transcription + crop audit; 8/8 lines match ozidual's Gaming Alexandria STTONES .nes byte-for-byte. Both variants play-tested in headless CSCP familybasic.",
+    "play_tested": true
+  },
+  "controls": "Controller 1: B moves Penpen left, A moves Penpen right. Stand above a rising block to smash it (+1 pt); if any block crosses the top line, the game ends. START replays.",
+  "variants": {
+    "original": {
+      "file": "Block Hit.nes",
+      "sha256": "68bd114334d5d25b6f765a032f6c05af875fcefcf1d78e7c85a57c26e605b960",
+      "size": 40976,
+      "description": "Faithful reconstruction of the 8-line printed listing packaged as a self-booting NROM-256 .nes ROM (no keyboard required)."
+    },
+    "mister": {
+      "file": "Block Hit.nes",
+      "sha256": "ee62a3fa4fcd46c4e39f98c6e25e83e984c49c2ca6699e373f5024e317ac60c4",
+      "size": 40976,
+      "description": "MiSTer Edition: two-page English intro and instructions (skipped on replay) and PRESS START TO REPLAY prompt on Game Over."
+    }
+  }
+}

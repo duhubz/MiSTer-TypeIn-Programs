@@ -1,0 +1,40 @@
+{
+  "id": "asteroid",
+  "system": "fbasic",
+  "title": "Asteroid",
+  "title_jp": "アステロイド",
+  "author": "Nakanishi Akifumi",
+  "year": 1986,
+  "source": {
+    "publication": "Micom BASIC",
+    "issue": "February 1986",
+    "preserver": "ximwix",
+    "url": "https://www.gamingalexandria.com/wp/2025/11/asteroid/"
+  },
+  "verification": {
+    "status": "dual-pass-verified",
+    "passes": 2,
+    "audit_clean": true,
+    "cscp_tested": true,
+    "notes": "Reconstructed faithfully from Micom BASIC February 1986 listing scan with M5 (0xFD) title banner verified via pixel grid and Gaming Alexandria preservation notes."
+  },
+  "controls": {
+    "dpad": "Steer ship Left / Right",
+    "select": "Select GAME A or GAME B",
+    "start": "Start game / Restart after Game Over"
+  },
+  "variants": {
+    "original": {
+      "file": "Asteroid.nes",
+      "sha256": "a1d756a120b3a8bb325e867e49383f23b7601cc2a8710053337624e813bf8621",
+      "size": 40976,
+      "description": "Faithful reconstruction of Nakanishi Akifumi's Micom BASIC listing in self-booting NROM-256 Family BASIC V3 format."
+    },
+    "mister": {
+      "file": "Asteroid.nes",
+      "sha256": "9c3ca5ace361c7a2e9bb9b6ca8f902945cbd1d3d9b35f109950a4495f261ce08",
+      "size": 40976,
+      "description": "Adds a 2-page English intro screen, translates Japanese score ranks to English, and returns cleanly to the title screen on Start."
+    }
+  }
+}
