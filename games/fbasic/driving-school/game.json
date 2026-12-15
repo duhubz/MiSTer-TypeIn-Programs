@@ -1,0 +1,42 @@
+{
+  "id": "driving-school",
+  "system": "fbasic",
+  "title": "Driving School -Basic Operations-",
+  "title_jp": "自動車学校 ～基本操作編～",
+  "author": "Akira Terai",
+  "year": 1992,
+  "source": {
+    "publication": "Micom BASIC",
+    "issue": "January 1992",
+    "preserver": "ozidual",
+    "url": "https://www.gamingalexandria.com/wp/2024/11/driving-school-basic-operations-akira-terai/"
+  },
+  "verification": {
+    "status": "dual-pass-verified",
+    "passes": 2,
+    "audit_clean": true,
+    "cscp_tested": true,
+    "notes": "Dual-pass scan reconstruction audited against Micom BASIC January 1992 listing and ozidual archive BG/NES ROM. Both Original and MiSTer Edition verified clean in CSCP."
+  },
+  "controls": {
+    "dpad": "Left/Right steer (or Up/Down/Left/Right gear shift while holding Start clutch)",
+    "a": "Accelerator (gas)",
+    "b": "Brake",
+    "select": "Starter ignition (while holding clutch or after stall)",
+    "start": "Clutch pedal (hold + D-Pad to shift gears; also restart after Game Over)"
+  },
+  "variants": {
+    "original": {
+      "file": "Driving School.nes",
+      "sha256": "37b35d06b3a32e2048e5a9734aaa7e40cd7ad2826c6b0a04108994bee8c974c0",
+      "size": 40976,
+      "description": "Faithful reconstruction of Akira Terai's Micom BASIC January 1992 manual-transmission driving simulator with extracted course BG."
+    },
+    "mister": {
+      "file": "Driving School.nes",
+      "sha256": "804de431f297ba13021afae9d429f0191e318ffc012e18473a65c5d378373ba1",
+      "size": 40976,
+      "description": "Adds a 2-page English control guide (essential for clutch/starter/gearshift controls) and translates police/instructor messages cleanly."
+    }
+  }
+}

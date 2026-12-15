@@ -107,6 +107,10 @@ folder, and it does not install anything unless you add the `db_url` above.
 | Family BASIC | [Turn](games/fbasic/turn/) | Studio-Crawl | ✅ | ✅ |
 | Family BASIC | [Window Wiping Panic!](games/fbasic/window-wiping-panic/) | Hidemi.U | ✅ | ✅ |
 | Family BASIC | [Zoku Kikaikaikai](games/fbasic/zoku-kikaikaikai/) | Takashi Endo | ✅ | ✅ |
+| Family BASIC | [Battling 2](games/fbasic/battling-2/) | Keihiko Nakano | ✅ (+ Bugfixed) | ✅ |
+| Family BASIC | [Driving School -Basic Operations-](games/fbasic/driving-school/) | Akira Terai | ✅ | ✅ |
+| Family BASIC | [Kamegon Buster](games/fbasic/kamegon-buster/) | Hidetaka Nanbo | ✅ | ✅ |
+| Family BASIC | [Kawagoe Panic III](games/fbasic/kawagoe-panic-iii/) | Tenor Fukusuke | ✅ | ✅ |
 
 Each game folder has a `README.md` with controls, loading notes, and exactly
 what the MiSTer Edition changes. The plain-text listing used to build each

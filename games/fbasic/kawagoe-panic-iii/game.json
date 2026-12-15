@@ -1,0 +1,40 @@
+{
+  "id": "kawagoe-panic-iii",
+  "system": "fbasic",
+  "title": "Kawagoe Panic III",
+  "title_jp": "川こえパニックIII",
+  "author": "Tenor Fukusuke",
+  "year": 1995,
+  "source": {
+    "publication": "Micom BASIC",
+    "issue": "January 1995",
+    "preserver": "ozidual",
+    "url": "https://www.gamingalexandria.com/wp/2024/11/kawagoe-panic-iii-tenor-fukusuke/"
+  },
+  "verification": {
+    "status": "dual-pass-verified",
+    "passes": 2,
+    "audit_clean": true,
+    "cscp_tested": true,
+    "notes": "Dual-pass scan reconstruction audited against Micom BASIC January 1995 listing and ozidual archive BG/NES ROM. Both Original and MiSTer Edition verified clean in CSCP."
+  },
+  "controls": {
+    "dpad": "Move crab Left/Right",
+    "a": "Jump (plus any face/Start button to start game)",
+    "start": "Start game"
+  },
+  "variants": {
+    "original": {
+      "file": "Kawagoe Panic III.nes",
+      "sha256": "cbfa2d5517ec7b7b1212ba3804e745325cadf9414bc49c36b062a0071f8982c4",
+      "size": 40976,
+      "description": "Faithful reconstruction of Tenor Fukusuke's Micom BASIC January 1995 river-catching listing with extracted BG."
+    },
+    "mister": {
+      "file": "Kawagoe Panic III.nes",
+      "sha256": "2b44fab6b50244e9422a74d66a9cb154de1c66a6996fa752b730d7229135457f",
+      "size": 40976,
+      "description": "Adds a 2-page English title/instructions screen (skipped on replay)."
+    }
+  }
+}
